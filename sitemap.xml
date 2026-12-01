@@ -434,13 +434,13 @@
   </url>
   <url>
     <loc>https://minglulighting.com/product/p134.html</loc>
-    <lastmod>2026-07-21</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://minglulighting.com/product/p135.html</loc>
-    <lastmod>2026-07-21</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -559,8 +559,15 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://minglulighting.com/product/DB-820.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
     <loc>https://minglulighting.com/product/p2.html</loc>
-    <lastmod>2026-07-21</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -572,7 +579,7 @@
   </url>
   <url>
     <loc>https://minglulighting.com/product/p22.html</loc>
-    <lastmod>2026-07-21</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
