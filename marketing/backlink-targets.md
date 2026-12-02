@@ -10,6 +10,8 @@
 
 ## Tier 1 — B2B export marketplaces (most relevant, bring inquiries + link)
 
+> **STATUS: NOT EXECUTED.** User decision 2026-07-23: Minglu will not use B2B marketplaces (Alibaba / Made-in-China / Global Sources etc.). Skip this entire tier. Focus link-building on Tier 3 industry directories and Tier 4 social.
+
 | # | Platform | Priority | Signup | Notes |
 |---|---|---|---|---|
 | 1 | Alibaba | 🔴 | https://www.alibaba.com/ | Gold Supplier optional; free store still gives profile + inquiries. Most important for export. |
