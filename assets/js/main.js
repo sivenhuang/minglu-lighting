@@ -558,7 +558,7 @@ function buildFooterProductLinks() {
     const container = document.getElementById('footerProductLinks');
     if (!container || typeof CATEGORIES === 'undefined') return;
     const base = (window.location.pathname.includes('/product/') || window.location.pathname.includes('/blog/') || window.location.pathname.includes('/category/')) ? '../' : '';
-    container.innerHTML = CATEGORIES.slice(0, 6).map(c =>
+    container.innerHTML = CATEGORIES.map(c =>
         `<a href="${base}category/${c.slug}.html">${c.name}</a>`
     ).join('');
 }

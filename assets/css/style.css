@@ -727,7 +727,7 @@ ul { list-style: none; }
     background: #060d1a; color: rgba(255,255,255,.6); padding: 80px 0 30px;
 }
 .footer-grid {
-    display: grid; grid-template-columns: 2fr 1fr 1fr 1.4fr; gap: 50px;
+    display: grid; grid-template-columns: 1.8fr 1.6fr 1fr 1.4fr; gap: 50px;
     margin-bottom: 50px;
 }
 .footer-brand .logo-text { font-size: 1.4rem; margin-bottom: 16px; }
@@ -753,6 +753,9 @@ ul { list-style: none; }
     font-size: .9rem; transition: all .2s;
 }
 .footer-col a:hover { color: var(--green-400); padding-left: 6px; }
+/* 页脚产品分类：12 个分类双列排布 */
+#footerProductLinks { column-count: 2; column-gap: 20px; }
+#footerProductLinks a { break-inside: avoid; }
 .footer-bottom {
     border-top: 1px solid rgba(255,255,255,.08); padding-top: 30px;
     display: flex; justify-content: space-between; align-items: center;
@@ -1127,6 +1130,7 @@ a.filter-btn {
     .hero-buttons { justify-content: center; }
     .stats-bar .container { grid-template-columns: repeat(2, 1fr); }
     .footer-grid { grid-template-columns: 1fr 1fr; }
+    #footerProductLinks { column-count: 1; }
     .product-detail-grid { grid-template-columns: 1fr; }
     .product-gallery { position: static; width: 100%; height: auto; }
     .gallery-main { aspect-ratio: 4/3; border-radius: 0; box-shadow: none; background: var(--gray-50); }
