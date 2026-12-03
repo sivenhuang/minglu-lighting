@@ -822,6 +822,11 @@ ul { list-style: none; }
     background: var(--green-500); color: var(--white);
     border-color: var(--green-500);
 }
+/* 分类页用 <a> 复用同一套按钮样式 */
+a.filter-btn {
+    display: inline-flex; align-items: center; justify-content: center;
+    text-decoration: none; line-height: 1.2;
+}
 
 /* === Product Detail === */
 .product-detail { padding: 80px 0; }

@@ -87,12 +87,9 @@ function initMobileMenu() {
 function buildCategoryDropdown() {
     const dd = document.getElementById('productsDropdown');
     if (!dd || typeof CATEGORIES === 'undefined') return;
-    // 菜单统一跳到可筛选的产品列表页（保持与页面内分类按钮一致的交互），
-    // 分类静态页仍保留在正文/页脚，供 SEO 抓取。
-    const inSubdir = /\/(product|blog|category|lp|marketing)\//.test(window.location.pathname);
-    const base = inSubdir ? '../' : '';
+    const base = (window.location.pathname.includes('/product/') || window.location.pathname.includes('/blog/') || window.location.pathname.includes('/category/')) ? '../' : '';
     dd.innerHTML = CATEGORIES.map(c =>
-        `<a href="${base}products.html?category=${c.slug}">${c.name}</a>`
+        `<a href="${base}category/${c.slug}.html">${c.name}</a>`
     ).join('');
 }
 
