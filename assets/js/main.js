@@ -410,13 +410,18 @@ document.addEventListener('keydown', (e) => {
 /* ===== Gallery image switch (product detail page) ===== */
 function switchGalleryImage(idx, thumbEl) {
     const mainImg = document.getElementById('productMainImg');
-    if (mainImg && galleryImages[idx]) {
+    // 以被点击缩略图自身的图片为准：galleryImages 建库时会跳过与主图重复的项，
+    // 直接按 idx 取值会与 DOM 顺序错位，表现为“点这张却显示下一张”。
+    const thumbImg = thumbEl ? thumbEl.querySelector('img') : null;
+    const src = (thumbImg && thumbImg.getAttribute('src')) || galleryImages[idx];
+    if (mainImg && src) {
         mainImg.style.opacity = '0';
         setTimeout(() => {
-            mainImg.src = galleryImages[idx];
+            mainImg.src = src;
             mainImg.style.opacity = '1';
         }, 150);
-        currentGalleryIndex = idx;
+        const pos = galleryImages.indexOf(src);
+        currentGalleryIndex = pos >= 0 ? pos : idx;
     }
     // Update active thumbnail
     document.querySelectorAll('.gallery-thumb').forEach(t => t.classList.remove('active'));
@@ -439,13 +444,17 @@ function changeGalleryImage(dir) {
         }, 150);
     }
     
-    // Update active thumbnail
-    document.querySelectorAll('.gallery-thumb').forEach((t, i) => {
-        t.classList.toggle('active', i === currentGalleryIndex);
+    // Update active thumbnail（按图片地址匹配，避免重复缩略图导致高亮错位）
+    const activeSrc = galleryImages[currentGalleryIndex];
+    let activeThumb = null;
+    document.querySelectorAll('.gallery-thumb').forEach(t => {
+        const im = t.querySelector('img');
+        const hit = !!im && im.getAttribute('src') === activeSrc;
+        t.classList.toggle('active', hit);
+        if (hit && !activeThumb) activeThumb = t;
     });
-    
+
     // Scroll thumbnail into view
-    const activeThumb = document.querySelectorAll('.gallery-thumb')[currentGalleryIndex];
     if (activeThumb) {
         activeThumb.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
     }
