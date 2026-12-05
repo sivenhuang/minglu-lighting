@@ -311,7 +311,13 @@ section.blk{padding:56px 0}
   // 表单提交 -> generate_lead
   var form=document.getElementById('lpForm');
   if(form){
-    form.addEventListener('submit',function(){
+    form.addEventListener('submit',function(e){
+      // Validate before send. novalidate disables native checks, so run them here.
+      if(!form.checkValidity()){
+        e.preventDefault();
+        form.reportValidity();
+        return;
+      }
       if(typeof gtag==='function'){
         gtag('event','generate_lead',{event_category:'form',event_label:LABEL,value:1});
       }

@@ -694,6 +694,14 @@ function initCookieConsent() {
 }
 function acceptCookies() {
     localStorage.setItem('cookie_consent', 'accepted');
+    if (typeof gtag === 'function') {
+        gtag('consent', 'update', {
+            'ad_storage': 'granted',
+            'analytics_storage': 'granted',
+            'ad_user_data': 'granted',
+            'ad_personalization': 'granted'
+        });
+    }
     var banner = document.getElementById('cookieBanner');
     if (banner) { banner.classList.remove('show'); }
 }
