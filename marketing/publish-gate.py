@@ -177,10 +177,16 @@ def c_online():
     from concurrent.futures import ThreadPoolExecutor
     def one(p):
         url = 'https://minglulighting.com/assets/images/' + p + '?v=gate'
-        r = subprocess.run(['curl', '-s', '--max-time', '25', '-A', 'Mozilla/5.0',
-                            '-o', '/dev/null', '-w', '%{http_code}', url],
-                           capture_output=True, text=True)
-        return p, r.stdout.strip()
+        code = '000'
+        # 瞬时网络抖动用 2 次重试消除误报
+        for _ in range(3):
+            r = subprocess.run(['curl', '-s', '--max-time', '25', '-A', 'Mozilla/5.0',
+                                '-o', '/dev/null', '-w', '%{http_code}', url],
+                               capture_output=True, text=True)
+            code = r.stdout.strip()
+            if code == '200':
+                break
+        return p, code
     with ThreadPoolExecutor(max_workers=8) as ex:
         for p, code in ex.map(one, sorted(urls)):
             if code != '200':
