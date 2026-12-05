@@ -1,0 +1,177 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "Minglu Lighting Minglu Lighting" [ref=e4] [cursor=pointer]:
+        - /url: ../index.html
+        - img "Minglu Lighting" [ref=e5]
+        - generic [ref=e6]: Minglu Lighting
+      - navigation [ref=e7]:
+        - link "Home" [ref=e8] [cursor=pointer]:
+          - /url: ../index.html
+        - link "Products ▾" [ref=e10] [cursor=pointer]:
+          - /url: ../products.html
+        - link "Projects" [ref=e11] [cursor=pointer]:
+          - /url: ../projects.html
+        - link "Blog" [ref=e12] [cursor=pointer]:
+          - /url: ../blog.html
+        - link "About" [ref=e13] [cursor=pointer]:
+          - /url: ../about.html
+        - link "Contact" [ref=e14] [cursor=pointer]:
+          - /url: ../contact.html
+      - link "Quick Quote" [ref=e16] [cursor=pointer]:
+        - /url: ../contact.html
+  - generic [ref=e18]:
+    - heading "LED High Bay Light" [level=1] [ref=e19]
+    - paragraph [ref=e20]: Heavy-duty LED high bay lights for industrial environments. Superior lumen output with efficient heat dissipation for warehouse and factory applications.
+  - generic [ref=e23]:
+    - link "All Products" [ref=e24] [cursor=pointer]:
+      - /url: ../products.html
+    - link "Solar Street Light" [ref=e25] [cursor=pointer]:
+      - /url: solar-street-light.html
+    - link "Solar Garden Light" [ref=e26] [cursor=pointer]:
+      - /url: solar-garden-light.html
+    - link "Solar Lawn Light" [ref=e27] [cursor=pointer]:
+      - /url: solar-lawn-light.html
+    - link "Solar Pillar Light" [ref=e28] [cursor=pointer]:
+      - /url: solar-pillar-light.html
+    - link "Solar Wall Light" [ref=e29] [cursor=pointer]:
+      - /url: solar-wall-light.html
+    - link "Solar Strip Light" [ref=e30] [cursor=pointer]:
+      - /url: solar-strip-light.html
+    - link "Solar Table & Chair" [ref=e31] [cursor=pointer]:
+      - /url: solar-table-chair.html
+    - link "Solar Flood Light" [ref=e32] [cursor=pointer]:
+      - /url: solar-flood-light.html
+    - link "Solar Light Tower" [ref=e33] [cursor=pointer]:
+      - /url: solar-light-tower.html
+    - link "LED Street Light" [ref=e34] [cursor=pointer]:
+      - /url: led-street-light.html
+    - link "LED Flood Light" [ref=e35] [cursor=pointer]:
+      - /url: led-flood-light.html
+    - link "LED High Bay Light" [ref=e36] [cursor=pointer]:
+      - /url: led-high-bay-light.html
+  - generic [ref=e38]:
+    - generic [ref=e39]:
+      - generic [ref=e40]:
+        - link "UFO LED high bay light LED High Bay Light" [ref=e41] [cursor=pointer]:
+          - /url: ../product/p145.html
+          - img "UFO LED high bay light" [ref=e42]
+          - generic [ref=e43]: LED High Bay Light
+        - generic [ref=e44]:
+          - heading [level=3] [ref=e45]:
+            - link "UFO LED high bay light" [ref=e46] [cursor=pointer]:
+              - /url: ../product/p145.html
+          - link "WhatsApp" [ref=e48] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20UFO%20LED%20high%20bay%20light
+      - generic [ref=e51]:
+        - link "GP LED high bay light LED High Bay Light" [ref=e52] [cursor=pointer]:
+          - /url: ../product/p146.html
+          - img "GP LED high bay light" [ref=e53]
+          - generic [ref=e54]: LED High Bay Light
+        - generic [ref=e55]:
+          - heading [level=3] [ref=e56]:
+            - link "GP LED high bay light" [ref=e57] [cursor=pointer]:
+              - /url: ../product/p146.html
+          - link "WhatsApp" [ref=e59] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20GP%20LED%20high%20bay%20light
+      - generic [ref=e62]:
+        - link "Basketball, Tennis, Badminton Court Light UFO LED High Bay Light LED High Bay Light Minglu Lighting Basketball, Tennis, Badminton Court Light UFO LED High Bay Light. IP65/IP66 waterproof rated for all-weather outdoor use…" [ref=e63] [cursor=pointer]:
+          - /url: ../product/p132.html
+          - img "Basketball, Tennis, Badminton Court Light UFO LED High Bay Light" [ref=e64]
+          - generic [ref=e65]: LED High Bay Light
+          - generic:
+            - paragraph: Minglu Lighting Basketball, Tennis, Badminton Court Light UFO LED High Bay Light. IP65/IP66 waterproof rated for all-weather outdoor use…
+        - generic [ref=e66]:
+          - heading [level=3] [ref=e67]:
+            - link "Basketball, Tennis, Badminton Court Light UFO LED High Bay Light" [ref=e68] [cursor=pointer]:
+              - /url: ../product/p132.html
+          - link "WhatsApp" [ref=e70] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20Basketball%2C%20Tennis%2C%20Badminton%20Court%20Light%20UFO%20LED%20High%20Bay%20Light
+      - generic [ref=e73]:
+        - 'link "High lumen ip65 outdoor waterproof 100w 150w 200w ufo led high bay light LED High Bay Light Minglu Lighting High lumen ip65 outdoor waterproof 100w 150w 200w ufo led high bay light: commercial-grade LED High Bay Light with factory-direct pricing from Shenzhen." [ref=e74] [cursor=pointer]':
+          - /url: ../product/p133.html
+          - img "High lumen ip65 outdoor waterproof 100w 150w 200w ufo led high bay light" [ref=e75]
+          - generic [ref=e76]: LED High Bay Light
+          - generic:
+            - paragraph: "Minglu Lighting High lumen ip65 outdoor waterproof 100w 150w 200w ufo led high bay light: commercial-grade LED High Bay Light with factory-direct pricing from Shenzhen."
+        - generic [ref=e77]:
+          - heading [level=3] [ref=e78]:
+            - link "High lumen ip65 outdoor waterproof 100w 150w 200w ufo led high bay light" [ref=e79] [cursor=pointer]:
+              - /url: ../product/p133.html
+          - link "WhatsApp" [ref=e81] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20High%20lumen%20ip65%20outdoor%20waterproof%20100w%20150w%20200w%20ufo%20led%20high%20bay%20light
+    - generic [ref=e84]:
+      - heading "Need a Custom Quote for LED High Bay Lights?" [level=3] [ref=e85]
+      - paragraph [ref=e86]: Contact us for competitive pricing, spec sheets, and lead times. Flexible MOQ starting from 10 units.
+      - link "Chat on WhatsApp" [ref=e87] [cursor=pointer]:
+        - /url: https://wa.me/8618098910947
+  - contentinfo [ref=e90]:
+    - generic [ref=e91]:
+      - generic [ref=e92]:
+        - generic [ref=e93]:
+          - generic [ref=e94]:
+            - img "Minglu Lighting" [ref=e95]
+            - generic [ref=e96]: Minglu Lighting
+          - paragraph [ref=e97]: Premium commercial solar and LED outdoor lighting manufacturer. Supplying reliable, sustainable lighting solutions worldwide.
+          - generic [ref=e98]:
+            - link "Facebook" [ref=e99] [cursor=pointer]:
+              - /url: https://www.facebook.com/minglulighting
+              - text: f
+            - link "Instagram" [ref=e100] [cursor=pointer]:
+              - /url: https://www.instagram.com/minglulighting
+              - text: ig
+            - link "WhatsApp" [ref=e101] [cursor=pointer]:
+              - /url: https://wa.me/8618098910947
+              - text: wa
+        - generic [ref=e102]:
+          - heading "Products" [level=4] [ref=e103]
+          - generic [ref=e104]:
+            - link "Solar Street Light" [ref=e105] [cursor=pointer]:
+              - /url: ../category/solar-street-light.html
+            - link "Solar Garden Light" [ref=e106] [cursor=pointer]:
+              - /url: ../category/solar-garden-light.html
+            - link "Solar Lawn Light" [ref=e107] [cursor=pointer]:
+              - /url: ../category/solar-lawn-light.html
+            - link "Solar Pillar Light" [ref=e108] [cursor=pointer]:
+              - /url: ../category/solar-pillar-light.html
+            - link "Solar Wall Light" [ref=e109] [cursor=pointer]:
+              - /url: ../category/solar-wall-light.html
+            - link "Solar Strip Light" [ref=e110] [cursor=pointer]:
+              - /url: ../category/solar-strip-light.html
+        - generic [ref=e111]:
+          - heading "Company" [level=4] [ref=e112]
+          - link "About Us" [ref=e113] [cursor=pointer]:
+            - /url: ../about.html
+          - link "Projects" [ref=e114] [cursor=pointer]:
+            - /url: ../projects.html
+          - link "Blog" [ref=e115] [cursor=pointer]:
+            - /url: ../blog.html
+          - link "Contact" [ref=e116] [cursor=pointer]:
+            - /url: ../contact.html
+          - link "FAQ" [ref=e117] [cursor=pointer]:
+            - /url: ../faq.html
+          - link "Privacy Policy" [ref=e118] [cursor=pointer]:
+            - /url: ../privacy.html
+        - generic [ref=e119]:
+          - heading "Contact" [level=4] [ref=e120]
+          - 'link "Phone: +86 18098910947" [ref=e121] [cursor=pointer]':
+            - /url: tel:+8618098910947
+          - 'link "WhatsApp: +86 18098910947" [ref=e122] [cursor=pointer]':
+            - /url: https://wa.me/8618098910947
+          - 'link "Email: minglulighting@gmail.com" [ref=e123] [cursor=pointer]':
+            - /url: mailto:minglulighting@gmail.com
+          - 'link "Address: No.12, Xichong East Road, Henglan Town, Zhongshan City, Guangdong, China" [ref=e124] [cursor=pointer]':
+            - /url: "#"
+      - generic [ref=e125]:
+        - generic [ref=e126]: © 2026 Minglu Lighting. All rights reserved.
+        - generic [ref=e127]:
+          - generic [ref=e128]: ISO 9001
+          - generic [ref=e129]: CE
+          - generic [ref=e130]: RoHS
+  - generic [ref=e132]:
+    - paragraph [ref=e133]:
+      - text: We use cookies to improve your experience. By continuing, you agree to our
+      - link "Privacy Policy" [ref=e134] [cursor=pointer]:
+        - /url: /privacy.html
+      - text: .
+    - button "Accept" [ref=e135] [cursor=pointer]

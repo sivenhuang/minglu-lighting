@@ -1,0 +1,328 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "Minglu Lighting Logo Minglu Lighting" [ref=e4] [cursor=pointer]:
+        - /url: ../index.html
+        - img "Minglu Lighting Logo" [ref=e5]
+        - generic [ref=e6]: Minglu Lighting
+      - navigation [ref=e7]:
+        - link "Home" [ref=e8] [cursor=pointer]:
+          - /url: ../index.html
+        - link "Products ▾" [ref=e10] [cursor=pointer]:
+          - /url: ../products.html
+        - link "Projects" [ref=e11] [cursor=pointer]:
+          - /url: ../projects.html
+        - link "Blog" [ref=e12] [cursor=pointer]:
+          - /url: ../blog.html
+        - link "About" [ref=e13] [cursor=pointer]:
+          - /url: ../about.html
+        - link "Contact" [ref=e14] [cursor=pointer]:
+          - /url: ../contact.html
+      - link "Quick Quote" [ref=e16] [cursor=pointer]:
+        - /url: ../contact.html
+  - generic [ref=e18]:
+    - heading "M2-150W led flood light fixtures" [level=1] [ref=e19]
+    - paragraph [ref=e20]: LED Flood Light - Professional grade solar & LED lighting solution
+  - generic [ref=e22]:
+    - generic [ref=e23]:
+      - generic [ref=e24]:
+        - generic [ref=e25]:
+          - img "M2-150W led flood light fixtures - Main Image" [ref=e26]
+          - button "Previous image" [ref=e27] [cursor=pointer]: ‹
+          - button "Next image" [ref=e28] [cursor=pointer]: ›
+        - generic [ref=e29]:
+          - button "Scroll thumbnails left" [ref=e30] [cursor=pointer]: ‹
+          - generic [ref=e31]:
+            - img "M2-150W led flood light fixtures thumbnail 1" [ref=e33] [cursor=pointer]
+            - img "M2-150W led flood light fixtures thumbnail 2" [ref=e35] [cursor=pointer]
+            - img "M2-150W led flood light fixtures thumbnail 3" [ref=e37] [cursor=pointer]
+            - img "M2-150W led flood light fixtures thumbnail 4" [ref=e39] [cursor=pointer]
+          - button "Scroll thumbnails right" [ref=e40] [cursor=pointer]: ›
+      - generic [ref=e41]:
+        - heading "M2-150W led flood light fixtures" [level=2] [ref=e42]
+        - generic [ref=e43]:
+          - heading "Features" [level=3] [ref=e44]
+          - list [ref=e45]:
+            - listitem [ref=e46]: IP65/IP66 waterproof rated for all-weather outdoor use
+            - listitem [ref=e47]: High-efficiency 2W-150W LED lighting technology
+            - listitem [ref=e48]: Durable construction with premium materials for long service life
+            - listitem [ref=e49]: Easy installation with standard mounting options
+            - listitem [ref=e50]: Excellent heat dissipation for optimal performance
+            - listitem [ref=e51]: Flicker-free illumination with high CRI for true color rendering
+            - listitem [ref=e52]: Certified quality meeting international standards
+        - generic [ref=e53]:
+          - link "Get a Quote" [ref=e54] [cursor=pointer]:
+            - /url: ../contact.html?product=M2-150W%20led%20flood%20light%20fixtures
+          - link "Inquiry on WhatsApp" [ref=e55] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20M2-150W%20led%20flood%20light%20fixtures
+    - generic [ref=e58]:
+      - heading "Product Details" [level=2] [ref=e59]
+      - generic [ref=e60]:
+        - img "M2-150W led flood light fixtures detail" [ref=e61]
+        - img "M2-150W led flood light fixtures detail" [ref=e62]
+        - img "M2-150W led flood light fixtures detail" [ref=e63]
+        - img "M2-150W led flood light fixtures detail" [ref=e64]
+        - img "M2-150W led flood light fixtures detail" [ref=e65]
+        - img "M2-150W led flood light fixtures detail" [ref=e66]
+        - img "M2-150W led flood light fixtures detail" [ref=e67]
+        - img "M2-150W led flood light fixtures detail" [ref=e68]
+        - img "M2-150W led flood light fixtures detail" [ref=e69]
+        - img "M2-150W led flood light fixtures detail" [ref=e70]
+  - generic [ref=e73]:
+    - generic [ref=e74]:
+      - generic [ref=e75]: M2-150W
+      - heading "Technical Specifications" [level=2] [ref=e76]
+    - table [ref=e77]:
+      - rowgroup [ref=e78]:
+        - row [ref=e79]:
+          - cell "General" [ref=e80]
+        - row [ref=e81]:
+          - cell "Model" [ref=e82]
+          - cell "M2-150W led flood light fixtures" [ref=e83]
+        - row [ref=e84]:
+          - cell "Rated Power" [ref=e85]
+          - cell "2W-150W" [ref=e86]
+        - row [ref=e87]:
+          - cell "Material" [ref=e88]
+          - cell "Aluminum Alloy" [ref=e89]
+        - row [ref=e90]:
+          - cell "Color Options" [ref=e91]
+          - cell "Black / Grey / White" [ref=e92]
+        - row [ref=e93]:
+          - cell "Certifications" [ref=e94]
+          - cell "RoHS, CE, ISO 9001" [ref=e95]
+        - row [ref=e96]:
+          - cell "Warranty" [ref=e97]
+          - cell "3 years" [ref=e98]
+        - row [ref=e99]:
+          - cell "Electrical" [ref=e100]
+        - row [ref=e101]:
+          - cell "Input Voltage" [ref=e102]
+          - cell "AC 85–265V / 100–277V" [ref=e103]
+        - row [ref=e104]:
+          - cell "Power Factor" [ref=e105]
+          - cell ">0.95" [ref=e106]
+        - row [ref=e107]:
+          - cell "Driver" [ref=e108]
+          - cell "Constant-current, surge-protected" [ref=e109]
+        - row [ref=e110]:
+          - cell "Dimming" [ref=e111]
+          - cell "0–10V / DALI (optional)" [ref=e112]
+        - row [ref=e113]:
+          - cell "LED Light" [ref=e114]
+        - row [ref=e115]:
+          - cell "LED Chip" [ref=e116]
+          - cell "High-efficiency SMD LEDs" [ref=e117]
+        - row [ref=e118]:
+          - cell "Initial Luminous Flux" [ref=e119]
+          - cell "Model-specific (see rated power)" [ref=e120]
+        - row [ref=e121]:
+          - cell "Color Temperature" [ref=e122]
+          - cell "3000K–6500K (optional)" [ref=e123]
+        - row [ref=e124]:
+          - cell "Beam Angle" [ref=e125]
+          - cell "Wide-angle, model-specific" [ref=e126]
+        - row [ref=e127]:
+          - cell "Performance" [ref=e128]
+        - row [ref=e129]:
+          - cell "Ingress Protection" [ref=e130]
+          - cell "IP65" [ref=e131]
+        - row [ref=e132]:
+          - cell "Working Temperature" [ref=e133]
+          - cell "-20°C ~ 60°C" [ref=e134]
+        - row [ref=e135]:
+          - cell "Mechanical" [ref=e136]
+        - row [ref=e137]:
+          - cell "Mounting" [ref=e138]
+          - cell "3–8 m (model-specific); wall- or pole-mount" [ref=e139]
+        - row [ref=e140]:
+          - cell "Dimensions" [ref=e141]
+          - cell "Model-specific" [ref=e142]
+        - row [ref=e143]:
+          - cell "Net Weight" [ref=e144]
+          - cell "Model-specific" [ref=e145]
+  - generic [ref=e147]:
+    - generic [ref=e148]:
+      - generic [ref=e149]: Overview
+      - heading "About the M2-150W led flood light fixtures" [level=2] [ref=e150]
+    - paragraph [ref=e151]:
+      - text: The
+      - strong [ref=e152]: M2-150W led flood light fixtures
+      - text: is a commercial-grade led flood light engineered by Minglu Lighting for reliable, energy-efficient outdoor illumination. Built with high-efficiency LED technology and a durable, weather-resistant housing, it delivers consistent performance for municipal, commercial, and residential projects.
+    - generic [ref=e153]:
+      - generic [ref=e154]:
+        - heading "Typical Applications" [level=3] [ref=e155]
+        - list [ref=e156]:
+          - listitem [ref=e157]: ✓ Building facades
+          - listitem [ref=e158]: ✓ Sports courts & stadiums
+          - listitem [ref=e159]: ✓ Warehouses & loading docks
+          - listitem [ref=e160]: ✓ Construction sites
+          - listitem [ref=e161]: ✓ Billboards & signage
+      - generic [ref=e162]:
+        - heading "Why Choose Minglu Lighting" [level=3] [ref=e163]
+        - list [ref=e164]:
+          - listitem [ref=e165]: ✓ ISO 9001, CE & RoHS certified for global compliance
+          - listitem [ref=e166]: ✓ OEM/ODM customization with factory-direct pricing
+          - listitem [ref=e167]: ✓ 5-year warranty backed by dedicated technical support
+          - listitem [ref=e168]: ✓ Fast worldwide shipping from our Shenzhen manufacturing base
+  - generic [ref=e170]:
+    - generic [ref=e171]:
+      - generic [ref=e172]: FAQ
+      - heading "M2-150W — FAQs" [level=2] [ref=e173]
+    - generic [ref=e174]:
+      - group [ref=e175]:
+        - generic "Is the M2-150W light waterproof? What is its IP rating? −" [ref=e176] [cursor=pointer]
+        - generic [ref=e177]:
+          - text: Yes. The M2-150W is rated
+          - strong [ref=e178]: IP65
+          - text: impact protection, with a durable aluminum housing and PC lens. It is built to withstand rain, dust, heat and year-round outdoor use.
+      - group [ref=e179]:
+        - generic "How is the M2-150W powered? +" [ref=e180] [cursor=pointer]
+      - group [ref=e181]:
+        - generic "How bright is the M2-150W and can I choose the color temperature? +" [ref=e182] [cursor=pointer]
+      - group [ref=e183]:
+        - generic "What control options does the M2-150W support? +" [ref=e184] [cursor=pointer]
+      - group [ref=e185]:
+        - generic "What certifications does the M2-150W have and what is the warranty? +" [ref=e186] [cursor=pointer]
+      - group [ref=e187]:
+        - generic "How is the M2-150W mounted? +" [ref=e188] [cursor=pointer]
+      - group [ref=e189]:
+        - generic "Can the M2-150W be customized for my project (OEM/ODM)? +" [ref=e190] [cursor=pointer]
+      - group [ref=e191]:
+        - generic "What applications is the M2-150W suitable for? +" [ref=e192] [cursor=pointer]
+      - generic [ref=e193]:
+        - heading "Still have questions about the M2-150W?" [level=2] [ref=e194]
+        - paragraph [ref=e195]: Our team usually replies within 24 hours. Get a free quote or technical advice.
+        - generic [ref=e196]:
+          - link "Chat on WhatsApp" [ref=e197] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947
+          - link "Contact Us" [ref=e198] [cursor=pointer]:
+            - /url: ../contact.html
+  - generic [ref=e200]:
+    - generic [ref=e201]:
+      - generic [ref=e202]: Related
+      - heading "Related Products" [level=2] [ref=e203]
+    - generic [ref=e204]:
+      - generic [ref=e205]:
+        - link [ref=e206] [cursor=pointer]:
+          - /url: p144.html
+          - img "LFL-1 LED flood light" [ref=e208]
+        - generic [ref=e209]:
+          - link:
+            - /url: p144.html
+          - heading [level=3] [ref=e210]:
+            - link:
+              - /url: p144.html
+            - link "LFL-1 LED flood light" [ref=e211] [cursor=pointer]:
+              - /url: p144.html
+          - paragraph [ref=e212]: LED Flood Light
+      - generic [ref=e213]:
+        - link [ref=e214] [cursor=pointer]:
+          - /url: p114.html
+          - img "100w waterproof ip66 high power led floodlight lens daylight white 6000k" [ref=e216]
+        - generic [ref=e217]:
+          - link:
+            - /url: p114.html
+          - heading [level=3] [ref=e218]:
+            - link:
+              - /url: p114.html
+            - link "100w waterproof ip66 high power led floodlight lens daylight white 6000k" [ref=e219] [cursor=pointer]:
+              - /url: p114.html
+          - paragraph [ref=e220]: LED Flood Light
+      - generic [ref=e221]:
+        - link [ref=e222] [cursor=pointer]:
+          - /url: p115.html
+          - img "150 watt led flood light" [ref=e224]
+        - generic [ref=e225]:
+          - link:
+            - /url: p115.html
+          - heading [level=3] [ref=e226]:
+            - link:
+              - /url: p115.html
+            - link "150 watt led flood light" [ref=e227] [cursor=pointer]:
+              - /url: p115.html
+          - paragraph [ref=e228]: LED Flood Light
+  - contentinfo [ref=e229]:
+    - generic [ref=e230]:
+      - generic [ref=e231]:
+        - generic [ref=e232]:
+          - generic [ref=e233]:
+            - img "Minglu Lighting" [ref=e234]
+            - generic [ref=e235]: Minglu Lighting
+          - paragraph [ref=e236]: Premium commercial solar and LED outdoor lighting manufacturer. Supplying reliable, sustainable lighting solutions worldwide.
+          - generic [ref=e237]:
+            - link "Facebook" [ref=e238] [cursor=pointer]:
+              - /url: https://www.facebook.com/minglulighting
+              - text: f
+            - link "Instagram" [ref=e239] [cursor=pointer]:
+              - /url: https://www.instagram.com/minglulighting
+              - text: ig
+            - link "WhatsApp" [ref=e240] [cursor=pointer]:
+              - /url: https://wa.me/8618098910947
+              - text: wa
+        - generic [ref=e241]:
+          - heading "Products" [level=4] [ref=e242]
+          - generic [ref=e243]:
+            - link "Solar Street Light" [ref=e244] [cursor=pointer]:
+              - /url: ../category/solar-street-light.html
+            - link "Solar Garden Light" [ref=e245] [cursor=pointer]:
+              - /url: ../category/solar-garden-light.html
+            - link "Solar Lawn Light" [ref=e246] [cursor=pointer]:
+              - /url: ../category/solar-lawn-light.html
+            - link "Solar Pillar Light" [ref=e247] [cursor=pointer]:
+              - /url: ../category/solar-pillar-light.html
+            - link "Solar Wall Light" [ref=e248] [cursor=pointer]:
+              - /url: ../category/solar-wall-light.html
+            - link "Solar Strip Light" [ref=e249] [cursor=pointer]:
+              - /url: ../category/solar-strip-light.html
+            - link "Solar Table & Chair" [ref=e250] [cursor=pointer]:
+              - /url: ../category/solar-table-chair.html
+            - link "Solar Flood Light" [ref=e251] [cursor=pointer]:
+              - /url: ../category/solar-flood-light.html
+            - link "Solar Light Tower" [ref=e252] [cursor=pointer]:
+              - /url: ../category/solar-light-tower.html
+            - link "LED Street Light" [ref=e253] [cursor=pointer]:
+              - /url: ../category/led-street-light.html
+            - link "LED Flood Light" [ref=e254] [cursor=pointer]:
+              - /url: ../category/led-flood-light.html
+            - link "LED High Bay Light" [ref=e255] [cursor=pointer]:
+              - /url: ../category/led-high-bay-light.html
+        - generic [ref=e256]:
+          - heading "Company" [level=4] [ref=e257]
+          - link "About Us" [ref=e258] [cursor=pointer]:
+            - /url: ../about.html
+          - link "Projects" [ref=e259] [cursor=pointer]:
+            - /url: ../projects.html
+          - link "Blog" [ref=e260] [cursor=pointer]:
+            - /url: ../blog.html
+          - link "FAQ" [ref=e261] [cursor=pointer]:
+            - /url: ../faq.html
+          - link "Contact" [ref=e262] [cursor=pointer]:
+            - /url: ../contact.html
+          - link "Privacy Policy" [ref=e263] [cursor=pointer]:
+            - /url: ../privacy.html
+        - generic [ref=e264]:
+          - heading "Contact" [level=4] [ref=e265]
+          - 'link "Phone: +86 18098910947" [ref=e266] [cursor=pointer]':
+            - /url: tel:+8618098910947
+          - 'link "WhatsApp: +86 18098910947" [ref=e267] [cursor=pointer]':
+            - /url: https://wa.me/8618098910947
+          - 'link "Email: minglulighting@gmail.com" [ref=e268] [cursor=pointer]':
+            - /url: mailto:minglulighting@gmail.com
+          - 'link "Address: No.12, Xichong East Road, Henglan Town, Zhongshan City, Guangdong, China" [ref=e269] [cursor=pointer]':
+            - /url: "#"
+      - generic [ref=e270]:
+        - generic [ref=e271]: © 2026 Minglu Lighting. All rights reserved.
+        - generic [ref=e272]:
+          - generic [ref=e273]: ISO 9001
+          - generic [ref=e274]: CE
+          - generic [ref=e275]: RoHS
+  - link "Chat Now" [ref=e276] [cursor=pointer]:
+    - /url: https://wa.me/8618098910947
+  - generic [ref=e281]:
+    - paragraph [ref=e282]:
+      - text: We use cookies to improve your experience. By continuing, you agree to our
+      - link "Privacy Policy" [ref=e283] [cursor=pointer]:
+        - /url: /privacy.html
+      - text: .
+    - button "Accept" [ref=e284] [cursor=pointer]

@@ -1,0 +1,1402 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "Minglu Lighting Minglu Lighting" [ref=e4] [cursor=pointer]:
+        - /url: index.html
+        - img "Minglu Lighting" [ref=e5]
+        - generic [ref=e6]: Minglu Lighting
+      - navigation [ref=e7]:
+        - link "Home" [ref=e8] [cursor=pointer]:
+          - /url: index.html
+        - link "Products ▾" [ref=e10] [cursor=pointer]:
+          - /url: products.html
+        - link "Projects" [ref=e11] [cursor=pointer]:
+          - /url: projects.html
+        - link "Blog" [ref=e12] [cursor=pointer]:
+          - /url: blog.html
+        - link "About" [ref=e13] [cursor=pointer]:
+          - /url: about.html
+        - link "Contact" [ref=e14] [cursor=pointer]:
+          - /url: contact.html
+      - link "Quick Quote" [ref=e16] [cursor=pointer]:
+        - /url: contact.html
+  - generic [ref=e18]:
+    - heading "Our Products" [level=1] [ref=e19]
+    - paragraph [ref=e20]: Professional solar and LED outdoor lighting for commercial and municipal projects worldwide
+  - generic [ref=e22]:
+    - generic [ref=e23]:
+      - button "All Products" [ref=e24] [cursor=pointer]
+      - button "Solar Street Light" [ref=e25] [cursor=pointer]
+      - button "Solar Garden Light" [ref=e26] [cursor=pointer]
+      - button "Solar Lawn Light" [ref=e27] [cursor=pointer]
+      - button "Solar Pillar Light" [ref=e28] [cursor=pointer]
+      - button "Solar Wall Light" [ref=e29] [cursor=pointer]
+      - button "Solar Strip Light" [ref=e30] [cursor=pointer]
+      - button "Solar Table & Chair" [ref=e31] [cursor=pointer]
+      - button "Solar Flood Light" [ref=e32] [cursor=pointer]
+      - button "Solar Light Tower" [ref=e33] [cursor=pointer]
+      - button "LED Street Light" [ref=e34] [cursor=pointer]
+      - button "LED Flood Light" [ref=e35] [cursor=pointer]
+      - button "LED High Bay Light" [ref=e36] [cursor=pointer]
+    - generic [ref=e37]:
+      - generic [ref=e38]:
+        - link "TR408 All in one solar street light Solar Street Light Minglu Lighting TR348 All in one solar street light 80W 100W All in one solar street light is a new kind of solar led street light for the road lighting. Its solar panel,LED lamp, controller, battery all in one box. High quality,competitive prices and fast delivery." [ref=e39] [cursor=pointer]:
+          - /url: product/p134.html
+          - img "TR408 All in one solar street light" [ref=e40]
+          - generic [ref=e41]: Solar Street Light
+          - generic:
+            - paragraph: Minglu Lighting TR348 All in one solar street light 80W 100W All in one solar street light is a new kind of solar led street light for the road lighting. Its solar panel,LED lamp, controller, battery all in one box. High quality,competitive prices and fast delivery.
+        - generic [ref=e42]:
+          - heading [level=3] [ref=e43]:
+            - link "TR408 All in one solar street light" [ref=e44] [cursor=pointer]:
+              - /url: product/p134.html
+          - link "WhatsApp" [ref=e46] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20TR408%20All%20in%20one%20solar%20street%20light
+      - generic [ref=e49]:
+        - 'link "TR348 with camera All in one solar street light Solar Street Light Minglu Lighting TR348 with camera: TR348-B with Camera 100W, TR348-C with Camera 120W, with Philips SMD 3030 144pcs LEDs at 160 lm/W, 5V/70W or 18V/70W solar panel and 3.2V/90Ah or 12.8V/24Ah battery. Factory-direct pricing from Shenzhen." [ref=e50] [cursor=pointer]':
+          - /url: product/p137.html
+          - img "TR348 with camera All in one solar street light" [ref=e51]
+          - generic [ref=e52]: Solar Street Light
+          - generic:
+            - paragraph: "Minglu Lighting TR348 with camera: TR348-B with Camera 100W, TR348-C with Camera 120W, with Philips SMD 3030 144pcs LEDs at 160 lm/W, 5V/70W or 18V/70W solar panel and 3.2V/90Ah or 12.8V/24Ah battery. Factory-direct pricing from Shenzhen."
+        - generic [ref=e53]:
+          - heading [level=3] [ref=e54]:
+            - link "TR348 with camera All in one solar street light" [ref=e55] [cursor=pointer]:
+              - /url: product/p137.html
+          - link "WhatsApp" [ref=e57] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20TR348%20with%20camera%20All%20in%20one%20solar%20street%20light
+      - generic [ref=e60]:
+        - 'link "TL All in one solar street light Solar Street Light Minglu Lighting TL: TL35125 100W, TL41145 150W, with Philips SMD 3030 140pcs LEDs at 180 lm/W, 5V/80W or 18V/80W solar panel and 3.2V/90Ah or 12.8V/30Ah battery. Factory-direct pricing from Shenzhen." [ref=e61] [cursor=pointer]':
+          - /url: product/p135.html
+          - img "TL All in one solar street light" [ref=e62]
+          - generic [ref=e63]: Solar Street Light
+          - generic:
+            - paragraph: "Minglu Lighting TL: TL35125 100W, TL41145 150W, with Philips SMD 3030 140pcs LEDs at 180 lm/W, 5V/80W or 18V/80W solar panel and 3.2V/90Ah or 12.8V/30Ah battery. Factory-direct pricing from Shenzhen."
+        - generic [ref=e64]:
+          - heading [level=3] [ref=e65]:
+            - link "TL All in one solar street light" [ref=e66] [cursor=pointer]:
+              - /url: product/p135.html
+          - link "WhatsApp" [ref=e68] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20TL%20All%20in%20one%20solar%20street%20light
+      - generic [ref=e71]:
+        - 'link "BY-A/B/C All in two solar street light Solar Street Light Minglu Lighting BY-A/B/C all in two solar street light: 100W/150W/200W, Philips SMD 5050 72pcs LEDs at 180 lm/W, LiFePO4 12.8V/45Ah to 25.6V/45Ah, 36V/100W-250W monocrystalline panel, MPPT, IP65, 3-year warranty." [ref=e72] [cursor=pointer]':
+          - /url: product/p138.html
+          - img "BY-A/B/C All in two solar street light" [ref=e73]
+          - generic [ref=e74]: Solar Street Light
+          - generic:
+            - paragraph: "Minglu Lighting BY-A/B/C all in two solar street light: 100W/150W/200W, Philips SMD 5050 72pcs LEDs at 180 lm/W, LiFePO4 12.8V/45Ah to 25.6V/45Ah, 36V/100W-250W monocrystalline panel, MPPT, IP65, 3-year warranty."
+        - generic [ref=e75]:
+          - heading [level=3] [ref=e76]:
+            - link "BY-A/B/C All in two solar street light" [ref=e77] [cursor=pointer]:
+              - /url: product/p138.html
+          - link "WhatsApp" [ref=e79] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20BY-A%2FB%2FC%20All%20in%20two%20solar%20street%20light
+      - generic [ref=e82]:
+        - 'link "TK348 All in one solar street light Solar Street Light Minglu Lighting TK348: TK348-A 80W, TK348-B 100W, TK348-C 120W, with Philips SMD 3030 96pcs LEDs at 180 lm/W, 5V/50W or 18V/50W solar panel and 3.2V/75Ah or 12.8V/18Ah battery. Factory-direct pricing from Shenzhen." [ref=e83] [cursor=pointer]':
+          - /url: product/p136.html
+          - img "TK348 All in one solar street light" [ref=e84]
+          - generic [ref=e85]: Solar Street Light
+          - generic:
+            - paragraph: "Minglu Lighting TK348: TK348-A 80W, TK348-B 100W, TK348-C 120W, with Philips SMD 3030 96pcs LEDs at 180 lm/W, 5V/50W or 18V/50W solar panel and 3.2V/75Ah or 12.8V/18Ah battery. Factory-direct pricing from Shenzhen."
+        - generic [ref=e86]:
+          - heading [level=3] [ref=e87]:
+            - link "TK348 All in one solar street light" [ref=e88] [cursor=pointer]:
+              - /url: product/p136.html
+          - link "WhatsApp" [ref=e90] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20TK348%20All%20in%20one%20solar%20street%20light
+      - generic [ref=e93]:
+        - 'link "TR300 All in one solar street light Solar Street Light Minglu Lighting TR300: TR300-A 60W, TR300-B 80W, TR300-C 100W, with Philips SMD 3030 96pcs LEDs at 180 lm/W, 5V/40W mono solar panel and 3.2V/45Ah LiFePO4 battery. Factory-direct pricing from Shenzhen." [ref=e94] [cursor=pointer]':
+          - /url: product/p9.html
+          - img "TR300 All in one solar street light" [ref=e95]
+          - generic [ref=e96]: Solar Street Light
+          - generic:
+            - paragraph: "Minglu Lighting TR300: TR300-A 60W, TR300-B 80W, TR300-C 100W, with Philips SMD 3030 96pcs LEDs at 180 lm/W, 5V/40W mono solar panel and 3.2V/45Ah LiFePO4 battery. Factory-direct pricing from Shenzhen."
+        - generic [ref=e97]:
+          - heading [level=3] [ref=e98]:
+            - link "TR300 All in one solar street light" [ref=e99] [cursor=pointer]:
+              - /url: product/p9.html
+          - link "WhatsApp" [ref=e101] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20TR300%20All%20in%20one%20solar%20street%20light
+      - generic [ref=e104]:
+        - 'link "TSP Solar street light Solar Street Light Minglu Lighting TSP Solar street light: TSP-100W 15V/100W, TSP-150W 22.5V/150W, TSP-200W 30V/200W, with LEDs, 15V/100W mono solar panel and battery. Factory-direct pricing from Shenzhen." [ref=e105] [cursor=pointer]':
+          - /url: product/p148.html
+          - img "TSP Solar street light" [ref=e106]
+          - generic [ref=e107]: Solar Street Light
+          - generic:
+            - paragraph: "Minglu Lighting TSP Solar street light: TSP-100W 15V/100W, TSP-150W 22.5V/150W, TSP-200W 30V/200W, with LEDs, 15V/100W mono solar panel and battery. Factory-direct pricing from Shenzhen."
+        - generic [ref=e108]:
+          - heading [level=3] [ref=e109]:
+            - link "TSP Solar street light" [ref=e110] [cursor=pointer]:
+              - /url: product/p148.html
+          - link "WhatsApp" [ref=e112] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20TSP%20Solar%20street%20light
+      - generic [ref=e115]:
+        - link "CF2040 All in one solar street light Solar Street Light Minglu Lighting CF2040 all-in-one solar street light, 15W, with Philips SMD 3030 LEDs at 180 lm/W, a 5V/15W monocrystalline solar panel and a 3.2V/15Ah LiFePO4 battery. MPPT control, IP65, 3-year warranty." [ref=e116] [cursor=pointer]:
+          - /url: product/p1.html
+          - img "CF2040 All in one solar street light" [ref=e117]
+          - generic [ref=e118]: Solar Street Light
+          - generic:
+            - paragraph: Minglu Lighting CF2040 all-in-one solar street light, 15W, with Philips SMD 3030 LEDs at 180 lm/W, a 5V/15W monocrystalline solar panel and a 3.2V/15Ah LiFePO4 battery. MPPT control, IP65, 3-year warranty.
+        - generic [ref=e119]:
+          - heading [level=3] [ref=e120]:
+            - link "CF2040 All in one solar street light" [ref=e121] [cursor=pointer]:
+              - /url: product/p1.html
+          - link "WhatsApp" [ref=e123] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20CF2040%20All%20in%20one%20solar%20street%20light
+      - generic [ref=e126]:
+        - link "TR248 All in one solar street light Solar Street Light Minglu Lighting TR248" [ref=e127] [cursor=pointer]:
+          - /url: product/p2.html
+          - img "TR248 All in one solar street light" [ref=e128]
+          - generic [ref=e129]: Solar Street Light
+          - generic:
+            - paragraph: Minglu Lighting TR248
+        - generic [ref=e130]:
+          - heading [level=3] [ref=e131]:
+            - link "TR248 All in one solar street light" [ref=e132] [cursor=pointer]:
+              - /url: product/p2.html
+          - link "WhatsApp" [ref=e134] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20TR248%20All%20in%20one%20solar%20street%20light
+      - generic [ref=e137]:
+        - 'link "LY30 All in one solar street light Solar Street Light Minglu Lighting LY30: LY-A 30W, LY-B 40W, LY-C 50W and more, with Philips SMD 5050 42pcs LEDs at 200 lm/W, 5V/25W mono solar panel and 3.2V/30Ah LiFePO4 battery. Factory-direct pricing from Shenzhen." [ref=e138] [cursor=pointer]':
+          - /url: product/p3.html
+          - img "LY30 All in one solar street light" [ref=e139]
+          - generic [ref=e140]: Solar Street Light
+          - generic:
+            - paragraph: "Minglu Lighting LY30: LY-A 30W, LY-B 40W, LY-C 50W and more, with Philips SMD 5050 42pcs LEDs at 200 lm/W, 5V/25W mono solar panel and 3.2V/30Ah LiFePO4 battery. Factory-direct pricing from Shenzhen."
+        - generic [ref=e141]:
+          - heading [level=3] [ref=e142]:
+            - link "LY30 All in one solar street light" [ref=e143] [cursor=pointer]:
+              - /url: product/p3.html
+          - link "WhatsApp" [ref=e145] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20LY30%20All%20in%20one%20solar%20street%20light
+      - generic [ref=e148]:
+        - 'link "CF3055 All in one solar street light Solar Street Light Minglu Lighting CF3055: 30W, with SMD 3535 100pcs LEDs at 180 lm/W, 5V/30W mono solar panel and 3.2V/30Ah LiFePO4 battery. Factory-direct pricing from Shenzhen." [ref=e149] [cursor=pointer]':
+          - /url: product/p5.html
+          - img "CF3055 All in one solar street light" [ref=e150]
+          - generic [ref=e151]: Solar Street Light
+          - generic:
+            - paragraph: "Minglu Lighting CF3055: 30W, with SMD 3535 100pcs LEDs at 180 lm/W, 5V/30W mono solar panel and 3.2V/30Ah LiFePO4 battery. Factory-direct pricing from Shenzhen."
+        - generic [ref=e152]:
+          - heading [level=3] [ref=e153]:
+            - link "CF3055 All in one solar street light" [ref=e154] [cursor=pointer]:
+              - /url: product/p5.html
+          - link "WhatsApp" [ref=e156] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20CF3055%20All%20in%20one%20solar%20street%20light
+      - generic [ref=e159]:
+        - 'link "TR248-A1/B1/C1 All in one solar street light Solar Street Light Minglu Lighting TR248-A1/B1/C1: 60W each, with Philips SMD 3030 144pcs LEDs at 180 lm/W, 5V/60W mono solar panel and 3.2V/75Ah LiFePO4 battery. Factory-direct pricing from Shenzhen." [ref=e160] [cursor=pointer]':
+          - /url: product/p6.html
+          - img "TR248-A1/B1/C1 All in one solar street light" [ref=e161]
+          - generic [ref=e162]: Solar Street Light
+          - generic:
+            - paragraph: "Minglu Lighting TR248-A1/B1/C1: 60W each, with Philips SMD 3030 144pcs LEDs at 180 lm/W, 5V/60W mono solar panel and 3.2V/75Ah LiFePO4 battery. Factory-direct pricing from Shenzhen."
+        - generic [ref=e163]:
+          - heading [level=3] [ref=e164]:
+            - link "TR248-A1/B1/C1 All in one solar street light" [ref=e165] [cursor=pointer]:
+              - /url: product/p6.html
+          - link "WhatsApp" [ref=e167] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20TR248-A1%2FB1%2FC1%20All%20in%20one%20solar%20street%20light
+      - generic [ref=e170]:
+        - 'link "TR248A All in one solar street light Solar Street Light Minglu Lighting TR248A: TR248-A 45W, with Philips SMD 3030 72pcs LEDs at 180 lm/W, 5V/30W mono solar panel and 3.2V/45Ah LiFePO4 battery. Factory-direct pricing from Shenzhen." [ref=e171] [cursor=pointer]':
+          - /url: product/p8.html
+          - img "TR248A All in one solar street light" [ref=e172]
+          - generic [ref=e173]: Solar Street Light
+          - generic:
+            - paragraph: "Minglu Lighting TR248A: TR248-A 45W, with Philips SMD 3030 72pcs LEDs at 180 lm/W, 5V/30W mono solar panel and 3.2V/45Ah LiFePO4 battery. Factory-direct pricing from Shenzhen."
+        - generic [ref=e174]:
+          - heading [level=3] [ref=e175]:
+            - link "TR248A All in one solar street light" [ref=e176] [cursor=pointer]:
+              - /url: product/p8.html
+          - link "WhatsApp" [ref=e178] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20TR248A%20All%20in%20one%20solar%20street%20light
+      - generic [ref=e181]:
+        - 'link "T4 All in one solar street light Solar Street Light Minglu Lighting T4: T4 40W, with Philips SMD 3030 96pcs LEDs at 180 lm/W, 18V/40W mono solar panel and 12V/20Ah Li battery. Factory-direct pricing from Shenzhen." [ref=e182] [cursor=pointer]':
+          - /url: product/p11.html
+          - img "T4 All in one solar street light" [ref=e183]
+          - generic [ref=e184]: Solar Street Light
+          - generic:
+            - paragraph: "Minglu Lighting T4: T4 40W, with Philips SMD 3030 96pcs LEDs at 180 lm/W, 18V/40W mono solar panel and 12V/20Ah Li battery. Factory-direct pricing from Shenzhen."
+        - generic [ref=e185]:
+          - heading [level=3] [ref=e186]:
+            - link "T4 All in one solar street light" [ref=e187] [cursor=pointer]:
+              - /url: product/p11.html
+          - link "WhatsApp" [ref=e189] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20T4%20All%20in%20one%20solar%20street%20light
+      - generic [ref=e192]:
+        - link "T13 All in one solar street light Solar Street Light Minglu Lighting T13 (CF3469) all-in-one solar street light, 30W, with SMD 3030 144pcs LEDs at 120 lm/W, a 5V/40W monocrystalline panel and a 3.2V/60Ah LiFePO4 battery. MPPT control, IP65, 3-year warranty." [ref=e193] [cursor=pointer]:
+          - /url: product/p13.html
+          - img "T13 All in one solar street light" [ref=e194]
+          - generic [ref=e195]: Solar Street Light
+          - generic:
+            - paragraph: Minglu Lighting T13 (CF3469) all-in-one solar street light, 30W, with SMD 3030 144pcs LEDs at 120 lm/W, a 5V/40W monocrystalline panel and a 3.2V/60Ah LiFePO4 battery. MPPT control, IP65, 3-year warranty.
+        - generic [ref=e196]:
+          - heading [level=3] [ref=e197]:
+            - link "T13 All in one solar street light" [ref=e198] [cursor=pointer]:
+              - /url: product/p13.html
+          - link "WhatsApp" [ref=e200] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20T13%20All%20in%20one%20solar%20street%20light
+      - generic [ref=e203]:
+        - 'link "MTR All in two solar street light Solar Street Light Minglu Lighting MTR: MTR-3M 80W 80W, MTR-3M 120W 120W, MTR-4M 150W 150W and more, with Philips SMD 3030 144pcs LEDs at 180 lm/W, 18V/100W mono solar panel and 12.8V/30Ah LiFePO4 battery. Factory-direct pricing from Shenzhen." [ref=e204] [cursor=pointer]':
+          - /url: product/p15.html
+          - img "MTR All in two solar street light" [ref=e205]
+          - generic [ref=e206]: Solar Street Light
+          - generic:
+            - paragraph: "Minglu Lighting MTR: MTR-3M 80W 80W, MTR-3M 120W 120W, MTR-4M 150W 150W and more, with Philips SMD 3030 144pcs LEDs at 180 lm/W, 18V/100W mono solar panel and 12.8V/30Ah LiFePO4 battery. Factory-direct pricing from Shenzhen."
+        - generic [ref=e207]:
+          - heading [level=3] [ref=e208]:
+            - link "MTR All in two solar street light" [ref=e209] [cursor=pointer]:
+              - /url: product/p15.html
+          - link "WhatsApp" [ref=e211] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20MTR%20All%20in%20two%20solar%20street%20light
+      - generic [ref=e214]:
+        - 'link "T5 All in one solar street light Solar Street Light Minglu Lighting T5: T5 50W, with Philips SMD 3030 144pcs LEDs at 180 lm/W, 18V/80W mono solar panel and 12.8V/24Ah Li battery. Factory-direct pricing from Shenzhen." [ref=e215] [cursor=pointer]':
+          - /url: product/p20.html
+          - img "T5 All in one solar street light" [ref=e216]
+          - generic [ref=e217]: Solar Street Light
+          - generic:
+            - paragraph: "Minglu Lighting T5: T5 50W, with Philips SMD 3030 144pcs LEDs at 180 lm/W, 18V/80W mono solar panel and 12.8V/24Ah Li battery. Factory-direct pricing from Shenzhen."
+        - generic [ref=e218]:
+          - heading [level=3] [ref=e219]:
+            - link "T5 All in one solar street light" [ref=e220] [cursor=pointer]:
+              - /url: product/p20.html
+          - link "WhatsApp" [ref=e222] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20T5%20All%20in%20one%20solar%20street%20light
+      - generic [ref=e225]:
+        - 'link "TR348 All in one solar street light Solar Street Light Minglu Lighting TR348: TR348-A 80W, TR348-B 100W, TR348-C 120W, with Philips SMD 3030 144pcs LEDs at 180 lm/W, 5V/50W or 18V/50W solar panel and 3.2V/75Ah or 12.8V/18Ah battery. Factory-direct pricing from Shenzhen." [ref=e226] [cursor=pointer]':
+          - /url: product/p22.html
+          - img "TR348 All in one solar street light" [ref=e227]
+          - generic [ref=e228]: Solar Street Light
+          - generic:
+            - paragraph: "Minglu Lighting TR348: TR348-A 80W, TR348-B 100W, TR348-C 120W, with Philips SMD 3030 144pcs LEDs at 180 lm/W, 5V/50W or 18V/50W solar panel and 3.2V/75Ah or 12.8V/18Ah battery. Factory-direct pricing from Shenzhen."
+        - generic [ref=e229]:
+          - heading [level=3] [ref=e230]:
+            - link "TR348 All in one solar street light" [ref=e231] [cursor=pointer]:
+              - /url: product/p22.html
+          - link "WhatsApp" [ref=e233] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20TR348%20All%20in%20one%20solar%20street%20light
+      - generic [ref=e236]:
+        - link "T12 All in one solar street light Solar Street Light Minglu Lighting T12 (CF2853) all-in-one solar street light, 15W, with SMD 3030 56pcs LEDs at 120 lm/W, a 5V/30W monocrystalline panel and a 3.2V/30Ah LiFePO4 battery. MPPT control, IP65, 3-year warranty." [ref=e237] [cursor=pointer]:
+          - /url: product/p23.html
+          - img "T12 All in one solar street light" [ref=e238]
+          - generic [ref=e239]: Solar Street Light
+          - generic:
+            - paragraph: Minglu Lighting T12 (CF2853) all-in-one solar street light, 15W, with SMD 3030 56pcs LEDs at 120 lm/W, a 5V/30W monocrystalline panel and a 3.2V/30Ah LiFePO4 battery. MPPT control, IP65, 3-year warranty.
+        - generic [ref=e240]:
+          - heading [level=3] [ref=e241]:
+            - link "T12 All in one solar street light" [ref=e242] [cursor=pointer]:
+              - /url: product/p23.html
+          - link "WhatsApp" [ref=e244] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20T12%20All%20in%20one%20solar%20street%20light
+      - generic [ref=e247]:
+        - 'link "PRL-6M/8M/10M/12M All in two solar street light Solar Street Light Minglu Lighting PRL-6M/8M/10M/12M: 100W / 150W / 200W / 250W, with Philips SMD 5050 72-108pcs LEDs at 200 lm/W, 6V/50W to 9V/90W mono solar panels and 3.2V/80Ah-150Ah LiFePO4 batteries." [ref=e248] [cursor=pointer]':
+          - /url: product/p26.html
+          - img "PRL-6M/8M/10M/12M All in two solar street light" [ref=e249]
+          - generic [ref=e250]: Solar Street Light
+          - generic:
+            - paragraph: "Minglu Lighting PRL-6M/8M/10M/12M: 100W / 150W / 200W / 250W, with Philips SMD 5050 72-108pcs LEDs at 200 lm/W, 6V/50W to 9V/90W mono solar panels and 3.2V/80Ah-150Ah LiFePO4 batteries."
+        - generic [ref=e251]:
+          - heading [level=3] [ref=e252]:
+            - link "PRL-6M/8M/10M/12M All in two solar street light" [ref=e253] [cursor=pointer]:
+              - /url: product/p26.html
+          - link "WhatsApp" [ref=e255] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20PRL-6M%2F8M%2F10M%2F12M%20All%20in%20two%20solar%20street%20light
+      - generic [ref=e258]:
+        - 'link "T6 All in one solar street light Solar Street Light Minglu Lighting T6: T6 80W, with Philips SMD 3030 192pcs LEDs at 180 lm/W, 18V/100W mono solar panel and 12V/42Ah Li battery. Factory-direct pricing from Shenzhen." [ref=e259] [cursor=pointer]':
+          - /url: product/p30.html
+          - img "T6 All in one solar street light" [ref=e260]
+          - generic [ref=e261]: Solar Street Light
+          - generic:
+            - paragraph: "Minglu Lighting T6: T6 80W, with Philips SMD 3030 192pcs LEDs at 180 lm/W, 18V/100W mono solar panel and 12V/42Ah Li battery. Factory-direct pricing from Shenzhen."
+        - generic [ref=e262]:
+          - heading [level=3] [ref=e263]:
+            - link "T6 All in one solar street light" [ref=e264] [cursor=pointer]:
+              - /url: product/p30.html
+          - link "WhatsApp" [ref=e266] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20T6%20All%20in%20one%20solar%20street%20light
+      - generic [ref=e269]:
+        - 'link "LY All in one solar street light Solar Street Light Minglu Lighting LY: LY-A 30W, LY-B 40W, LY-C 50W and more, with Philips SMD 5050 42pcs LEDs at 200 lm/W, 5V/25W mono solar panel and 3.2V/30Ah LiFePO4 battery. Factory-direct pricing from Shenzhen." [ref=e270] [cursor=pointer]':
+          - /url: product/p35.html
+          - img "LY All in one solar street light" [ref=e271]
+          - generic [ref=e272]: Solar Street Light
+          - generic:
+            - paragraph: "Minglu Lighting LY: LY-A 30W, LY-B 40W, LY-C 50W and more, with Philips SMD 5050 42pcs LEDs at 200 lm/W, 5V/25W mono solar panel and 3.2V/30Ah LiFePO4 battery. Factory-direct pricing from Shenzhen."
+        - generic [ref=e273]:
+          - heading [level=3] [ref=e274]:
+            - link "LY All in one solar street light" [ref=e275] [cursor=pointer]:
+              - /url: product/p35.html
+          - link "WhatsApp" [ref=e277] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20LY%20All%20in%20one%20solar%20street%20light
+      - generic [ref=e280]:
+        - link "T234 All in one solar street light Solar Street Light Minglu Lighting T234 series (T22/T23/T24) all-in-one solar street light, 50W/60W/80W, Philips SMD 3030 LEDs at 180 lm/W, monocrystalline panels and LiFePO4 batteries. MPPT control, IP65, 3-year warranty." [ref=e281] [cursor=pointer]:
+          - /url: product/p45.html
+          - img "T234 All in one solar street light" [ref=e282]
+          - generic [ref=e283]: Solar Street Light
+          - generic:
+            - paragraph: Minglu Lighting T234 series (T22/T23/T24) all-in-one solar street light, 50W/60W/80W, Philips SMD 3030 LEDs at 180 lm/W, monocrystalline panels and LiFePO4 batteries. MPPT control, IP65, 3-year warranty.
+        - generic [ref=e284]:
+          - heading [level=3] [ref=e285]:
+            - link "T234 All in one solar street light" [ref=e286] [cursor=pointer]:
+              - /url: product/p45.html
+          - link "WhatsApp" [ref=e288] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20T234%20All%20in%20one%20solar%20street%20light
+      - generic [ref=e291]:
+        - 'link "T52 All in one solar street light Solar Street Light Minglu Lighting T52: 60W, with Philips SMD 3030 144pcs LEDs at 180 lm/W, 18V/80W mono solar panel and 12V/30Ah Li battery. Factory-direct pricing from Shenzhen." [ref=e292] [cursor=pointer]':
+          - /url: product/p47.html
+          - img "T52 All in one solar street light" [ref=e293]
+          - generic [ref=e294]: Solar Street Light
+          - generic:
+            - paragraph: "Minglu Lighting T52: 60W, with Philips SMD 3030 144pcs LEDs at 180 lm/W, 18V/80W mono solar panel and 12V/30Ah Li battery. Factory-direct pricing from Shenzhen."
+        - generic [ref=e295]:
+          - heading [level=3] [ref=e296]:
+            - link "T52 All in one solar street light" [ref=e297] [cursor=pointer]:
+              - /url: product/p47.html
+          - link "WhatsApp" [ref=e299] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20T52%20All%20in%20one%20solar%20street%20light
+      - generic [ref=e302]:
+        - 'link "T7 All in one solar street light Solar Street Light Minglu Lighting T7: T7 100W, with Philips SMD 3030 192pcs LEDs at 180 lm/W, 36V/150W mono solar panel and 25.6V/30Ah LiFePO4 battery. Factory-direct pricing from Shenzhen." [ref=e303] [cursor=pointer]':
+          - /url: product/p54.html
+          - img "T7 All in one solar street light" [ref=e304]
+          - generic [ref=e305]: Solar Street Light
+          - generic:
+            - paragraph: "Minglu Lighting T7: T7 100W, with Philips SMD 3030 192pcs LEDs at 180 lm/W, 36V/150W mono solar panel and 25.6V/30Ah LiFePO4 battery. Factory-direct pricing from Shenzhen."
+        - generic [ref=e306]:
+          - heading [level=3] [ref=e307]:
+            - link "T7 All in one solar street light" [ref=e308] [cursor=pointer]:
+              - /url: product/p54.html
+          - link "WhatsApp" [ref=e310] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20T7%20All%20in%20one%20solar%20street%20light
+      - generic [ref=e313]:
+        - 'link "ML6T All in two solar street light Solar Street Light Minglu Lighting ML6T: ML6T-80W*2 / ML6T-100W*2 / ML6T-120W*3, with Philips SMD 3030 96-144pcs LEDs at 180 lm/W, 30V/100W-150W mono solar panels and 12.8V/25Ah-45Ah Li batteries." [ref=e314] [cursor=pointer]':
+          - /url: product/p139.html
+          - img "ML6T All in two solar street light" [ref=e315]
+          - generic [ref=e316]: Solar Street Light
+          - generic:
+            - paragraph: "Minglu Lighting ML6T: ML6T-80W*2 / ML6T-100W*2 / ML6T-120W*3, with Philips SMD 3030 96-144pcs LEDs at 180 lm/W, 30V/100W-150W mono solar panels and 12.8V/25Ah-45Ah Li batteries."
+        - generic [ref=e317]:
+          - heading [level=3] [ref=e318]:
+            - link "ML6T All in two solar street light" [ref=e319] [cursor=pointer]:
+              - /url: product/p139.html
+          - link "WhatsApp" [ref=e321] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20ML6T%20All%20in%20two%20solar%20street%20light
+      - generic [ref=e324]:
+        - 'link "CF All in one solar street light Solar Street Light Minglu Lighting CF: CF2040 15W, CF3055 30W, CF3078 45W, with Philips SMD 3030 28pcs LEDs at 180 lm/W, 5V/15W mono solar panel and 3.2V/15Ah LiFePO4 battery. Factory-direct pricing from Shenzhen." [ref=e325] [cursor=pointer]':
+          - /url: product/p140.html
+          - img "CF All in one solar street light" [ref=e326]
+          - generic [ref=e327]: Solar Street Light
+          - generic:
+            - paragraph: "Minglu Lighting CF: CF2040 15W, CF3055 30W, CF3078 45W, with Philips SMD 3030 28pcs LEDs at 180 lm/W, 5V/15W mono solar panel and 3.2V/15Ah LiFePO4 battery. Factory-direct pricing from Shenzhen."
+        - generic [ref=e328]:
+          - heading [level=3] [ref=e329]:
+            - link "CF All in one solar street light" [ref=e330] [cursor=pointer]:
+              - /url: product/p140.html
+          - link "WhatsApp" [ref=e332] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20CF%20All%20in%20one%20solar%20street%20light
+      - generic [ref=e335]:
+        - link "Solar garden light Solar Garden Light Minglu Lighting 6m To 12m Pole Solar LED Garden Light SG-670 Solar Garden Lights are solar powered lights that can be used as an emergency lighting system or as decorative accent lighting. They" [ref=e336] [cursor=pointer]:
+          - /url: product/p55.html
+          - img "Solar garden light" [ref=e337]
+          - generic [ref=e338]: Solar Garden Light
+          - generic:
+            - paragraph: Minglu Lighting 6m To 12m Pole Solar LED Garden Light SG-670 Solar Garden Lights are solar powered lights that can be used as an emergency lighting system or as decorative accent lighting. They
+        - generic [ref=e339]:
+          - heading [level=3] [ref=e340]:
+            - link "Solar garden light" [ref=e341] [cursor=pointer]:
+              - /url: product/p55.html
+          - link "WhatsApp" [ref=e343] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20Solar%20garden%20light
+      - generic [ref=e346]:
+        - 'link "Solar ground light Solar Garden Light Minglu Lighting Solar ground light: , with Philips SMD 3030 12pcs LEDs at 150 lm/W, 4.5V/2W mono solar panel and 3.7V/2000mAh battery. Factory-direct pricing from Shenzhen." [ref=e347] [cursor=pointer]':
+          - /url: product/p56.html
+          - img "Solar ground light" [ref=e348]
+          - generic [ref=e349]: Solar Garden Light
+          - generic:
+            - paragraph: "Minglu Lighting Solar ground light: , with Philips SMD 3030 12pcs LEDs at 150 lm/W, 4.5V/2W mono solar panel and 3.7V/2000mAh battery. Factory-direct pricing from Shenzhen."
+        - generic [ref=e350]:
+          - heading [level=3] [ref=e351]:
+            - link "Solar ground light" [ref=e352] [cursor=pointer]:
+              - /url: product/p56.html
+          - link "WhatsApp" [ref=e354] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20Solar%20ground%20light
+      - generic [ref=e357]:
+        - 'link "Solar buried light Solar Garden Light Minglu Lighting Solar buried light: , with Philips SMD 3030 20pcs LEDs at 150 lm/W, 5V/1.5W mono solar panel and 3.7V/2200mAh battery. Factory-direct pricing from Shenzhen." [ref=e358] [cursor=pointer]':
+          - /url: product/p57.html
+          - img "Solar buried light" [ref=e359]
+          - generic [ref=e360]: Solar Garden Light
+          - generic:
+            - paragraph: "Minglu Lighting Solar buried light: , with Philips SMD 3030 20pcs LEDs at 150 lm/W, 5V/1.5W mono solar panel and 3.7V/2200mAh battery. Factory-direct pricing from Shenzhen."
+        - generic [ref=e361]:
+          - heading [level=3] [ref=e362]:
+            - link "Solar buried light" [ref=e363] [cursor=pointer]:
+              - /url: product/p57.html
+          - link "WhatsApp" [ref=e365] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20Solar%20buried%20light
+      - generic [ref=e368]:
+        - 'link "Solar flood light Solar Flood Light Minglu Lighting Solar flood light: TX-36/TX-48" [ref=e369] [cursor=pointer]':
+          - /url: product/p58.html
+          - img "Solar flood light" [ref=e370]
+          - generic [ref=e371]: Solar Flood Light
+          - generic:
+            - paragraph: "Minglu Lighting Solar flood light: TX-36/TX-48"
+        - generic [ref=e372]:
+          - heading [level=3] [ref=e373]:
+            - link "Solar flood light" [ref=e374] [cursor=pointer]:
+              - /url: product/p58.html
+          - link "WhatsApp" [ref=e376] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20Solar%20flood%20light
+      - generic [ref=e379]:
+        - link "Solar Post Top Garden Light Solar Garden Light Minglu Lighting LS-500 Commercial Solar LED Post Top Garden Light Outdoor Waterproof Solar LED garden lights are outdoor lighting devices powered by solar radiation. They consist of a solar panel, LED" [ref=e380] [cursor=pointer]:
+          - /url: product/p60.html
+          - img "Solar Post Top Garden Light" [ref=e381]
+          - generic [ref=e382]: Solar Garden Light
+          - generic:
+            - paragraph: Minglu Lighting LS-500 Commercial Solar LED Post Top Garden Light Outdoor Waterproof Solar LED garden lights are outdoor lighting devices powered by solar radiation. They consist of a solar panel, LED
+        - generic [ref=e383]:
+          - heading [level=3] [ref=e384]:
+            - link "Solar Post Top Garden Light" [ref=e385] [cursor=pointer]:
+              - /url: product/p60.html
+          - link "WhatsApp" [ref=e387] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20Solar%20Post%20Top%20Garden%20Light
+      - generic [ref=e390]:
+        - 'link "Solar underground light Solar Garden Light Minglu Lighting Solar underground light: , with Philips SMD 3030 12pcs LEDs at 150 lm/W, 4.5V/2W mono solar panel and 3.7V/2000mAh battery. Factory-direct pricing from Shenzhen." [ref=e391] [cursor=pointer]':
+          - /url: product/p61.html
+          - img "Solar underground light" [ref=e392]
+          - generic [ref=e393]: Solar Garden Light
+          - generic:
+            - paragraph: "Minglu Lighting Solar underground light: , with Philips SMD 3030 12pcs LEDs at 150 lm/W, 4.5V/2W mono solar panel and 3.7V/2000mAh battery. Factory-direct pricing from Shenzhen."
+        - generic [ref=e394]:
+          - heading [level=3] [ref=e395]:
+            - link "Solar underground light" [ref=e396] [cursor=pointer]:
+              - /url: product/p61.html
+          - link "WhatsApp" [ref=e398] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20Solar%20underground%20light
+      - generic [ref=e401]:
+        - link "Solar spot light Solar Garden Light Minglu Lighting Smart Control System Auto On/Off Waterproof Solar Spot Lights Outdoor Garden Yard Pathway Driveway Pool Area Subscribe to get the latest on sales, new releases and more Copyright 2026" [ref=e402] [cursor=pointer]:
+          - /url: product/p63.html
+          - img "Solar spot light" [ref=e403]
+          - generic [ref=e404]: Solar Garden Light
+          - generic:
+            - paragraph: Minglu Lighting Smart Control System Auto On/Off Waterproof Solar Spot Lights Outdoor Garden Yard Pathway Driveway Pool Area Subscribe to get the latest on sales, new releases and more Copyright 2026
+        - generic [ref=e405]:
+          - heading [level=3] [ref=e406]:
+            - link "Solar spot light" [ref=e407] [cursor=pointer]:
+              - /url: product/p63.html
+          - link "WhatsApp" [ref=e409] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20Solar%20spot%20light
+      - generic [ref=e412]:
+        - link "Garden lights solar powered Solar Garden Light Subscribe to get the latest on sales, new releases and more Copyright 2026 Shenzhen Minglu Lighting Co., Ltd." [ref=e413] [cursor=pointer]:
+          - /url: product/p65.html
+          - img "Garden lights solar powered" [ref=e414]
+          - generic [ref=e415]: Solar Garden Light
+          - generic:
+            - paragraph: Subscribe to get the latest on sales, new releases and more Copyright 2026 Shenzhen Minglu Lighting Co., Ltd.
+        - generic [ref=e416]:
+          - heading [level=3] [ref=e417]:
+            - link "Garden lights solar powered" [ref=e418] [cursor=pointer]:
+              - /url: product/p65.html
+          - link "WhatsApp" [ref=e420] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20Garden%20lights%20solar%20powered
+      - generic [ref=e423]:
+        - link "Garden solar light Solar Garden Light Minglu Lighting SG-Y395 solar garden light outdoor Subscribe to get the latest on sales, new releases and more Copyright 2026 Shenzhen Minglu Lighting Co., Ltd." [ref=e424] [cursor=pointer]:
+          - /url: product/p66.html
+          - img "Garden solar light" [ref=e425]
+          - generic [ref=e426]: Solar Garden Light
+          - generic:
+            - paragraph: Minglu Lighting SG-Y395 solar garden light outdoor Subscribe to get the latest on sales, new releases and more Copyright 2026 Shenzhen Minglu Lighting Co., Ltd.
+        - generic [ref=e427]:
+          - heading [level=3] [ref=e428]:
+            - link "Garden solar light" [ref=e429] [cursor=pointer]:
+              - /url: product/p66.html
+          - link "WhatsApp" [ref=e431] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20Garden%20solar%20light
+      - generic [ref=e434]:
+        - 'link "Outdoor solar garden light Solar Garden Light outdoor solar garden light WATERPROOF and ANTI-CORROSION: IP65 waterproof outdoor solar garden light made of aluminum with frosted PVC lamp shape,high light trasnsmittance,anti-aging enable your solar" [ref=e435] [cursor=pointer]':
+          - /url: product/p68.html
+          - img "Outdoor solar garden light" [ref=e436]
+          - generic [ref=e437]: Solar Garden Light
+          - generic:
+            - paragraph: "outdoor solar garden light WATERPROOF and ANTI-CORROSION: IP65 waterproof outdoor solar garden light made of aluminum with frosted PVC lamp shape,high light trasnsmittance,anti-aging enable your solar"
+        - generic [ref=e438]:
+          - heading [level=3] [ref=e439]:
+            - link "Outdoor solar garden light" [ref=e440] [cursor=pointer]:
+              - /url: product/p68.html
+          - link "WhatsApp" [ref=e442] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20Outdoor%20solar%20garden%20light
+      - generic [ref=e445]:
+        - link "Solar garden lamp Solar Garden Light Minglu Lighting SG-485 solar lamp outdoor garden street Subscribe to get the latest on sales, new releases and more Copyright 2026 Shenzhen Minglu Lighting Co., Ltd." [ref=e446] [cursor=pointer]:
+          - /url: product/p70.html
+          - img "Solar garden lamp" [ref=e447]
+          - generic [ref=e448]: Solar Garden Light
+          - generic:
+            - paragraph: Minglu Lighting SG-485 solar lamp outdoor garden street Subscribe to get the latest on sales, new releases and more Copyright 2026 Shenzhen Minglu Lighting Co., Ltd.
+        - generic [ref=e449]:
+          - heading [level=3] [ref=e450]:
+            - link "Solar garden lamp" [ref=e451] [cursor=pointer]:
+              - /url: product/p70.html
+          - link "WhatsApp" [ref=e453] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20Solar%20garden%20lamp
+      - generic [ref=e456]:
+        - link "Solar garden lights outdoor Solar Garden Light Subscribe to get the latest on sales, new releases and more Copyright 2026 Shenzhen Minglu Lighting Co., Ltd." [ref=e457] [cursor=pointer]:
+          - /url: product/p71.html
+          - img "Solar garden lights outdoor" [ref=e458]
+          - generic [ref=e459]: Solar Garden Light
+          - generic:
+            - paragraph: Subscribe to get the latest on sales, new releases and more Copyright 2026 Shenzhen Minglu Lighting Co., Ltd.
+        - generic [ref=e460]:
+          - heading [level=3] [ref=e461]:
+            - link "Solar garden lights outdoor" [ref=e462] [cursor=pointer]:
+              - /url: product/p71.html
+          - link "WhatsApp" [ref=e464] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20Solar%20garden%20lights%20outdoor
+      - generic [ref=e467]:
+        - link "Solar light for garden Solar Garden Light Minglu Lighting SG-Y540 Solar garden light Subscribe to get the latest on sales, new releases and more Copyright 2026 Shenzhen Minglu Lighting Co., Ltd." [ref=e468] [cursor=pointer]:
+          - /url: product/p73.html
+          - img "Solar light for garden" [ref=e469]
+          - generic [ref=e470]: Solar Garden Light
+          - generic:
+            - paragraph: Minglu Lighting SG-Y540 Solar garden light Subscribe to get the latest on sales, new releases and more Copyright 2026 Shenzhen Minglu Lighting Co., Ltd.
+        - generic [ref=e471]:
+          - heading [level=3] [ref=e472]:
+            - link "Solar light for garden" [ref=e473] [cursor=pointer]:
+              - /url: product/p73.html
+          - link "WhatsApp" [ref=e475] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20Solar%20light%20for%20garden
+      - generic [ref=e478]:
+        - link "solar powered led landscape lights Solar Garden Light Subscribe to get the latest on sales, new releases and more Copyright 2026 Shenzhen Minglu Lighting Co., Ltd." [ref=e479] [cursor=pointer]:
+          - /url: product/p75.html
+          - img "solar powered led landscape lights" [ref=e480]
+          - generic [ref=e481]: Solar Garden Light
+          - generic:
+            - paragraph: Subscribe to get the latest on sales, new releases and more Copyright 2026 Shenzhen Minglu Lighting Co., Ltd.
+        - generic [ref=e482]:
+          - heading [level=3] [ref=e483]:
+            - link "solar powered led landscape lights" [ref=e484] [cursor=pointer]:
+              - /url: product/p75.html
+          - link "WhatsApp" [ref=e486] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20solar%20powered%20led%20landscape%20lights
+      - generic [ref=e489]:
+        - link "UFO outdoor waterproof motion sensor led solar garden light 40w 50w Solar Garden Light UFO outdoor waterproof motion sensor led solar garden light Subscribe to get the latest on sales, new releases and more Copyright 2026 Shenzhen Minglu Lighting Co., Ltd." [ref=e490] [cursor=pointer]:
+          - /url: product/p76.html
+          - img "UFO outdoor waterproof motion sensor led solar garden light 40w 50w" [ref=e491]
+          - generic [ref=e492]: Solar Garden Light
+          - generic:
+            - paragraph: UFO outdoor waterproof motion sensor led solar garden light Subscribe to get the latest on sales, new releases and more Copyright 2026 Shenzhen Minglu Lighting Co., Ltd.
+        - generic [ref=e493]:
+          - heading [level=3] [ref=e494]:
+            - link "UFO outdoor waterproof motion sensor led solar garden light 40w 50w" [ref=e495] [cursor=pointer]:
+              - /url: product/p76.html
+          - link "WhatsApp" [ref=e497] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20UFO%20outdoor%20waterproof%20motion%20sensor%20led%20solar%20garden%20light%2040w%2050w
+      - generic [ref=e500]:
+        - 'link "SG-6 Solar Lawn Light Solar Lawn Light Minglu Lighting SG-6 Solar Lawn Light: SG-6 8W, with SMD 3535 LEDs at 150 lm/W, 5V/8W solar panel and 3.7V/4.4Ah battery. Factory-direct pricing from Shenzhen." [ref=e501] [cursor=pointer]':
+          - /url: product/p141.html
+          - img "SG-6 Solar Lawn Light" [ref=e502]
+          - generic [ref=e503]: Solar Lawn Light
+          - generic:
+            - paragraph: "Minglu Lighting SG-6 Solar Lawn Light: SG-6 8W, with SMD 3535 LEDs at 150 lm/W, 5V/8W solar panel and 3.7V/4.4Ah battery. Factory-direct pricing from Shenzhen."
+        - generic [ref=e504]:
+          - heading [level=3] [ref=e505]:
+            - link "SG-6 Solar Lawn Light" [ref=e506] [cursor=pointer]:
+              - /url: product/p141.html
+          - link "WhatsApp" [ref=e508] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20SG-6%20Solar%20Lawn%20Light
+      - generic [ref=e511]:
+        - link "Solar Lawn Light Solar Lawn Light Subscribe to get the latest on sales, new releases and more Copyright 2026 Shenzhen Minglu Lighting Co., Ltd." [ref=e512] [cursor=pointer]:
+          - /url: product/p84.html
+          - img "Solar Lawn Light" [ref=e513]
+          - generic [ref=e514]: Solar Lawn Light
+          - generic:
+            - paragraph: Subscribe to get the latest on sales, new releases and more Copyright 2026 Shenzhen Minglu Lighting Co., Ltd.
+        - generic [ref=e515]:
+          - heading [level=3] [ref=e516]:
+            - link "Solar Lawn Light" [ref=e517] [cursor=pointer]:
+              - /url: product/p84.html
+          - link "WhatsApp" [ref=e519] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20Solar%20Lawn%20Light
+      - generic [ref=e522]:
+        - link "Solar Lawn Light Solar Lawn Light Subscribe to get the latest on sales, new releases and more Copyright 2026 Shenzhen Minglu Lighting Co., Ltd." [ref=e523] [cursor=pointer]:
+          - /url: product/p77.html
+          - img "Solar Lawn Light" [ref=e524]
+          - generic [ref=e525]: Solar Lawn Light
+          - generic:
+            - paragraph: Subscribe to get the latest on sales, new releases and more Copyright 2026 Shenzhen Minglu Lighting Co., Ltd.
+        - generic [ref=e526]:
+          - heading [level=3] [ref=e527]:
+            - link "Solar Lawn Light" [ref=e528] [cursor=pointer]:
+              - /url: product/p77.html
+          - link "WhatsApp" [ref=e530] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20Solar%20Lawn%20Light
+      - generic [ref=e533]:
+        - link "Solar Lawn Light Solar Lawn Light 1.SOLAR PANEL CHARGING and SENSITIVE AUTOMATIC ON/OFF:Solar powered patio light, built-in 4.2V 4400mAh large-capacity battery pack. Cordless,save electricity billing, more Eco-friendly with efficient" [ref=e534] [cursor=pointer]:
+          - /url: product/p78.html
+          - img "Solar Lawn Light" [ref=e535]
+          - generic [ref=e536]: Solar Lawn Light
+          - generic:
+            - paragraph: 1.SOLAR PANEL CHARGING and SENSITIVE AUTOMATIC ON/OFF:Solar powered patio light, built-in 4.2V 4400mAh large-capacity battery pack. Cordless,save electricity billing, more Eco-friendly with efficient
+        - generic [ref=e537]:
+          - heading [level=3] [ref=e538]:
+            - link "Solar Lawn Light" [ref=e539] [cursor=pointer]:
+              - /url: product/p78.html
+          - link "WhatsApp" [ref=e541] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20Solar%20Lawn%20Light
+      - generic [ref=e544]:
+        - link "Solar Lawn Light Solar Lawn Light 1.SOLAR PANEL CHARGING and SENSITIVE AUTOMATIC ON/OFF:Solar yard lights, built-in 4.2V 4400mAh large-capacity battery pack. Cordless,save electricity billing, more Eco-friendly with efficient solar ch" [ref=e545] [cursor=pointer]:
+          - /url: product/p79.html
+          - img "Solar Lawn Light" [ref=e546]
+          - generic [ref=e547]: Solar Lawn Light
+          - generic:
+            - paragraph: 1.SOLAR PANEL CHARGING and SENSITIVE AUTOMATIC ON/OFF:Solar yard lights, built-in 4.2V 4400mAh large-capacity battery pack. Cordless,save electricity billing, more Eco-friendly with efficient solar ch
+        - generic [ref=e548]:
+          - heading [level=3] [ref=e549]:
+            - link "Solar Lawn Light" [ref=e550] [cursor=pointer]:
+              - /url: product/p79.html
+          - link "WhatsApp" [ref=e552] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20Solar%20Lawn%20Light
+      - generic [ref=e555]:
+        - link "Solar Lawn Light Solar Lawn Light 1.SOLAR PANEL CHARGING and SENSITIVE AUTOMATIC ON/OFF:Solar patio lights, built-in 4.2V 4400mAh large-capacity battery pack. Cordless,save electricity billing, more Eco-friendly with efficient solar c" [ref=e556] [cursor=pointer]:
+          - /url: product/p80.html
+          - img "Solar Lawn Light" [ref=e557]
+          - generic [ref=e558]: Solar Lawn Light
+          - generic:
+            - paragraph: 1.SOLAR PANEL CHARGING and SENSITIVE AUTOMATIC ON/OFF:Solar patio lights, built-in 4.2V 4400mAh large-capacity battery pack. Cordless,save electricity billing, more Eco-friendly with efficient solar c
+        - generic [ref=e559]:
+          - heading [level=3] [ref=e560]:
+            - link "Solar Lawn Light" [ref=e561] [cursor=pointer]:
+              - /url: product/p80.html
+          - link "WhatsApp" [ref=e563] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20Solar%20Lawn%20Light
+      - generic [ref=e566]:
+        - link "Solar Lawn Light Solar Lawn Light Subscribe to get the latest on sales, new releases and more Copyright 2026 Shenzhen Minglu Lighting Co., Ltd." [ref=e567] [cursor=pointer]:
+          - /url: product/p82.html
+          - img "Solar Lawn Light" [ref=e568]
+          - generic [ref=e569]: Solar Lawn Light
+          - generic:
+            - paragraph: Subscribe to get the latest on sales, new releases and more Copyright 2026 Shenzhen Minglu Lighting Co., Ltd.
+        - generic [ref=e570]:
+          - heading [level=3] [ref=e571]:
+            - link "Solar Lawn Light" [ref=e572] [cursor=pointer]:
+              - /url: product/p82.html
+          - link "WhatsApp" [ref=e574] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20Solar%20Lawn%20Light
+      - generic [ref=e577]:
+        - 'link "TX07-1 Solar lawn light Solar Lawn Light Minglu Lighting TX07-1 Solar lawn light: , with Philips SMD 3030 7pcs LEDs at 180 lm/W, 5V/15W mono solar panel and 3.7V/12000mAh battery. Factory-direct pricing from Shenzhen." [ref=e578] [cursor=pointer]':
+          - /url: product/p152.html
+          - img "TX07-1 Solar lawn light" [ref=e579]
+          - generic [ref=e580]: Solar Lawn Light
+          - generic:
+            - paragraph: "Minglu Lighting TX07-1 Solar lawn light: , with Philips SMD 3030 7pcs LEDs at 180 lm/W, 5V/15W mono solar panel and 3.7V/12000mAh battery. Factory-direct pricing from Shenzhen."
+        - generic [ref=e581]:
+          - heading [level=3] [ref=e582]:
+            - link "TX07-1 Solar lawn light" [ref=e583] [cursor=pointer]:
+              - /url: product/p152.html
+          - link "WhatsApp" [ref=e585] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20TX07-1%20Solar%20lawn%20light
+      - generic [ref=e588]:
+        - 'link "SG-6 Solar garden lawn light Solar Lawn Light Minglu Lighting SG-6 Solar garden lawn light: SG-6 8W, with SMD 3535 LEDs at 150 lm/W, 5V/8W solar panel and 3.7V/4.4Ah battery. Factory-direct pricing from Shenzhen." [ref=e589] [cursor=pointer]':
+          - /url: product/p153.html
+          - img "SG-6 Solar garden lawn light" [ref=e590]
+          - generic [ref=e591]: Solar Lawn Light
+          - generic:
+            - paragraph: "Minglu Lighting SG-6 Solar garden lawn light: SG-6 8W, with SMD 3535 LEDs at 150 lm/W, 5V/8W solar panel and 3.7V/4.4Ah battery. Factory-direct pricing from Shenzhen."
+        - generic [ref=e592]:
+          - heading [level=3] [ref=e593]:
+            - link "SG-6 Solar garden lawn light" [ref=e594] [cursor=pointer]:
+              - /url: product/p153.html
+          - link "WhatsApp" [ref=e596] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20SG-6%20Solar%20garden%20lawn%20light
+      - generic [ref=e599]:
+        - link "Solar Pillar Light Solar Pillar Light Minglu Lighting SG-9 Intelligent control solar gate pillar light outdoor garden wall square post main gate fence lamp Subscribe to get the latest on sales, new releases and more Copyright 2026 Zhongsh" [ref=e600] [cursor=pointer]:
+          - /url: product/p94.html
+          - img "Solar Pillar Light" [ref=e601]
+          - generic [ref=e602]: Solar Pillar Light
+          - generic:
+            - paragraph: Minglu Lighting SG-9 Intelligent control solar gate pillar light outdoor garden wall square post main gate fence lamp Subscribe to get the latest on sales, new releases and more Copyright 2026 Zhongsh
+        - generic [ref=e603]:
+          - heading [level=3] [ref=e604]:
+            - link "Solar Pillar Light" [ref=e605] [cursor=pointer]:
+              - /url: product/p94.html
+          - link "WhatsApp" [ref=e607] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20Solar%20Pillar%20Light
+      - generic [ref=e610]:
+        - link "Solar Pillar Light Solar Pillar Light 1.HIGH PERFORMANCE & 3 KINDS OF COLOR – solar powered pillar lights made of SMD2835 LED chips could offer 400LUMEN each lantern.4.2V/5W 18% efficiency monocrystal solar panel(16cm*16cm) large than oth" [ref=e611] [cursor=pointer]:
+          - /url: product/p86.html
+          - img "Solar Pillar Light" [ref=e612]
+          - generic [ref=e613]: Solar Pillar Light
+          - generic:
+            - paragraph: 1.HIGH PERFORMANCE & 3 KINDS OF COLOR – solar powered pillar lights made of SMD2835 LED chips could offer 400LUMEN each lantern.4.2V/5W 18% efficiency monocrystal solar panel(16cm*16cm) large than oth
+        - generic [ref=e614]:
+          - heading [level=3] [ref=e615]:
+            - link "Solar Pillar Light" [ref=e616] [cursor=pointer]:
+              - /url: product/p86.html
+          - link "WhatsApp" [ref=e618] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20Solar%20Pillar%20Light
+      - generic [ref=e621]:
+        - link "Solar Pillar Light Solar Pillar Light HIGH PERFORMANCE & 3 KINDS OF COLOR – Solar Garden Light made of SMD3030 LED chips could offer 500LUMEN each pattern.4.2V/5W 18% efficiency monocrystal solar panel(16cm*16cm) large than others.3 kinds" [ref=e622] [cursor=pointer]:
+          - /url: product/p87.html
+          - img "Solar Pillar Light" [ref=e623]
+          - generic [ref=e624]: Solar Pillar Light
+          - generic:
+            - paragraph: HIGH PERFORMANCE & 3 KINDS OF COLOR – Solar Garden Light made of SMD3030 LED chips could offer 500LUMEN each pattern.4.2V/5W 18% efficiency monocrystal solar panel(16cm*16cm) large than others.3 kinds
+        - generic [ref=e625]:
+          - heading [level=3] [ref=e626]:
+            - link "Solar Pillar Light" [ref=e627] [cursor=pointer]:
+              - /url: product/p87.html
+          - link "WhatsApp" [ref=e629] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20Solar%20Pillar%20Light
+      - generic [ref=e632]:
+        - link "Solar Pillar Light Solar Pillar Light 1.HIGH PERFORMANCE & 3 KINDS OF COLOR – solar powered post lights made of SMD2835 LED chips could offer 400LUMEN each lantern.4.2V/5W 18% efficiency monocrystal solar panel (16cm*16cm) large than othe" [ref=e633] [cursor=pointer]:
+          - /url: product/p88.html
+          - img "Solar Pillar Light" [ref=e634]
+          - generic [ref=e635]: Solar Pillar Light
+          - generic:
+            - paragraph: 1.HIGH PERFORMANCE & 3 KINDS OF COLOR – solar powered post lights made of SMD2835 LED chips could offer 400LUMEN each lantern.4.2V/5W 18% efficiency monocrystal solar panel (16cm*16cm) large than othe
+        - generic [ref=e636]:
+          - heading [level=3] [ref=e637]:
+            - link "Solar Pillar Light" [ref=e638] [cursor=pointer]:
+              - /url: product/p88.html
+          - link "WhatsApp" [ref=e640] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20Solar%20Pillar%20Light
+      - generic [ref=e643]:
+        - link "Solar Pillar Light Solar Pillar Light 1.HIGH PERFORMANCE & 3 KINDS OF COLOR – solar powered post lights made of SMD2835 LED chips could offer 400LUMEN each lantern.4.2V/5W 18% efficiency monocrystal solar panel (16cm*16cm) large than othe" [ref=e644] [cursor=pointer]:
+          - /url: product/p89.html
+          - img "Solar Pillar Light" [ref=e645]
+          - generic [ref=e646]: Solar Pillar Light
+          - generic:
+            - paragraph: 1.HIGH PERFORMANCE & 3 KINDS OF COLOR – solar powered post lights made of SMD2835 LED chips could offer 400LUMEN each lantern.4.2V/5W 18% efficiency monocrystal solar panel (16cm*16cm) large than othe
+        - generic [ref=e647]:
+          - heading [level=3] [ref=e648]:
+            - link "Solar Pillar Light" [ref=e649] [cursor=pointer]:
+              - /url: product/p89.html
+          - link "WhatsApp" [ref=e651] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20Solar%20Pillar%20Light
+      - generic [ref=e654]:
+        - link "Solar Pillar Light Solar Pillar Light Minglu Lighting SG-3 Solar powered fence post lights Subscribe to get the latest on sales, new releases and more Copyright 2026 Shenzhen Minglu Lighting Co., Ltd." [ref=e655] [cursor=pointer]:
+          - /url: product/p90.html
+          - img "Solar Pillar Light" [ref=e656]
+          - generic [ref=e657]: Solar Pillar Light
+          - generic:
+            - paragraph: Minglu Lighting SG-3 Solar powered fence post lights Subscribe to get the latest on sales, new releases and more Copyright 2026 Shenzhen Minglu Lighting Co., Ltd.
+        - generic [ref=e658]:
+          - heading [level=3] [ref=e659]:
+            - link "Solar Pillar Light" [ref=e660] [cursor=pointer]:
+              - /url: product/p90.html
+          - link "WhatsApp" [ref=e662] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20Solar%20Pillar%20Light
+      - generic [ref=e665]:
+        - link "Solar Pillar Light Solar Pillar Light 1.HIGH PERFORMANCE & 3 KINDS OF COLOR – solar powered deck lights made of SMD2835 LED chips could offer 400LUMEN each lantern.4.2V/5W 18% efficiency monocrystal solar panel (16cm*16cm) large than othe" [ref=e666] [cursor=pointer]:
+          - /url: product/p91.html
+          - img "Solar Pillar Light" [ref=e667]
+          - generic [ref=e668]: Solar Pillar Light
+          - generic:
+            - paragraph: 1.HIGH PERFORMANCE & 3 KINDS OF COLOR – solar powered deck lights made of SMD2835 LED chips could offer 400LUMEN each lantern.4.2V/5W 18% efficiency monocrystal solar panel (16cm*16cm) large than othe
+        - generic [ref=e669]:
+          - heading [level=3] [ref=e670]:
+            - link "Solar Pillar Light" [ref=e671] [cursor=pointer]:
+              - /url: product/p91.html
+          - link "WhatsApp" [ref=e673] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20Solar%20Pillar%20Light
+      - generic [ref=e676]:
+        - link "Solar Pillar Light Solar Pillar Light 1.HIGH PERFORMANCE & 3 KINDS OF COLOR – solar powered fence lights made of SMD2835 LED chips could offer 400LUMEN each lantern.4.2V/5W 18% efficiency monocrystal solar panel (16cm*16cm) large than oth" [ref=e677] [cursor=pointer]:
+          - /url: product/p92.html
+          - img "Solar Pillar Light" [ref=e678]
+          - generic [ref=e679]: Solar Pillar Light
+          - generic:
+            - paragraph: 1.HIGH PERFORMANCE & 3 KINDS OF COLOR – solar powered fence lights made of SMD2835 LED chips could offer 400LUMEN each lantern.4.2V/5W 18% efficiency monocrystal solar panel (16cm*16cm) large than oth
+        - generic [ref=e680]:
+          - heading [level=3] [ref=e681]:
+            - link "Solar Pillar Light" [ref=e682] [cursor=pointer]:
+              - /url: product/p92.html
+          - link "WhatsApp" [ref=e684] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20Solar%20Pillar%20Light
+      - generic [ref=e687]:
+        - link "Solar Pillar Light Solar Pillar Light [HIGH-QUALITY ALUMINUM ALLOY BODY & IP65 WATERPROOF DESIGN] The solar lights are highly durable and will last for years with its aluminum alloy solid construction and IP65 waterproof designs. [COMES W" [ref=e688] [cursor=pointer]:
+          - /url: product/p93.html
+          - img "Solar Pillar Light" [ref=e689]
+          - generic [ref=e690]: Solar Pillar Light
+          - generic:
+            - paragraph: "[HIGH-QUALITY ALUMINUM ALLOY BODY & IP65 WATERPROOF DESIGN] The solar lights are highly durable and will last for years with its aluminum alloy solid construction and IP65 waterproof designs. [COMES W"
+        - generic [ref=e691]:
+          - heading [level=3] [ref=e692]:
+            - link "Solar Pillar Light" [ref=e693] [cursor=pointer]:
+              - /url: product/p93.html
+          - link "WhatsApp" [ref=e695] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20Solar%20Pillar%20Light
+      - generic [ref=e698]:
+        - 'link "SG-1-Wall Solar wall light Solar Wall Light Minglu Lighting SG-1-Wall Solar wall light: SG-1 8W, with SMD 3535 LEDs at 150 lm/W, 5V/8W solar panel and 3.7V/4.4Ah battery. Factory-direct pricing from Shenzhen." [ref=e699] [cursor=pointer]':
+          - /url: product/p142.html
+          - img "SG-1-Wall Solar wall light" [ref=e700]
+          - generic [ref=e701]: Solar Wall Light
+          - generic:
+            - paragraph: "Minglu Lighting SG-1-Wall Solar wall light: SG-1 8W, with SMD 3535 LEDs at 150 lm/W, 5V/8W solar panel and 3.7V/4.4Ah battery. Factory-direct pricing from Shenzhen."
+        - generic [ref=e702]:
+          - heading [level=3] [ref=e703]:
+            - link "SG-1-Wall Solar wall light" [ref=e704] [cursor=pointer]:
+              - /url: product/p142.html
+          - link "WhatsApp" [ref=e706] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20SG-1-Wall%20Solar%20wall%20light
+      - generic [ref=e709]:
+        - 'link "TX-07 Solar wall light Solar Wall Light Minglu Lighting TX-07 Solar wall light: , with Philips SMD 3030 7pcs LEDs at 180 lm/W, 5V/15W mono solar panel and 3.7V/12000mAh battery. Factory-direct pricing from Shenzhen." [ref=e710] [cursor=pointer]':
+          - /url: product/p143.html
+          - img "TX-07 Solar wall light" [ref=e711]
+          - generic [ref=e712]: Solar Wall Light
+          - generic:
+            - paragraph: "Minglu Lighting TX-07 Solar wall light: , with Philips SMD 3030 7pcs LEDs at 180 lm/W, 5V/15W mono solar panel and 3.7V/12000mAh battery. Factory-direct pricing from Shenzhen."
+        - generic [ref=e713]:
+          - heading [level=3] [ref=e714]:
+            - link "TX-07 Solar wall light" [ref=e715] [cursor=pointer]:
+              - /url: product/p143.html
+          - link "WhatsApp" [ref=e717] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20TX-07%20Solar%20wall%20light
+      - generic [ref=e720]:
+        - link "Integrated solar wall lights outdoor Solar Wall Light Minglu Lighting Integrated Solar Wall Lights Outdoor, LED Solar Motion Sensor Lights, Waterproof Security Lights for Outdoor Wall,Back Yard,Fence,Garage This led solar wall light outdoor is bright eno" [ref=e721] [cursor=pointer]:
+          - /url: product/p31.html
+          - img "Integrated solar wall lights outdoor" [ref=e722]
+          - generic [ref=e723]: Solar Wall Light
+          - generic:
+            - paragraph: Minglu Lighting Integrated Solar Wall Lights Outdoor, LED Solar Motion Sensor Lights, Waterproof Security Lights for Outdoor Wall,Back Yard,Fence,Garage This led solar wall light outdoor is bright eno
+        - generic [ref=e724]:
+          - heading [level=3] [ref=e725]:
+            - link "Integrated solar wall lights outdoor" [ref=e726] [cursor=pointer]:
+              - /url: product/p31.html
+          - link "WhatsApp" [ref=e728] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20Integrated%20solar%20wall%20lights%20outdoor
+      - generic [ref=e731]:
+        - 'link "Solar strip light (RGB) Solar Strip Light Minglu Lighting Solar strip light (RGB): , with 30m 360° RGB LED strip LEDs, 5V/25W mono solar panel and 3.2V/40Ah battery. Factory-direct pricing from Shenzhen." [ref=e732] [cursor=pointer]':
+          - /url: product/p147.html
+          - img "Solar strip light (RGB)" [ref=e733]
+          - generic [ref=e734]: Solar Strip Light
+          - generic:
+            - paragraph: "Minglu Lighting Solar strip light (RGB): , with 30m 360° RGB LED strip LEDs, 5V/25W mono solar panel and 3.2V/40Ah battery. Factory-direct pricing from Shenzhen."
+        - generic [ref=e735]:
+          - heading [level=3] [ref=e736]:
+            - link "Solar strip light (RGB)" [ref=e737] [cursor=pointer]:
+              - /url: product/p147.html
+          - link "WhatsApp" [ref=e739] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20Solar%20strip%20light%20(RGB)
+      - generic [ref=e742]:
+        - 'link "Solar strip light Solar Strip Light Minglu Lighting Solar strip light: , with 10m/20m 360° LED strip LEDs, 5V/12W mono solar panel and 3.2V/12Ah battery. Factory-direct pricing from Shenzhen." [ref=e743] [cursor=pointer]':
+          - /url: product/p95.html
+          - img "Solar strip light" [ref=e744]
+          - generic [ref=e745]: Solar Strip Light
+          - generic:
+            - paragraph: "Minglu Lighting Solar strip light: , with 10m/20m 360° LED strip LEDs, 5V/12W mono solar panel and 3.2V/12Ah battery. Factory-direct pricing from Shenzhen."
+        - generic [ref=e746]:
+          - heading [level=3] [ref=e747]:
+            - link "Solar strip light" [ref=e748] [cursor=pointer]:
+              - /url: product/p95.html
+          - link "WhatsApp" [ref=e750] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20Solar%20strip%20light
+      - generic [ref=e753]:
+        - 'link "Solar powered led strip light Solar Strip Light Minglu Lighting Solar powered led strip light: , with 10m/20m 180° LED strip LEDs, 5V/12W mono solar panel and 3.2V/12Ah battery. Factory-direct pricing from Shenzhen." [ref=e754] [cursor=pointer]':
+          - /url: product/p96.html
+          - img "Solar powered led strip light" [ref=e755]
+          - generic [ref=e756]: Solar Strip Light
+          - generic:
+            - paragraph: "Minglu Lighting Solar powered led strip light: , with 10m/20m 180° LED strip LEDs, 5V/12W mono solar panel and 3.2V/12Ah battery. Factory-direct pricing from Shenzhen."
+        - generic [ref=e757]:
+          - heading [level=3] [ref=e758]:
+            - link "Solar powered led strip light" [ref=e759] [cursor=pointer]:
+              - /url: product/p96.html
+          - link "WhatsApp" [ref=e761] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20Solar%20powered%20led%20strip%20light
+      - generic [ref=e764]:
+        - 'link "CH-1 Solar table & chair Solar Table & Chair Minglu Lighting CH-1 Solar table & chair: SS-2312 90W, SS-2302 90W, with RGB background light LEDs, 18V/90W mono solar panel and 12V/36Ah battery. Factory-direct pricing from Shenzhen." [ref=e765] [cursor=pointer]':
+          - /url: product/p150.html
+          - img "CH-1 Solar table & chair" [ref=e766]
+          - generic [ref=e767]: Solar Table & Chair
+          - generic:
+            - paragraph: "Minglu Lighting CH-1 Solar table & chair: SS-2312 90W, SS-2302 90W, with RGB background light LEDs, 18V/90W mono solar panel and 12V/36Ah battery. Factory-direct pricing from Shenzhen."
+        - generic [ref=e768]:
+          - heading [level=3] [ref=e769]:
+            - link "CH-1 Solar table & chair" [ref=e770] [cursor=pointer]:
+              - /url: product/p150.html
+          - link "WhatsApp" [ref=e772] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20CH-1%20Solar%20table%20%26%20chair
+      - generic [ref=e775]:
+        - 'link "CH-2 Solar table & chair Solar Table & Chair Minglu Lighting CH-2 Solar table & chair: SS-2202 50W, SS-2209 90W, with LEDs, 18V/50W mono solar panel and 12V/25Ah battery. Factory-direct pricing from Shenzhen." [ref=e776] [cursor=pointer]':
+          - /url: product/p151.html
+          - img "CH-2 Solar table & chair" [ref=e777]
+          - generic [ref=e778]: Solar Table & Chair
+          - generic:
+            - paragraph: "Minglu Lighting CH-2 Solar table & chair: SS-2202 50W, SS-2209 90W, with LEDs, 18V/50W mono solar panel and 12V/25Ah battery. Factory-direct pricing from Shenzhen."
+        - generic [ref=e779]:
+          - heading [level=3] [ref=e780]:
+            - link "CH-2 Solar table & chair" [ref=e781] [cursor=pointer]:
+              - /url: product/p151.html
+          - link "WhatsApp" [ref=e783] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20CH-2%20Solar%20table%20%26%20chair
+      - generic [ref=e786]:
+        - 'link "Solar Table Solar Table & Chair Minglu Lighting Solar Table: SS-2312 90W, SS-2202 50W, with RGB background light LEDs, 18V/90W mono solar panel and 12V/36Ah battery. Factory-direct pricing from Shenzhen." [ref=e787] [cursor=pointer]':
+          - /url: product/p149.html
+          - img "Solar Table" [ref=e788]
+          - generic [ref=e789]: Solar Table & Chair
+          - generic:
+            - paragraph: "Minglu Lighting Solar Table: SS-2312 90W, SS-2202 50W, with RGB background light LEDs, 18V/90W mono solar panel and 12V/36Ah battery. Factory-direct pricing from Shenzhen."
+        - generic [ref=e790]:
+          - heading [level=3] [ref=e791]:
+            - link "Solar Table" [ref=e792] [cursor=pointer]:
+              - /url: product/p149.html
+          - link "WhatsApp" [ref=e794] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20Solar%20Table
+      - generic [ref=e797]:
+        - link "High Brightness Outdoor Garden Stadium LiFePO4 Battery Led Solar Flood Lamp Waterproof Solar Flood Light Minglu Lighting Solar Flood Light BW-A/B/C" [ref=e798] [cursor=pointer]:
+          - /url: product/p97.html
+          - img "High Brightness Outdoor Garden Stadium LiFePO4 Battery Led Solar Flood Lamp Waterproof" [ref=e799]
+          - generic [ref=e800]: Solar Flood Light
+          - generic:
+            - paragraph: Minglu Lighting Solar Flood Light BW-A/B/C
+        - generic [ref=e801]:
+          - heading [level=3] [ref=e802]:
+            - link "Solar Flood Light" [ref=e803] [cursor=pointer]:
+              - /url: product/p97.html
+          - link "WhatsApp" [ref=e805] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20High%20Brightness%20Outdoor%20Garden%20Stadium%20LiFePO4%20Battery%20Led%20Solar%20Flood%20Lamp%20Waterproof
+      - generic [ref=e808]:
+        - 'link "Solar light tower Solar Light Tower Minglu Lighting Solar light tower: XY-350 4x150W, SY-275 4x150W, with 4x150W LEDs at 160 lm/W, 4x500W mono solar panel and 24V/16kWh LiFePO4 battery. Factory-direct pricing from Shenzhen." [ref=e809] [cursor=pointer]':
+          - /url: product/p98.html
+          - img "Solar light tower" [ref=e810]
+          - generic [ref=e811]: Solar Light Tower
+          - generic:
+            - paragraph: "Minglu Lighting Solar light tower: XY-350 4x150W, SY-275 4x150W, with 4x150W LEDs at 160 lm/W, 4x500W mono solar panel and 24V/16kWh LiFePO4 battery. Factory-direct pricing from Shenzhen."
+        - generic [ref=e812]:
+          - heading [level=3] [ref=e813]:
+            - link "Solar light tower" [ref=e814] [cursor=pointer]:
+              - /url: product/p98.html
+          - link "WhatsApp" [ref=e816] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20Solar%20light%20tower
+      - generic [ref=e819]:
+        - link "Minglu LED Street Light 150W LED Street Light Subscribe to get the latest on sales, new releases and more Copyright 2026 Shenzhen Minglu Lighting Co., Ltd." [ref=e820] [cursor=pointer]:
+          - /url: product/p107.html
+          - img "Minglu LED Street Light 150W" [ref=e821]
+          - generic [ref=e822]: LED Street Light
+          - generic:
+            - paragraph: Subscribe to get the latest on sales, new releases and more Copyright 2026 Shenzhen Minglu Lighting Co., Ltd.
+        - generic [ref=e823]:
+          - heading [level=3] [ref=e824]:
+            - link "Minglu LED Street Light 150W" [ref=e825] [cursor=pointer]:
+              - /url: product/p107.html
+          - link "WhatsApp" [ref=e827] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20Minglu%20LED%20Street%20Light%20150W
+      - generic [ref=e830]:
+        - link "Minglu LED Street Light Modular LED Street Light Subscribe to get the latest on sales, new releases and more Copyright 2026 Shenzhen Minglu Lighting Co., Ltd." [ref=e831] [cursor=pointer]:
+          - /url: product/p105.html
+          - img "Minglu LED Street Light Modular" [ref=e832]
+          - generic [ref=e833]: LED Street Light
+          - generic:
+            - paragraph: Subscribe to get the latest on sales, new releases and more Copyright 2026 Shenzhen Minglu Lighting Co., Ltd.
+        - generic [ref=e834]:
+          - heading [level=3] [ref=e835]:
+            - link "Minglu LED Street Light Modular" [ref=e836] [cursor=pointer]:
+              - /url: product/p105.html
+          - link "WhatsApp" [ref=e838] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20Minglu%20LED%20Street%20Light%20Modular
+      - generic [ref=e841]:
+        - link "Minglu LED Street Light Modular 6-100W LED Street Light high power modular SMD led street light wholesale Model Number:ML6-100W Subscribe to get the latest on sales, new releases and more Copyright 2026 Shenzhen Minglu Lighting Co., Ltd." [ref=e842] [cursor=pointer]:
+          - /url: product/p106.html
+          - img "Minglu LED Street Light Modular 6-100W" [ref=e843]
+          - generic [ref=e844]: LED Street Light
+          - generic:
+            - paragraph: high power modular SMD led street light wholesale Model Number:ML6-100W Subscribe to get the latest on sales, new releases and more Copyright 2026 Shenzhen Minglu Lighting Co., Ltd.
+        - generic [ref=e845]:
+          - heading [level=3] [ref=e846]:
+            - link "Minglu LED Street Light Modular 6-100W" [ref=e847] [cursor=pointer]:
+              - /url: product/p106.html
+          - link "WhatsApp" [ref=e849] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20Minglu%20LED%20Street%20Light%20Modular%206-100W
+      - generic [ref=e852]:
+        - link "Minglu LED Street Light 500-1000W LED Street Light Minglu Lighting led street lights ◆SAVING 80% ENERGY - This LED street light can replace a 500-1000W HID light.A great bright and durable lamp for house,garden,garage,yard,warehouse,store,street,path," [ref=e853] [cursor=pointer]:
+          - /url: product/p108.html
+          - img "Minglu LED Street Light 500-1000W" [ref=e854]
+          - generic [ref=e855]: LED Street Light
+          - generic:
+            - paragraph: Minglu Lighting led street lights ◆SAVING 80% ENERGY - This LED street light can replace a 500-1000W HID light.A great bright and durable lamp for house,garden,garage,yard,warehouse,store,street,path,
+        - generic [ref=e856]:
+          - heading [level=3] [ref=e857]:
+            - link "Minglu LED Street Light 500-1000W" [ref=e858] [cursor=pointer]:
+              - /url: product/p108.html
+          - link "WhatsApp" [ref=e860] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20Minglu%20LED%20Street%20Light%20500-1000W
+      - generic [ref=e863]:
+        - link "Minglu LED Street Light Shoebox 50-100W LED Street Light Minglu Lighting DLC ETL CETL LED Street Light 50W 100W 150W 200W 250W 300W LED Shoebox Parking Lot Area Light Subscribe to get the latest on sales, new releases and more Copyright 2026 Zhongshan Xiube" [ref=e864] [cursor=pointer]:
+          - /url: product/p109.html
+          - img "Minglu LED Street Light Shoebox 50-100W" [ref=e865]
+          - generic [ref=e866]: LED Street Light
+          - generic:
+            - paragraph: Minglu Lighting DLC ETL CETL LED Street Light 50W 100W 150W 200W 250W 300W LED Shoebox Parking Lot Area Light Subscribe to get the latest on sales, new releases and more Copyright 2026 Zhongshan Xiube
+        - generic [ref=e867]:
+          - heading [level=3] [ref=e868]:
+            - link "Minglu LED Street Light Shoebox 50-100W" [ref=e869] [cursor=pointer]:
+              - /url: product/p109.html
+          - link "WhatsApp" [ref=e871] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20Minglu%20LED%20Street%20Light%20Shoebox%2050-100W
+      - generic [ref=e874]:
+        - link "Minglu LED Street Light Energy Saving LED Street Light Minglu Lighting energy saving street lamp heads led street light fixtures manufacturers Subscribe to get the latest on sales, new releases and more Copyright 2026 Shenzhen Minglu Lighting Co., Ltd." [ref=e875] [cursor=pointer]:
+          - /url: product/p110.html
+          - img "Minglu LED Street Light Energy Saving" [ref=e876]
+          - generic [ref=e877]: LED Street Light
+          - generic:
+            - paragraph: Minglu Lighting energy saving street lamp heads led street light fixtures manufacturers Subscribe to get the latest on sales, new releases and more Copyright 2026 Shenzhen Minglu Lighting Co., Ltd.
+        - generic [ref=e878]:
+          - heading [level=3] [ref=e879]:
+            - link "Minglu LED Street Light Energy Saving" [ref=e880] [cursor=pointer]:
+              - /url: product/p110.html
+          - link "WhatsApp" [ref=e882] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20Minglu%20LED%20Street%20Light%20Energy%20Saving
+      - generic [ref=e885]:
+        - link "Minglu LED Street Light Modular IP65 60-100W LED Street Light Minglu Lighting High power outdoor waterproof ip65 modular smd 60w 100w 150w 200w 250w 300w led street light Subscribe to get the latest on sales, new releases and more Copyright 2026 Minglu" [ref=e886] [cursor=pointer]:
+          - /url: product/p112.html
+          - img "Minglu LED Street Light Modular IP65 60-100W" [ref=e887]
+          - generic [ref=e888]: LED Street Light
+          - generic:
+            - paragraph: Minglu Lighting High power outdoor waterproof ip65 modular smd 60w 100w 150w 200w 250w 300w led street light Subscribe to get the latest on sales, new releases and more Copyright 2026 Minglu
+        - generic [ref=e889]:
+          - heading [level=3] [ref=e890]:
+            - link "Minglu LED Street Light Modular IP65 60-100W" [ref=e891] [cursor=pointer]:
+              - /url: product/p112.html
+          - link "WhatsApp" [ref=e893] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20Minglu%20LED%20Street%20Light%20Modular%20IP65%2060-100W
+      - generic [ref=e896]:
+        - 'link "Minglu LED Street Light 14000LM LED Street Light Minglu Lighting China led street light manufacturers EASY ADJUSTABLE MOUNT: LED street lights come with a versatile Slip-fitter mounting designed to fit on standard circular poles and more flexible li" [ref=e897] [cursor=pointer]':
+          - /url: product/p113.html
+          - img "Minglu LED Street Light 14000LM" [ref=e898]
+          - generic [ref=e899]: LED Street Light
+          - generic:
+            - paragraph: "Minglu Lighting China led street light manufacturers EASY ADJUSTABLE MOUNT: LED street lights come with a versatile Slip-fitter mounting designed to fit on standard circular poles and more flexible li"
+        - generic [ref=e900]:
+          - heading [level=3] [ref=e901]:
+            - link "Minglu LED Street Light 14000LM" [ref=e902] [cursor=pointer]:
+              - /url: product/p113.html
+          - link "WhatsApp" [ref=e904] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20Minglu%20LED%20Street%20Light%2014000LM
+      - generic [ref=e907]:
+        - link "Minglu LED Flood Light M2 2-150W LED Flood Light Subscribe to get the latest on sales, new releases and more Copyright 2026 Shenzhen Minglu Lighting Co., Ltd." [ref=e908] [cursor=pointer]:
+          - /url: product/p127.html
+          - img "Minglu LED Flood Light M2 2-150W" [ref=e909]
+          - generic [ref=e910]: LED Flood Light
+          - generic:
+            - paragraph: Subscribe to get the latest on sales, new releases and more Copyright 2026 Shenzhen Minglu Lighting Co., Ltd.
+        - generic [ref=e911]:
+          - heading [level=3] [ref=e912]:
+            - link "Minglu LED Flood Light M2 2-150W" [ref=e913] [cursor=pointer]:
+              - /url: product/p127.html
+          - link "WhatsApp" [ref=e915] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20Minglu%20LED%20Flood%20Light%20M2%202-150W
+      - generic [ref=e918]:
+        - link "Minglu LED Flood Light LFL-1 LED Flood Light" [ref=e919] [cursor=pointer]:
+          - /url: product/p144.html
+          - img "Minglu LED Flood Light LFL-1" [ref=e920]
+          - generic [ref=e921]: LED Flood Light
+        - generic [ref=e922]:
+          - heading [level=3] [ref=e923]:
+            - link "Minglu LED Flood Light LFL-1" [ref=e924] [cursor=pointer]:
+              - /url: product/p144.html
+          - link "WhatsApp" [ref=e926] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20Minglu%20LED%20Flood%20Light%20LFL-1
+      - generic [ref=e929]:
+        - link "Minglu LED Flood Light 100W Lens 6000K LED Flood Light Minglu Lighting 100w waterproof IP66 high power led floodlight lens daylight white 6000K Light Source:LED Item Type:Flood Lights Prod" [ref=e930] [cursor=pointer]:
+          - /url: product/p114.html
+          - img "Minglu LED Flood Light 100W Lens 6000K" [ref=e931]
+          - generic [ref=e932]: LED Flood Light
+          - generic:
+            - paragraph: Minglu Lighting 100w waterproof IP66 high power led floodlight lens daylight white 6000K Light Source:LED Item Type:Flood Lights Prod
+        - generic [ref=e933]:
+          - heading [level=3] [ref=e934]:
+            - link "Minglu LED Flood Light 100W Lens 6000K" [ref=e935] [cursor=pointer]:
+              - /url: product/p114.html
+          - link "WhatsApp" [ref=e937] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20Minglu%20LED%20Flood%20Light%20100W%20Lens%206000K
+      - generic [ref=e940]:
+        - link "Minglu LED Flood Light 150W LED Flood Light Subscribe to get the latest on sales, new releases and more Copyright 2026 Shenzhen Minglu Lighting Co., Ltd." [ref=e941] [cursor=pointer]:
+          - /url: product/p115.html
+          - img "Minglu LED Flood Light 150W" [ref=e942]
+          - generic [ref=e943]: LED Flood Light
+          - generic:
+            - paragraph: Subscribe to get the latest on sales, new releases and more Copyright 2026 Shenzhen Minglu Lighting Co., Ltd.
+        - generic [ref=e944]:
+          - heading [level=3] [ref=e945]:
+            - link "Minglu LED Flood Light 150W" [ref=e946] [cursor=pointer]:
+              - /url: product/p115.html
+          - link "WhatsApp" [ref=e948] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20Minglu%20LED%20Flood%20Light%20150W
+      - generic [ref=e951]:
+        - link "Minglu LED Flood Light 100W High Lumen LED Flood Light Minglu Lighting High lumen led flood light 100 watt best price Subscribe to get the latest on sales, new releases and more Copyright 2026 Shenzhen Minglu Lighting Co., Ltd." [ref=e952] [cursor=pointer]:
+          - /url: product/p116.html
+          - img "Minglu LED Flood Light 100W High Lumen" [ref=e953]
+          - generic [ref=e954]: LED Flood Light
+          - generic:
+            - paragraph: Minglu Lighting High lumen led flood light 100 watt best price Subscribe to get the latest on sales, new releases and more Copyright 2026 Shenzhen Minglu Lighting Co., Ltd.
+        - generic [ref=e955]:
+          - heading [level=3] [ref=e956]:
+            - link "Minglu LED Flood Light 100W High Lumen" [ref=e957] [cursor=pointer]:
+              - /url: product/p116.html
+          - link "WhatsApp" [ref=e959] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20Minglu%20LED%20Flood%20Light%20100W%20High%20Lumen
+      - generic [ref=e962]:
+        - link "Minglu LED Flood Light Energy Saving 100-200W LED Flood Light Minglu Lighting Outdoor energy saving 100 watt 150 watt 200 watt modular led flood light bulb daylight 1.More modules are available for higher power to 1000Watt,Detachable modular design, easy to main" [ref=e963] [cursor=pointer]:
+          - /url: product/p117.html
+          - img "Minglu LED Flood Light Energy Saving 100-200W" [ref=e964]
+          - generic [ref=e965]: LED Flood Light
+          - generic:
+            - paragraph: Minglu Lighting Outdoor energy saving 100 watt 150 watt 200 watt modular led flood light bulb daylight 1.More modules are available for higher power to 1000Watt,Detachable modular design, easy to main
+        - generic [ref=e966]:
+          - heading [level=3] [ref=e967]:
+            - link "Minglu LED Flood Light Energy Saving 100-200W" [ref=e968] [cursor=pointer]:
+              - /url: product/p117.html
+          - link "WhatsApp" [ref=e970] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20Minglu%20LED%20Flood%20Light%20Energy%20Saving%20100-200W
+      - generic [ref=e973]:
+        - link "Minglu LED Flood Light COB Tunnel 150W LED Flood Light Minglu Lighting High power 150lm/W cob outdoor IP66 led tunnel light fixtures 150w Light Source:LED Item Type:Flood Lights LED Light" [ref=e974] [cursor=pointer]:
+          - /url: product/p118.html
+          - img "Minglu LED Flood Light COB Tunnel 150W" [ref=e975]
+          - generic [ref=e976]: LED Flood Light
+          - generic:
+            - paragraph: Minglu Lighting High power 150lm/W cob outdoor IP66 led tunnel light fixtures 150w Light Source:LED Item Type:Flood Lights LED Light
+        - generic [ref=e977]:
+          - heading [level=3] [ref=e978]:
+            - link "Minglu LED Flood Light COB Tunnel 150W" [ref=e979] [cursor=pointer]:
+              - /url: product/p118.html
+          - link "WhatsApp" [ref=e981] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20Minglu%20LED%20Flood%20Light%20COB%20Tunnel%20150W
+      - generic [ref=e984]:
+        - link "Minglu LED Flood Light Adjustable Wall Mount 150W LED Flood Light Minglu Lighting High power SMD adjustable outdoor led wall mount security flood lights 150 watt 1. Optical light distribution, no glare, no light pollution, high lighting effect and high uniformity. 2" [ref=e985] [cursor=pointer]:
+          - /url: product/p119.html
+          - img "Minglu LED Flood Light Adjustable Wall Mount 150W" [ref=e986]
+          - generic [ref=e987]: LED Flood Light
+          - generic:
+            - paragraph: Minglu Lighting High power SMD adjustable outdoor led wall mount security flood lights 150 watt 1. Optical light distribution, no glare, no light pollution, high lighting effect and high uniformity. 2
+        - generic [ref=e988]:
+          - heading [level=3] [ref=e989]:
+            - link "Minglu LED Flood Light Adjustable Wall Mount 150W" [ref=e990] [cursor=pointer]:
+              - /url: product/p119.html
+          - link "WhatsApp" [ref=e992] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20Minglu%20LED%20Flood%20Light%20Adjustable%20Wall%20Mount%20150W
+      - generic [ref=e995]:
+        - link "Minglu LED Flood Light 150lm/W 50-300W LED Flood Light Subscribe to get the latest on sales, new releases and more Copyright 2026 Shenzhen Minglu Lighting Co., Ltd." [ref=e996] [cursor=pointer]:
+          - /url: product/p120.html
+          - img "Minglu LED Flood Light 150lm/W 50-300W" [ref=e997]
+          - generic [ref=e998]: LED Flood Light
+          - generic:
+            - paragraph: Subscribe to get the latest on sales, new releases and more Copyright 2026 Shenzhen Minglu Lighting Co., Ltd.
+        - generic [ref=e999]:
+          - heading [level=3] [ref=e1000]:
+            - link "Minglu LED Flood Light 150lm/W 50-300W" [ref=e1001] [cursor=pointer]:
+              - /url: product/p120.html
+          - link "WhatsApp" [ref=e1003] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20Minglu%20LED%20Flood%20Light%20150lm%2FW%2050-300W
+      - generic [ref=e1006]:
+        - link "Minglu LED Flood Light COB Module 200W LED Flood Light Minglu Lighting High power high lumen 150lm/W IP66 200w cob led flood light module 6500K white light exterior lighting Light Source:LED Item Type:Flood Lights" [ref=e1007] [cursor=pointer]:
+          - /url: product/p122.html
+          - img "Minglu LED Flood Light COB Module 200W" [ref=e1008]
+          - generic [ref=e1009]: LED Flood Light
+          - generic:
+            - paragraph: Minglu Lighting High power high lumen 150lm/W IP66 200w cob led flood light module 6500K white light exterior lighting Light Source:LED Item Type:Flood Lights
+        - generic [ref=e1010]:
+          - heading [level=3] [ref=e1011]:
+            - link "Minglu LED Flood Light COB Module 200W" [ref=e1012] [cursor=pointer]:
+              - /url: product/p122.html
+          - link "WhatsApp" [ref=e1014] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20Minglu%20LED%20Flood%20Light%20COB%20Module%20200W
+      - generic [ref=e1017]:
+        - link "Minglu LED Flood Light Tunnel 150W LED Flood Light Subscribe to get the latest on sales, new releases and more Copyright 2026 Shenzhen Minglu Lighting Co., Ltd." [ref=e1018] [cursor=pointer]:
+          - /url: product/p123.html
+          - img "Minglu LED Flood Light Tunnel 150W" [ref=e1019]
+          - generic [ref=e1020]: LED Flood Light
+          - generic:
+            - paragraph: Subscribe to get the latest on sales, new releases and more Copyright 2026 Shenzhen Minglu Lighting Co., Ltd.
+        - generic [ref=e1021]:
+          - heading [level=3] [ref=e1022]:
+            - link "Minglu LED Flood Light Tunnel 150W" [ref=e1023] [cursor=pointer]:
+              - /url: product/p123.html
+          - link "WhatsApp" [ref=e1025] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20Minglu%20LED%20Flood%20Light%20Tunnel%20150W
+      - generic [ref=e1028]:
+        - link "Minglu LED Flood Light Solar 100-120W LED Flood Light Solar Flood Lights Dusk to Dawn :Solar flood light will turn on at dusk and turn off at dawn automatic when you turn on the Solar Flood Lights. 120W/30V Monocrystalline Silicon SOLAR PANEL:High Effici" [ref=e1029] [cursor=pointer]:
+          - /url: product/p125.html
+          - img "Minglu LED Flood Light Solar 100-120W" [ref=e1030]
+          - generic [ref=e1031]: LED Flood Light
+          - generic:
+            - paragraph: Solar Flood Lights Dusk to Dawn :Solar flood light will turn on at dusk and turn off at dawn automatic when you turn on the Solar Flood Lights. 120W/30V Monocrystalline Silicon SOLAR PANEL:High Effici
+        - generic [ref=e1032]:
+          - heading [level=3] [ref=e1033]:
+            - link "Minglu LED Flood Light Solar 100-120W" [ref=e1034] [cursor=pointer]:
+              - /url: product/p125.html
+          - link "WhatsApp" [ref=e1036] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20Minglu%20LED%20Flood%20Light%20Solar%20100-120W
+      - generic [ref=e1039]:
+        - 'link "Minglu LED Flood Light 200W LED Flood Light Shenzhen Minglu Lighting Co.,Ltd. Fax：+86 0760 89862371 Address: No.17 Qinglong Rd,Xinmao Industrial,Henglan Town,Guangdong Province,China Subscribe to get the latest on sales, new releases and more" [ref=e1040] [cursor=pointer]':
+          - /url: product/p126.html
+          - img "Minglu LED Flood Light 200W" [ref=e1041]
+          - generic [ref=e1042]: LED Flood Light
+          - generic:
+            - paragraph: "Shenzhen Minglu Lighting Co.,Ltd. Fax：+86 0760 89862371 Address: No.17 Qinglong Rd,Xinmao Industrial,Henglan Town,Guangdong Province,China Subscribe to get the latest on sales, new releases and more"
+        - generic [ref=e1043]:
+          - heading [level=3] [ref=e1044]:
+            - link "Minglu LED Flood Light 200W" [ref=e1045] [cursor=pointer]:
+              - /url: product/p126.html
+          - link "WhatsApp" [ref=e1047] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20Minglu%20LED%20Flood%20Light%20200W
+      - generic [ref=e1050]:
+        - 'link "Minglu LED Flood Light Security 100W 12000LM LED Flood Light SUPER BRIGHT: With 120 ultra-bright LED Bulbs, can produce up to 12000lm high brightness clear white light . 120°beam angle, shadow-free and anti-glare, providing efficient lighting for your exterior" [ref=e1051] [cursor=pointer]':
+          - /url: product/p128.html
+          - img "Minglu LED Flood Light Security 100W 12000LM" [ref=e1052]
+          - generic [ref=e1053]: LED Flood Light
+          - generic:
+            - paragraph: "SUPER BRIGHT: With 120 ultra-bright LED Bulbs, can produce up to 12000lm high brightness clear white light . 120°beam angle, shadow-free and anti-glare, providing efficient lighting for your exterior"
+        - generic [ref=e1054]:
+          - heading [level=3] [ref=e1055]:
+            - link "Minglu LED Flood Light Security 100W 12000LM" [ref=e1056] [cursor=pointer]:
+              - /url: product/p128.html
+          - link "WhatsApp" [ref=e1058] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20Minglu%20LED%20Flood%20Light%20Security%20100W%2012000LM
+      - generic [ref=e1061]:
+        - link "UFO LED high bay light LED High Bay Light" [ref=e1062] [cursor=pointer]:
+          - /url: product/p145.html
+          - img "UFO LED high bay light" [ref=e1063]
+          - generic [ref=e1064]: LED High Bay Light
+        - generic [ref=e1065]:
+          - heading [level=3] [ref=e1066]:
+            - link "UFO LED high bay light" [ref=e1067] [cursor=pointer]:
+              - /url: product/p145.html
+          - link "WhatsApp" [ref=e1069] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20UFO%20LED%20high%20bay%20light
+      - generic [ref=e1072]:
+        - link "GP LED high bay light LED High Bay Light" [ref=e1073] [cursor=pointer]:
+          - /url: product/p146.html
+          - img "GP LED high bay light" [ref=e1074]
+          - generic [ref=e1075]: LED High Bay Light
+        - generic [ref=e1076]:
+          - heading [level=3] [ref=e1077]:
+            - link "GP LED high bay light" [ref=e1078] [cursor=pointer]:
+              - /url: product/p146.html
+          - link "WhatsApp" [ref=e1080] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20GP%20LED%20high%20bay%20light
+      - generic [ref=e1083]:
+        - link "Basketball, Tennis, Badminton Court Light UFO LED High Bay Light LED High Bay Light Subscribe to get the latest on sales, new releases and more Copyright 2026 Shenzhen Minglu Lighting Co., Ltd." [ref=e1084] [cursor=pointer]:
+          - /url: product/p132.html
+          - img "Basketball, Tennis, Badminton Court Light UFO LED High Bay Light" [ref=e1085]
+          - generic [ref=e1086]: LED High Bay Light
+          - generic:
+            - paragraph: Subscribe to get the latest on sales, new releases and more Copyright 2026 Shenzhen Minglu Lighting Co., Ltd.
+        - generic [ref=e1087]:
+          - heading [level=3] [ref=e1088]:
+            - link "Basketball, Tennis, Badminton Court Light UFO LED High Bay Light" [ref=e1089] [cursor=pointer]:
+              - /url: product/p132.html
+          - link "WhatsApp" [ref=e1091] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20Basketball%2C%20Tennis%2C%20Badminton%20Court%20Light%20UFO%20LED%20High%20Bay%20Light
+      - generic [ref=e1094]:
+        - link "High lumen ip65 outdoor waterproof 100w 150w 200w ufo led high bay light LED High Bay Light through the heat dissipation wing and also by air ventilation. 7.The surface is passed through anodic oxidation treatment. Its structure is compact and beautiful. 8.This LED high bay lights can be use" [ref=e1095] [cursor=pointer]:
+          - /url: product/p133.html
+          - img "High lumen ip65 outdoor waterproof 100w 150w 200w ufo led high bay light" [ref=e1096]
+          - generic [ref=e1097]: LED High Bay Light
+          - generic:
+            - paragraph: through the heat dissipation wing and also by air ventilation. 7.The surface is passed through anodic oxidation treatment. Its structure is compact and beautiful. 8.This LED high bay lights can be use
+        - generic [ref=e1098]:
+          - heading [level=3] [ref=e1099]:
+            - link "High lumen ip65 outdoor waterproof 100w 150w 200w ufo led high bay light" [ref=e1100] [cursor=pointer]:
+              - /url: product/p133.html
+          - link "WhatsApp" [ref=e1102] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20High%20lumen%20ip65%20outdoor%20waterproof%20100w%20150w%20200w%20ufo%20led%20high%20bay%20light
+      - generic [ref=e1105]:
+        - link "DB-820 Solar Courtyard Street Light Solar Street Light Minglu Lighting DB-820 Solar Courtyard Street Light, 30W SMD3030 LED, 3200lm max, mono silicon solar panel, MPPT controller, PIR motion sensor, IP65 die-cast aluminum housing for garden, courtyard and road lighting." [ref=e1106] [cursor=pointer]:
+          - /url: product/DB-820.html
+          - img "DB-820 Solar Courtyard Street Light" [ref=e1107]
+          - generic [ref=e1108]: Solar Street Light
+          - generic:
+            - paragraph: Minglu Lighting DB-820 Solar Courtyard Street Light, 30W SMD3030 LED, 3200lm max, mono silicon solar panel, MPPT controller, PIR motion sensor, IP65 die-cast aluminum housing for garden, courtyard and road lighting.
+        - generic [ref=e1109]:
+          - heading [level=3] [ref=e1110]:
+            - link "DB-820 Solar Courtyard Street Light" [ref=e1111] [cursor=pointer]:
+              - /url: product/DB-820.html
+          - link "WhatsApp" [ref=e1113] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20DB-820%20Solar%20Courtyard%20Street%20Light
+      - generic [ref=e1116]:
+        - 'link "XY-350 Solar light tower Solar Light Tower Minglu Lighting XY-350: 4x150W solar light tower with 160 lm/W LED heads, 4x500W mono solar panel, 24V/16kWh LiFePO4 battery and 6m telescopic mast on a towable trailer. Factory-direct pricing from Shenzhen." [ref=e1117] [cursor=pointer]':
+          - /url: product/p154.html
+          - img "XY-350 Solar light tower" [ref=e1118]
+          - generic [ref=e1119]: Solar Light Tower
+          - generic:
+            - paragraph: "Minglu Lighting XY-350: 4x150W solar light tower with 160 lm/W LED heads, 4x500W mono solar panel, 24V/16kWh LiFePO4 battery and 6m telescopic mast on a towable trailer. Factory-direct pricing from Shenzhen."
+        - generic [ref=e1120]:
+          - heading [level=3] [ref=e1121]:
+            - link "XY-350 Solar light tower" [ref=e1122] [cursor=pointer]:
+              - /url: product/p154.html
+          - link "WhatsApp" [ref=e1124] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20XY-350%20Solar%20light%20tower
+  - generic [ref=e1128]:
+    - heading "Need a Custom Solution?" [level=2] [ref=e1129]
+    - paragraph [ref=e1130]: We offer OEM/ODM services and custom lighting design for your specific project requirements.
+    - generic [ref=e1131]:
+      - link "Chat on WhatsApp" [ref=e1132] [cursor=pointer]:
+        - /url: https://wa.me/8618098910947
+      - link "Request Catalog" [ref=e1133] [cursor=pointer]:
+        - /url: contact.html
+  - contentinfo [ref=e1134]:
+    - generic [ref=e1135]:
+      - generic [ref=e1136]:
+        - generic [ref=e1137]:
+          - generic [ref=e1138]:
+            - img "Minglu Lighting" [ref=e1139]
+            - generic [ref=e1140]: Minglu Lighting
+          - paragraph [ref=e1141]: Premium commercial solar and LED outdoor lighting manufacturer. Supplying reliable, sustainable lighting solutions worldwide.
+          - generic [ref=e1142]:
+            - link "Facebook" [ref=e1143] [cursor=pointer]:
+              - /url: https://www.facebook.com/minglulighting
+              - text: f
+            - link "Instagram" [ref=e1144] [cursor=pointer]:
+              - /url: https://www.instagram.com/minglulighting
+              - text: ig
+            - link "WhatsApp" [ref=e1145] [cursor=pointer]:
+              - /url: https://wa.me/8618098910947
+              - text: wa
+        - generic [ref=e1146]:
+          - heading "Products" [level=4] [ref=e1147]
+          - generic [ref=e1148]:
+            - link "Solar Street Light" [ref=e1149] [cursor=pointer]:
+              - /url: category/solar-street-light.html
+            - link "Solar Garden Light" [ref=e1150] [cursor=pointer]:
+              - /url: category/solar-garden-light.html
+            - link "Solar Lawn Light" [ref=e1151] [cursor=pointer]:
+              - /url: category/solar-lawn-light.html
+            - link "Solar Pillar Light" [ref=e1152] [cursor=pointer]:
+              - /url: category/solar-pillar-light.html
+            - link "Solar Wall Light" [ref=e1153] [cursor=pointer]:
+              - /url: category/solar-wall-light.html
+            - link "Solar Strip Light" [ref=e1154] [cursor=pointer]:
+              - /url: category/solar-strip-light.html
+        - generic [ref=e1155]:
+          - heading "Company" [level=4] [ref=e1156]
+          - link "About Us" [ref=e1157] [cursor=pointer]:
+            - /url: about.html
+          - link "Projects" [ref=e1158] [cursor=pointer]:
+            - /url: projects.html
+          - link "Blog" [ref=e1159] [cursor=pointer]:
+            - /url: blog.html
+          - link "FAQ" [ref=e1160] [cursor=pointer]:
+            - /url: faq.html
+          - link "Contact" [ref=e1161] [cursor=pointer]:
+            - /url: contact.html
+          - link "Privacy Policy" [ref=e1162] [cursor=pointer]:
+            - /url: privacy.html
+        - generic [ref=e1163]:
+          - heading "Contact" [level=4] [ref=e1164]
+          - 'link "Phone: +86 18098910947" [ref=e1165] [cursor=pointer]':
+            - /url: tel:+8618098910947
+          - 'link "WhatsApp: +86 18098910947" [ref=e1166] [cursor=pointer]':
+            - /url: https://wa.me/8618098910947
+          - 'link "Email: minglulighting@gmail.com" [ref=e1167] [cursor=pointer]':
+            - /url: mailto:minglulighting@gmail.com
+          - 'link "Address: No.12, Xichong East Road, Henglan Town, Zhongshan City, Guangdong, China" [ref=e1168] [cursor=pointer]':
+            - /url: "#"
+      - generic [ref=e1169]:
+        - generic [ref=e1170]: © 2026 Minglu Lighting. All rights reserved.
+        - generic [ref=e1171]:
+          - generic [ref=e1172]: ISO 9001
+          - generic [ref=e1173]: CE
+          - generic [ref=e1174]: RoHS
+  - link "Chat Now" [ref=e1175] [cursor=pointer]:
+    - /url: https://wa.me/8618098910947
+  - generic [ref=e1180]:
+    - paragraph [ref=e1181]:
+      - text: We use cookies to improve your experience. By continuing, you agree to our
+      - link "Privacy Policy" [ref=e1182] [cursor=pointer]:
+        - /url: /privacy.html
+      - text: .
+    - button "Accept" [ref=e1183] [cursor=pointer]

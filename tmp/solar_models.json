@@ -1,0 +1,1148 @@
+[
+ {
+  "pid": "p1",
+  "title": "CF2040 All in one solar street light",
+  "model": "CF2040",
+  "ph_count": 0,
+  "ph_fields": []
+ },
+ {
+  "pid": "p11",
+  "title": "T4 All in one solar street light",
+  "model": "T4 All in one solar street light",
+  "ph_count": 9,
+  "ph_fields": [
+   "Power",
+   "Capacity",
+   "LED Chip",
+   "Initial Luminous Flux",
+   "Beam Angle",
+   "Mounting Height",
+   "Pole Spacing",
+   "Lamp Size",
+   "Net / Gross Weight"
+  ]
+ },
+ {
+  "pid": "p13",
+  "title": "T13 All in one solar street light",
+  "model": "T13 (CF3469)",
+  "ph_count": 0,
+  "ph_fields": []
+ },
+ {
+  "pid": "p134",
+  "title": "TR408 All in one solar street light",
+  "model": "TR408-A/B/C: 100W / 150W / 200W",
+  "ph_count": 0,
+  "ph_fields": []
+ },
+ {
+  "pid": "p135",
+  "title": "TL All in one solar street light",
+  "model": "TL All in one solar street light",
+  "ph_count": 9,
+  "ph_fields": [
+   "Power",
+   "Capacity",
+   "LED Chip",
+   "Initial Luminous Flux",
+   "Beam Angle",
+   "Mounting Height",
+   "Pole Spacing",
+   "Lamp Size",
+   "Net / Gross Weight"
+  ]
+ },
+ {
+  "pid": "p136",
+  "title": "TK348 All in one solar street light",
+  "model": "TK348 All in one solar street light",
+  "ph_count": 9,
+  "ph_fields": [
+   "Power",
+   "Capacity",
+   "LED Chip",
+   "Initial Luminous Flux",
+   "Beam Angle",
+   "Mounting Height",
+   "Pole Spacing",
+   "Lamp Size",
+   "Net / Gross Weight"
+  ]
+ },
+ {
+  "pid": "p137",
+  "title": "TR348 with camera All in one solar street light",
+  "model": "TR348 with camera All in one solar street light",
+  "ph_count": 9,
+  "ph_fields": [
+   "Power",
+   "Capacity",
+   "LED Chip",
+   "Initial Luminous Flux",
+   "Beam Angle",
+   "Mounting Height",
+   "Pole Spacing",
+   "Lamp Size",
+   "Net / Gross Weight"
+  ]
+ },
+ {
+  "pid": "p138",
+  "title": "BY All in two solar street light",
+  "model": "BY All in two solar street light",
+  "ph_count": 9,
+  "ph_fields": [
+   "Power",
+   "Capacity",
+   "LED Chip",
+   "Initial Luminous Flux",
+   "Beam Angle",
+   "Mounting Height",
+   "Pole Spacing",
+   "Lamp Size",
+   "Net / Gross Weight"
+  ]
+ },
+ {
+  "pid": "p139",
+  "title": "MTR All in two solar street light",
+  "model": "MTR All in two solar street light",
+  "ph_count": 9,
+  "ph_fields": [
+   "Power",
+   "Capacity",
+   "LED Chip",
+   "Initial Luminous Flux",
+   "Beam Angle",
+   "Mounting Height",
+   "Pole Spacing",
+   "Lamp Size",
+   "Net / Gross Weight"
+  ]
+ },
+ {
+  "pid": "p140",
+  "title": "CF All in one solar street light",
+  "model": "CF All in one solar street light",
+  "ph_count": 9,
+  "ph_fields": [
+   "Power",
+   "Capacity",
+   "LED Chip",
+   "Initial Luminous Flux",
+   "Beam Angle",
+   "Mounting Height",
+   "Pole Spacing",
+   "Lamp Size",
+   "Net / Gross Weight"
+  ]
+ },
+ {
+  "pid": "p141",
+  "title": "SG-6 Solar Lawn Light",
+  "model": "SG-6 Solar Lawn Light",
+  "ph_count": 9,
+  "ph_fields": [
+   "Power",
+   "Capacity",
+   "LED Chip",
+   "Initial Luminous Flux",
+   "Beam Angle",
+   "Mounting Height",
+   "Pole Spacing",
+   "Lamp Size",
+   "Net / Gross Weight"
+  ]
+ },
+ {
+  "pid": "p142",
+  "title": "SG-1-Wall Solar wall light",
+  "model": "SG-1-Wall Solar wall light",
+  "ph_count": 9,
+  "ph_fields": [
+   "Power",
+   "Capacity",
+   "LED Chip",
+   "Initial Luminous Flux",
+   "Beam Angle",
+   "Mounting Height",
+   "Pole Spacing",
+   "Lamp Size",
+   "Net / Gross Weight"
+  ]
+ },
+ {
+  "pid": "p143",
+  "title": "TX-07 Solar wall light",
+  "model": "TX-07 Solar wall light",
+  "ph_count": 9,
+  "ph_fields": [
+   "Power",
+   "Capacity",
+   "LED Chip",
+   "Initial Luminous Flux",
+   "Beam Angle",
+   "Mounting Height",
+   "Pole Spacing",
+   "Lamp Size",
+   "Net / Gross Weight"
+  ]
+ },
+ {
+  "pid": "p147",
+  "title": "Solar strip light (RGB)",
+  "model": "Solar strip light (RGB)",
+  "ph_count": 9,
+  "ph_fields": [
+   "Power",
+   "Capacity",
+   "LED Chip",
+   "Initial Luminous Flux",
+   "Beam Angle",
+   "Mounting Height",
+   "Pole Spacing",
+   "Lamp Size",
+   "Net / Gross Weight"
+  ]
+ },
+ {
+  "pid": "p148",
+  "title": "TSP Solar street light",
+  "model": "TSP Solar street light",
+  "ph_count": 9,
+  "ph_fields": [
+   "Power",
+   "Capacity",
+   "LED Chip",
+   "Initial Luminous Flux",
+   "Beam Angle",
+   "Mounting Height",
+   "Pole Spacing",
+   "Lamp Size",
+   "Net / Gross Weight"
+  ]
+ },
+ {
+  "pid": "p149",
+  "title": "Solar Table",
+  "model": "Solar Table",
+  "ph_count": 9,
+  "ph_fields": [
+   "Power",
+   "Capacity",
+   "LED Chip",
+   "Initial Luminous Flux",
+   "Beam Angle",
+   "Mounting Height",
+   "Pole Spacing",
+   "Lamp Size",
+   "Net / Gross Weight"
+  ]
+ },
+ {
+  "pid": "p15",
+  "title": "MTR All in two solar street light",
+  "model": "MTR All in two solar street light",
+  "ph_count": 9,
+  "ph_fields": [
+   "Power",
+   "Capacity",
+   "LED Chip",
+   "Initial Luminous Flux",
+   "Beam Angle",
+   "Mounting Height",
+   "Pole Spacing",
+   "Lamp Size",
+   "Net / Gross Weight"
+  ]
+ },
+ {
+  "pid": "p150",
+  "title": "CH-1 Solar table & chair",
+  "model": "CH-1 Solar table &amp; chair",
+  "ph_count": 9,
+  "ph_fields": [
+   "Power",
+   "Capacity",
+   "LED Chip",
+   "Initial Luminous Flux",
+   "Beam Angle",
+   "Mounting Height",
+   "Pole Spacing",
+   "Lamp Size",
+   "Net / Gross Weight"
+  ]
+ },
+ {
+  "pid": "p151",
+  "title": "CH-2 Solar table & chair",
+  "model": "CH-2 Solar table &amp; chair",
+  "ph_count": 9,
+  "ph_fields": [
+   "Power",
+   "Capacity",
+   "LED Chip",
+   "Initial Luminous Flux",
+   "Beam Angle",
+   "Mounting Height",
+   "Pole Spacing",
+   "Lamp Size",
+   "Net / Gross Weight"
+  ]
+ },
+ {
+  "pid": "p152",
+  "title": "TX07-1 Solar lawn light",
+  "model": "TX07-1 Solar lawn light",
+  "ph_count": 9,
+  "ph_fields": [
+   "Power",
+   "Capacity",
+   "LED Chip",
+   "Initial Luminous Flux",
+   "Beam Angle",
+   "Mounting Height",
+   "Pole Spacing",
+   "Lamp Size",
+   "Net / Gross Weight"
+  ]
+ },
+ {
+  "pid": "p153",
+  "title": "SG-6 Solar garden lawn light",
+  "model": "SG-6 Solar garden lawn light",
+  "ph_count": 9,
+  "ph_fields": [
+   "Power",
+   "Capacity",
+   "LED Chip",
+   "Initial Luminous Flux",
+   "Beam Angle",
+   "Mounting Height",
+   "Pole Spacing",
+   "Lamp Size",
+   "Net / Gross Weight"
+  ]
+ },
+ {
+  "pid": "p2",
+  "title": "TR248B All in one solar street light",
+  "model": "TR248B All in one solar street light",
+  "ph_count": 9,
+  "ph_fields": [
+   "Power",
+   "Capacity",
+   "LED Chip",
+   "Initial Luminous Flux",
+   "Beam Angle",
+   "Mounting Height",
+   "Pole Spacing",
+   "Lamp Size",
+   "Net / Gross Weight"
+  ]
+ },
+ {
+  "pid": "p20",
+  "title": "T5 All in one solar street light",
+  "model": "T5 All in one solar street light",
+  "ph_count": 9,
+  "ph_fields": [
+   "Power",
+   "Capacity",
+   "LED Chip",
+   "Initial Luminous Flux",
+   "Beam Angle",
+   "Mounting Height",
+   "Pole Spacing",
+   "Lamp Size",
+   "Net / Gross Weight"
+  ]
+ },
+ {
+  "pid": "p22",
+  "title": "TR348 All in one solar street light",
+  "model": "TR348 All in one solar street light",
+  "ph_count": 9,
+  "ph_fields": [
+   "Power",
+   "Capacity",
+   "LED Chip",
+   "Initial Luminous Flux",
+   "Beam Angle",
+   "Mounting Height",
+   "Pole Spacing",
+   "Lamp Size",
+   "Net / Gross Weight"
+  ]
+ },
+ {
+  "pid": "p23",
+  "title": "T12 All in one solar street light",
+  "model": "T12 (CF2853)",
+  "ph_count": 0,
+  "ph_fields": []
+ },
+ {
+  "pid": "p26",
+  "title": "MTR All in two solar street light",
+  "model": "MTR All in two solar street light",
+  "ph_count": 9,
+  "ph_fields": [
+   "Power",
+   "Capacity",
+   "LED Chip",
+   "Initial Luminous Flux",
+   "Beam Angle",
+   "Mounting Height",
+   "Pole Spacing",
+   "Lamp Size",
+   "Net / Gross Weight"
+  ]
+ },
+ {
+  "pid": "p3",
+  "title": "LY30 All in one solar street light",
+  "model": "LY30 All in one solar street light",
+  "ph_count": 9,
+  "ph_fields": [
+   "Power",
+   "Capacity",
+   "LED Chip",
+   "Initial Luminous Flux",
+   "Beam Angle",
+   "Mounting Height",
+   "Pole Spacing",
+   "Lamp Size",
+   "Net / Gross Weight"
+  ]
+ },
+ {
+  "pid": "p30",
+  "title": "T6 All in one solar street light",
+  "model": "T6 All in one solar street light",
+  "ph_count": 8,
+  "ph_fields": [
+   "Power",
+   "Capacity",
+   "LED Chip",
+   "Beam Angle",
+   "Mounting Height",
+   "Pole Spacing",
+   "Lamp Size",
+   "Net / Gross Weight"
+  ]
+ },
+ {
+  "pid": "p31",
+  "title": "Integrated solar wall lights outdoor",
+  "model": "Integrated solar wall lights outdoor",
+  "ph_count": 9,
+  "ph_fields": [
+   "Power",
+   "Capacity",
+   "LED Chip",
+   "Initial Luminous Flux",
+   "Beam Angle",
+   "Mounting Height",
+   "Pole Spacing",
+   "Lamp Size",
+   "Net / Gross Weight"
+  ]
+ },
+ {
+  "pid": "p35",
+  "title": "LY All in one solar street light",
+  "model": "LY All in one solar street light",
+  "ph_count": 9,
+  "ph_fields": [
+   "Power",
+   "Capacity",
+   "LED Chip",
+   "Initial Luminous Flux",
+   "Beam Angle",
+   "Mounting Height",
+   "Pole Spacing",
+   "Lamp Size",
+   "Net / Gross Weight"
+  ]
+ },
+ {
+  "pid": "p45",
+  "title": "T234 All in one solar street light",
+  "model": "T22/T23/T24: 50W / 60W / 80W",
+  "ph_count": 0,
+  "ph_fields": []
+ },
+ {
+  "pid": "p47",
+  "title": "T234 All in one solar street light",
+  "model": "T22/T23/T24: 50W / 60W / 80W",
+  "ph_count": 0,
+  "ph_fields": []
+ },
+ {
+  "pid": "p5",
+  "title": "CF2040 All in one solar street light",
+  "model": "CF2040 All in one solar street light",
+  "ph_count": 9,
+  "ph_fields": [
+   "Power",
+   "Capacity",
+   "LED Chip",
+   "Initial Luminous Flux",
+   "Beam Angle",
+   "Mounting Height",
+   "Pole Spacing",
+   "Lamp Size",
+   "Net / Gross Weight"
+  ]
+ },
+ {
+  "pid": "p54",
+  "title": "T6 All in one solar street light",
+  "model": "T6 All in one solar street light",
+  "ph_count": 9,
+  "ph_fields": [
+   "Power",
+   "Capacity",
+   "LED Chip",
+   "Initial Luminous Flux",
+   "Beam Angle",
+   "Mounting Height",
+   "Pole Spacing",
+   "Lamp Size",
+   "Net / Gross Weight"
+  ]
+ },
+ {
+  "pid": "p55",
+  "title": "Solar garden light",
+  "model": "Solar garden light",
+  "ph_count": 9,
+  "ph_fields": [
+   "Power",
+   "Capacity",
+   "LED Chip",
+   "Initial Luminous Flux",
+   "Beam Angle",
+   "Mounting Height",
+   "Pole Spacing",
+   "Lamp Size",
+   "Net / Gross Weight"
+  ]
+ },
+ {
+  "pid": "p56",
+  "title": "Solar ground light",
+  "model": "Solar ground light",
+  "ph_count": 9,
+  "ph_fields": [
+   "Power",
+   "Capacity",
+   "LED Chip",
+   "Initial Luminous Flux",
+   "Beam Angle",
+   "Mounting Height",
+   "Pole Spacing",
+   "Lamp Size",
+   "Net / Gross Weight"
+  ]
+ },
+ {
+  "pid": "p57",
+  "title": "Solar buried light",
+  "model": "Solar buried light",
+  "ph_count": 9,
+  "ph_fields": [
+   "Power",
+   "Capacity",
+   "LED Chip",
+   "Initial Luminous Flux",
+   "Beam Angle",
+   "Mounting Height",
+   "Pole Spacing",
+   "Lamp Size",
+   "Net / Gross Weight"
+  ]
+ },
+ {
+  "pid": "p58",
+  "title": "Solar flood light",
+  "model": "Solar flood light",
+  "ph_count": 9,
+  "ph_fields": [
+   "Power",
+   "Capacity",
+   "LED Chip",
+   "Initial Luminous Flux",
+   "Beam Angle",
+   "Mounting Height",
+   "Pole Spacing",
+   "Lamp Size",
+   "Net / Gross Weight"
+  ]
+ },
+ {
+  "pid": "p6",
+  "title": "TR248 All in one solar street light",
+  "model": "TR248 All in one solar street light",
+  "ph_count": 9,
+  "ph_fields": [
+   "Power",
+   "Capacity",
+   "LED Chip",
+   "Initial Luminous Flux",
+   "Beam Angle",
+   "Mounting Height",
+   "Pole Spacing",
+   "Lamp Size",
+   "Net / Gross Weight"
+  ]
+ },
+ {
+  "pid": "p60",
+  "title": "Solar Post Top Garden Light",
+  "model": "Solar Post Top Garden Light",
+  "ph_count": 9,
+  "ph_fields": [
+   "Power",
+   "Capacity",
+   "LED Chip",
+   "Initial Luminous Flux",
+   "Beam Angle",
+   "Mounting Height",
+   "Pole Spacing",
+   "Lamp Size",
+   "Net / Gross Weight"
+  ]
+ },
+ {
+  "pid": "p61",
+  "title": "Solar underground light",
+  "model": "Solar underground light",
+  "ph_count": 9,
+  "ph_fields": [
+   "Power",
+   "Capacity",
+   "LED Chip",
+   "Initial Luminous Flux",
+   "Beam Angle",
+   "Mounting Height",
+   "Pole Spacing",
+   "Lamp Size",
+   "Net / Gross Weight"
+  ]
+ },
+ {
+  "pid": "p63",
+  "title": "Solar spot light",
+  "model": "Solar spot light",
+  "ph_count": 9,
+  "ph_fields": [
+   "Power",
+   "Capacity",
+   "LED Chip",
+   "Initial Luminous Flux",
+   "Beam Angle",
+   "Mounting Height",
+   "Pole Spacing",
+   "Lamp Size",
+   "Net / Gross Weight"
+  ]
+ },
+ {
+  "pid": "p65",
+  "title": "Garden lights solar powered",
+  "model": "Garden lights solar powered",
+  "ph_count": 9,
+  "ph_fields": [
+   "Power",
+   "Capacity",
+   "LED Chip",
+   "Initial Luminous Flux",
+   "Beam Angle",
+   "Mounting Height",
+   "Pole Spacing",
+   "Lamp Size",
+   "Net / Gross Weight"
+  ]
+ },
+ {
+  "pid": "p66",
+  "title": "Garden solar light",
+  "model": "Garden solar light",
+  "ph_count": 9,
+  "ph_fields": [
+   "Power",
+   "Capacity",
+   "LED Chip",
+   "Initial Luminous Flux",
+   "Beam Angle",
+   "Mounting Height",
+   "Pole Spacing",
+   "Lamp Size",
+   "Net / Gross Weight"
+  ]
+ },
+ {
+  "pid": "p68",
+  "title": "Outdoor solar garden light",
+  "model": "Outdoor solar garden light",
+  "ph_count": 9,
+  "ph_fields": [
+   "Power",
+   "Capacity",
+   "LED Chip",
+   "Initial Luminous Flux",
+   "Beam Angle",
+   "Mounting Height",
+   "Pole Spacing",
+   "Lamp Size",
+   "Net / Gross Weight"
+  ]
+ },
+ {
+  "pid": "p70",
+  "title": "Solar garden lamp",
+  "model": "Solar garden lamp",
+  "ph_count": 9,
+  "ph_fields": [
+   "Power",
+   "Capacity",
+   "LED Chip",
+   "Initial Luminous Flux",
+   "Beam Angle",
+   "Mounting Height",
+   "Pole Spacing",
+   "Lamp Size",
+   "Net / Gross Weight"
+  ]
+ },
+ {
+  "pid": "p71",
+  "title": "Solar garden lights outdoor",
+  "model": "Solar garden lights outdoor",
+  "ph_count": 9,
+  "ph_fields": [
+   "Power",
+   "Capacity",
+   "LED Chip",
+   "Initial Luminous Flux",
+   "Beam Angle",
+   "Mounting Height",
+   "Pole Spacing",
+   "Lamp Size",
+   "Net / Gross Weight"
+  ]
+ },
+ {
+  "pid": "p73",
+  "title": "Solar light for garden",
+  "model": "Solar light for garden",
+  "ph_count": 9,
+  "ph_fields": [
+   "Power",
+   "Capacity",
+   "LED Chip",
+   "Initial Luminous Flux",
+   "Beam Angle",
+   "Mounting Height",
+   "Pole Spacing",
+   "Lamp Size",
+   "Net / Gross Weight"
+  ]
+ },
+ {
+  "pid": "p75",
+  "title": "solar powered led landscape lights",
+  "model": "solar powered led landscape lights",
+  "ph_count": 9,
+  "ph_fields": [
+   "Power",
+   "Capacity",
+   "LED Chip",
+   "Initial Luminous Flux",
+   "Beam Angle",
+   "Mounting Height",
+   "Pole Spacing",
+   "Lamp Size",
+   "Net / Gross Weight"
+  ]
+ },
+ {
+  "pid": "p76",
+  "title": "Solar Garden Light SGL-76",
+  "model": "UFO outdoor waterproof motion sensor led solar garden light 40w 50w",
+  "ph_count": 9,
+  "ph_fields": [
+   "Power",
+   "Capacity",
+   "LED Chip",
+   "Initial Luminous Flux",
+   "Beam Angle",
+   "Mounting Height",
+   "Pole Spacing",
+   "Lamp Size",
+   "Net / Gross Weight"
+  ]
+ },
+ {
+  "pid": "p77",
+  "title": "Solar Lawn Light SLL-77",
+  "model": "Solar Lawn Light",
+  "ph_count": 9,
+  "ph_fields": [
+   "Power",
+   "Capacity",
+   "LED Chip",
+   "Initial Luminous Flux",
+   "Beam Angle",
+   "Mounting Height",
+   "Pole Spacing",
+   "Lamp Size",
+   "Net / Gross Weight"
+  ]
+ },
+ {
+  "pid": "p78",
+  "title": "Solar Lawn Light SLL-78",
+  "model": "Solar Lawn Light",
+  "ph_count": 9,
+  "ph_fields": [
+   "Power",
+   "Capacity",
+   "LED Chip",
+   "Initial Luminous Flux",
+   "Beam Angle",
+   "Mounting Height",
+   "Pole Spacing",
+   "Lamp Size",
+   "Net / Gross Weight"
+  ]
+ },
+ {
+  "pid": "p79",
+  "title": "Solar Lawn Light SLL-79",
+  "model": "Solar Lawn Light",
+  "ph_count": 9,
+  "ph_fields": [
+   "Power",
+   "Capacity",
+   "LED Chip",
+   "Initial Luminous Flux",
+   "Beam Angle",
+   "Mounting Height",
+   "Pole Spacing",
+   "Lamp Size",
+   "Net / Gross Weight"
+  ]
+ },
+ {
+  "pid": "p8",
+  "title": "TR248A All in one solar street light",
+  "model": "TR248A All in one solar street light",
+  "ph_count": 9,
+  "ph_fields": [
+   "Power",
+   "Capacity",
+   "LED Chip",
+   "Initial Luminous Flux",
+   "Beam Angle",
+   "Mounting Height",
+   "Pole Spacing",
+   "Lamp Size",
+   "Net / Gross Weight"
+  ]
+ },
+ {
+  "pid": "p80",
+  "title": "Solar Lawn Light SLL-80",
+  "model": "Solar Lawn Light",
+  "ph_count": 9,
+  "ph_fields": [
+   "Power",
+   "Capacity",
+   "LED Chip",
+   "Initial Luminous Flux",
+   "Beam Angle",
+   "Mounting Height",
+   "Pole Spacing",
+   "Lamp Size",
+   "Net / Gross Weight"
+  ]
+ },
+ {
+  "pid": "p82",
+  "title": "Solar Lawn Light SLL-82",
+  "model": "Solar Lawn Light",
+  "ph_count": 9,
+  "ph_fields": [
+   "Power",
+   "Capacity",
+   "LED Chip",
+   "Initial Luminous Flux",
+   "Beam Angle",
+   "Mounting Height",
+   "Pole Spacing",
+   "Lamp Size",
+   "Net / Gross Weight"
+  ]
+ },
+ {
+  "pid": "p84",
+  "title": "Solar Lawn Light SLL-84",
+  "model": "Solar Lawn Light",
+  "ph_count": 9,
+  "ph_fields": [
+   "Power",
+   "Capacity",
+   "LED Chip",
+   "Initial Luminous Flux",
+   "Beam Angle",
+   "Mounting Height",
+   "Pole Spacing",
+   "Lamp Size",
+   "Net / Gross Weight"
+  ]
+ },
+ {
+  "pid": "p86",
+  "title": "Solar Pillar Light SPL-86",
+  "model": "Solar Pillar Light",
+  "ph_count": 9,
+  "ph_fields": [
+   "Power",
+   "Capacity",
+   "LED Chip",
+   "Initial Luminous Flux",
+   "Beam Angle",
+   "Mounting Height",
+   "Pole Spacing",
+   "Lamp Size",
+   "Net / Gross Weight"
+  ]
+ },
+ {
+  "pid": "p87",
+  "title": "Solar Pillar Light SPL-87",
+  "model": "Solar Pillar Light",
+  "ph_count": 9,
+  "ph_fields": [
+   "Power",
+   "Capacity",
+   "LED Chip",
+   "Initial Luminous Flux",
+   "Beam Angle",
+   "Mounting Height",
+   "Pole Spacing",
+   "Lamp Size",
+   "Net / Gross Weight"
+  ]
+ },
+ {
+  "pid": "p88",
+  "title": "Solar Pillar Light SPL-88",
+  "model": "Solar Pillar Light",
+  "ph_count": 9,
+  "ph_fields": [
+   "Power",
+   "Capacity",
+   "LED Chip",
+   "Initial Luminous Flux",
+   "Beam Angle",
+   "Mounting Height",
+   "Pole Spacing",
+   "Lamp Size",
+   "Net / Gross Weight"
+  ]
+ },
+ {
+  "pid": "p89",
+  "title": "Solar Pillar Light SPL-89",
+  "model": "Solar Pillar Light",
+  "ph_count": 9,
+  "ph_fields": [
+   "Power",
+   "Capacity",
+   "LED Chip",
+   "Initial Luminous Flux",
+   "Beam Angle",
+   "Mounting Height",
+   "Pole Spacing",
+   "Lamp Size",
+   "Net / Gross Weight"
+  ]
+ },
+ {
+  "pid": "p9",
+  "title": "TR300 All in one solar street light",
+  "model": "TR300 All in one solar street light",
+  "ph_count": 9,
+  "ph_fields": [
+   "Power",
+   "Capacity",
+   "LED Chip",
+   "Initial Luminous Flux",
+   "Beam Angle",
+   "Mounting Height",
+   "Pole Spacing",
+   "Lamp Size",
+   "Net / Gross Weight"
+  ]
+ },
+ {
+  "pid": "p90",
+  "title": "Solar Pillar Light SPL-90",
+  "model": "Solar Pillar Light",
+  "ph_count": 9,
+  "ph_fields": [
+   "Power",
+   "Capacity",
+   "LED Chip",
+   "Initial Luminous Flux",
+   "Beam Angle",
+   "Mounting Height",
+   "Pole Spacing",
+   "Lamp Size",
+   "Net / Gross Weight"
+  ]
+ },
+ {
+  "pid": "p91",
+  "title": "Solar Pillar Light SPL-91",
+  "model": "Solar Pillar Light",
+  "ph_count": 9,
+  "ph_fields": [
+   "Power",
+   "Capacity",
+   "LED Chip",
+   "Initial Luminous Flux",
+   "Beam Angle",
+   "Mounting Height",
+   "Pole Spacing",
+   "Lamp Size",
+   "Net / Gross Weight"
+  ]
+ },
+ {
+  "pid": "p92",
+  "title": "Solar Pillar Light SPL-92",
+  "model": "Solar Pillar Light",
+  "ph_count": 9,
+  "ph_fields": [
+   "Power",
+   "Capacity",
+   "LED Chip",
+   "Initial Luminous Flux",
+   "Beam Angle",
+   "Mounting Height",
+   "Pole Spacing",
+   "Lamp Size",
+   "Net / Gross Weight"
+  ]
+ },
+ {
+  "pid": "p93",
+  "title": "Solar Pillar Light 8W",
+  "model": "Solar Pillar Light",
+  "ph_count": 9,
+  "ph_fields": [
+   "Power",
+   "Capacity",
+   "LED Chip",
+   "Initial Luminous Flux",
+   "Beam Angle",
+   "Mounting Height",
+   "Pole Spacing",
+   "Lamp Size",
+   "Net / Gross Weight"
+  ]
+ },
+ {
+  "pid": "p94",
+  "title": "Solar Pillar Light SPL-94",
+  "model": "Solar Pillar Light",
+  "ph_count": 9,
+  "ph_fields": [
+   "Power",
+   "Capacity",
+   "LED Chip",
+   "Initial Luminous Flux",
+   "Beam Angle",
+   "Mounting Height",
+   "Pole Spacing",
+   "Lamp Size",
+   "Net / Gross Weight"
+  ]
+ },
+ {
+  "pid": "p95",
+  "title": "Solar strip light",
+  "model": "Solar strip light",
+  "ph_count": 9,
+  "ph_fields": [
+   "Power",
+   "Capacity",
+   "LED Chip",
+   "Initial Luminous Flux",
+   "Beam Angle",
+   "Mounting Height",
+   "Pole Spacing",
+   "Lamp Size",
+   "Net / Gross Weight"
+  ]
+ },
+ {
+  "pid": "p96",
+  "title": "Solar powered led strip light",
+  "model": "Solar powered led strip light",
+  "ph_count": 9,
+  "ph_fields": [
+   "Power",
+   "Capacity",
+   "LED Chip",
+   "Initial Luminous Flux",
+   "Beam Angle",
+   "Mounting Height",
+   "Pole Spacing",
+   "Lamp Size",
+   "Net / Gross Weight"
+  ]
+ },
+ {
+  "pid": "p97",
+  "title": "Solar Flood Light SFL-97",
+  "model": "High Brightness Outdoor Garden Stadium LiFePO4 Battery Led Solar Flood Lamp Waterproof",
+  "ph_count": 9,
+  "ph_fields": [
+   "Power",
+   "Capacity",
+   "LED Chip",
+   "Initial Luminous Flux",
+   "Beam Angle",
+   "Mounting Height",
+   "Pole Spacing",
+   "Lamp Size",
+   "Net / Gross Weight"
+  ]
+ },
+ {
+  "pid": "p98",
+  "title": "Solar light tower",
+  "model": "Solar light tower",
+  "ph_count": 9,
+  "ph_fields": [
+   "Power",
+   "Capacity",
+   "LED Chip",
+   "Initial Luminous Flux",
+   "Beam Angle",
+   "Mounting Height",
+   "Pole Spacing",
+   "Lamp Size",
+   "Net / Gross Weight"
+  ]
+ }
+]

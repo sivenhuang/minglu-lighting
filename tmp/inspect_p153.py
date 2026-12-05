@@ -1,0 +1,12 @@
+import re
+s = open('product/p153.html', encoding='utf-8').read()
+m = re.search(r'<div class="gallery-thumbs" id="galleryThumbs">(.*?)</div>\s*<button class="thumbs-arrow thumbs-arrow-right"', s, re.S)
+thumbs = re.findall(r'<img[^>]+src="\.\./assets/images/([^"]+)"', m.group(1))
+print('thumbs:', thumbs)
+print('og:', re.search(r'og:image" content="([^"]+)', s).group(1))
+print('main:', re.search(r'productMainImg" src="\.\./assets/images/([^"]+)"', s).group(1))
+d = open('assets/js/products-data.js', encoding='utf-8').read()
+m2 = re.search(r'\{id:"p153".{0,1100}', d)
+t = m2.group(0)
+print('data image:', re.search(r'image:"([^"]+)"', t).group(1))
+print('data gallery:', re.search(r'galleryImages:\[([^\]]*)\]', t).group(1)[:350])

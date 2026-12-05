@@ -1,0 +1,302 @@
+<!DOCTYPE html><html lang="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>明路照明 WhatsApp 首批15家 · 实战执行卡</title>
+<style>
+:root{--teal:#0d9488;--amber:#f59e0b;--ink:#1f2937;--mute:#6b7280;--line:#e5e7eb;--bg:#f8fafc}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+.wrap{max-width:960px;margin:0 auto;padding:28px 18px 60px}
+h1{font-size:24px;margin:0 0 4px}h1 em{font-style:normal;color:var(--teal)}
+h2{font-size:17px;margin:26px 0 10px;padding-left:9px;border-left:4px solid var(--teal)}
+.sub{color:var(--mute);font-size:14px;margin-bottom:18px}
+.progress{background:#fff;border:1px solid var(--line);border-radius:8px;padding:12px 16px;margin-bottom:18px;font-size:14px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.bar{flex:1;min-width:140px;height:8px;background:#e5e7eb;border-radius:5px;overflow:hidden}.bar>i{display:block;height:100%;width:0;background:var(--teal);transition:width .3s}
+.rules{background:#fff;border:1px solid var(--line);border-left:4px solid var(--amber);border-radius:8px;padding:14px 18px;margin-bottom:20px;font-size:14px}
+.rules b{color:var(--amber)}.rules ol{margin:8px 0 0;padding-left:20px}.rules li{margin:3px 0}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:8px;overflow:hidden;font-size:13px}
+th{background:#f1f5f9;text-align:left;padding:8px 10px;font-weight:600}td{padding:7px 10px;border-top:1px solid var(--line)}
+.card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin-bottom:14px}
+.card.sent{opacity:.55;border-color:var(--amber)}
+.ch{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.ch b{font-size:15px}
+.num{display:inline-flex;width:24px;height:24px;align-items:center;justify-content:center;background:var(--teal);color:#fff;border-radius:50%;font-size:12px;font-weight:700}
+.daytag{font-size:11px;padding:2px 8px;border-radius:10px;font-weight:600}.daytag.d1{background:#ecfdf5;color:var(--teal)}.daytag.d2{background:#fffbeb;color:#b45309}
+.reg{margin-left:auto;color:var(--mute);font-size:12px}
+.meta{font-size:12px;color:var(--mute);margin:8px 0}.meta a{color:var(--teal);text-decoration:none;font-weight:600}
+pre{white-space:pre-wrap;word-break:break-word;background:#f1f5f9;border-radius:6px;padding:12px 14px;font-size:13px;font-family:inherit;margin:0 0 10px}
+.acts{display:flex;align-items:center;gap:16px}
+button{background:var(--teal);color:#fff;border:0;border-radius:6px;padding:7px 16px;font-size:13px;cursor:pointer}
+button:active{transform:scale(.97)}button.done{background:var(--amber)}
+.chk{font-size:13px;color:var(--mute);cursor:pointer;display:flex;align-items:center;gap:5px}.chk input{width:15px;height:15px;cursor:pointer}
+.foot{font-size:12px;color:var(--mute);margin-top:24px;text-align:center}
+</style></head><body><div class="wrap">
+<h1>WhatsApp 首批 <em>15 家</em> · 实战执行卡</h1>
+<div class="sub" style="background:#fef3c7;padding:10px 12px;border-radius:6px;color:#92400e"><b>已归档，请勿使用。</b>启动时间改为 2026-12-08。新版执行卡为 <code>Minglu-WhatsApp-Plan-2026-12-08.html</code>，覆盖完整 107 家。</div>
+<div class="sub">明路照明 Minglu Lighting ｜ 原定 2026-12-03 起执行 ｜ 产品导向话术（无 FOB / 无价格）· 修复称呼 · 按北京时间窗口排序</div>
+<div class="progress"><span>发送进度</span><div class="bar"><i id="pbar"></i></div><b id="pnum">0 / 15</b><button onclick="reset()" style="padding:4px 10px;font-size:11px;background:#6b7280">重置</button></div>
+<div class="rules"><b>发送前 7 条硬规则</b>
+<ol>
+<li>话术以产品吸引为主，不提 FOB 与价格；客户问价后再进入报价流程。</li>
+<li>一对一手动发，不用群发工具；每家首句已按公司名定制，发出前再扫一眼。</li>
+<li>按下方「北京时间窗口」发（＝客户当地工作日上午 9–11 点）；避开周五下午与周末。</li>
+<li>首条只发文字，不发 PDF / 链接 / 图片；目录等对方回复后再按需求发。</li>
+<li>每天 ≤ 15 条（新号预热期）；建议 Day1 发 10 家、Day2 发 5 家更稳。</li>
+<li>被读不回 = 停止，间隔 ≥ 72 小时再补触一次，不追第三次。</li>
+<li>客户回复 → 先按需求发规格与实拍，再按需报价；勾选「已发送」并记录到 whatsapp-log.json。</li>
+</ol></div>
+<h2>发送排期总表（按北京时间窗口）</h2>
+<table><thead><tr><th>#</th><th>批次</th><th>客户</th><th>国家</th><th>北京时间窗口</th><th>锚点</th></tr></thead>
+<tbody><tr><td>11</td><td>D2</td><td>AMS Solar International Trading</td><td>菲律宾</td><td><b>09:00–11:00</b></td><td>ready-stock wholesale distribution</td></tr>
+<tr><td>12</td><td>D2</td><td>Golden SOLAR Lights Trading</td><td>菲律宾</td><td><b>09:00–11:00</b></td><td>government, mega-project and tender su</td></tr>
+<tr><td>13</td><td>D2</td><td>Greenergy Solar PH (Greenergy Deve</td><td>菲律宾</td><td><b>09:00–11:00</b></td><td>government, mega-project and tender su</td></tr>
+<tr><td>14</td><td>D2</td><td>Helles Leben LED/Solar Products</td><td>菲律宾</td><td><b>09:00–11:00</b></td><td>ready-stock wholesale replenishment</td></tr>
+<tr><td>6</td><td>D1</td><td>Al Mukhtar United</td><td>阿曼</td><td><b>13:00–15:00</b></td><td>government, mega-project and tender su</td></tr>
+<tr><td>7</td><td>D1</td><td>Anchor General Trading</td><td>阿联酋</td><td><b>13:00–15:00</b></td><td>dealer and reseller networks</td></tr>
+<tr><td>9</td><td>D1</td><td>Continental Shelf of Solar Tech (C</td><td>阿曼</td><td><b>13:00–15:00</b></td><td>government, mega-project and tender su</td></tr>
+<tr><td>10</td><td>D1</td><td>EcoSolaris</td><td>阿联酋</td><td><b>13:00–15:00</b></td><td>ready-stock wholesale replenishment</td></tr>
+<tr><td>4</td><td>D1</td><td>Dandy Solutions Ltd</td><td>肯尼亚</td><td><b>14:00–16:00</b></td><td>ready-stock wholesale distribution</td></tr>
+<tr><td>8</td><td>D1</td><td>Bee Power Energy Solutions (The BE</td><td>埃及</td><td><b>15:00–17:00</b></td><td>EPC and turnkey project supply</td></tr>
+<tr><td>1</td><td>D1</td><td>A M MILLIONS Company</td><td>尼日利亚</td><td><b>16:00–18:00</b></td><td>ready-stock wholesale replenishment</td></tr>
+<tr><td>2</td><td>D1</td><td>Affordable Solar Shop Ltd</td><td>尼日利亚</td><td><b>16:00–18:00</b></td><td>ready-stock wholesale distribution</td></tr>
+<tr><td>5</td><td>D1</td><td>Emebest Electrical &amp; Solar World</td><td>尼日利亚</td><td><b>16:00–18:00</b></td><td>ready-stock wholesale distribution</td></tr>
+<tr><td>3</td><td>D1</td><td>Continental Lighting</td><td>加纳</td><td><b>17:00–19:00</b></td><td>solar and LED outdoor lighting distrib</td></tr>
+<tr><td>15</td><td>D2</td><td>Grupo EIB（Electro Industriales Bog</td><td>哥伦比亚</td><td><b>22:00–24:00</b></td><td>ready-stock wholesale replenishment</td></tr></tbody></table>
+<h2>话术卡（按发送顺序）</h2>
+<div class="card" id="card1">
+<div class="ch"><span class="num">11</span><b>AMS Solar International Trading</b><span class="daytag d2">Day 2 · 北京 09:00–11:00</span><span class="reg">菲律宾 · UTC+8</span></div>
+<div class="meta">锚点: ready-stock wholesale distribution ｜ <a href="https://wa.me/639175966263" target="_blank">打开 WhatsApp 聊天 ↗</a></div>
+<pre id="m1">Hi AMS Solar team,
+
+Siven from Minglu Lighting, Shenzhen. We make solar street lights, garden lights and flood lights, IP65/IP66, CE/RoHS/ISO9001, 3-yr warranty.
+
+Garden, lawn and flood lights held in stock for quick replenishment.
+
+Tell me your project type and I&#x27;ll send matching specs and photos.
+
+Siven</pre>
+<div class="acts"><button onclick="cp('m1',this)">复制话术</button>
+<label class="chk"><input type="checkbox" id="c1" onchange="mark(1,this)"> 已发送</label></div>
+</div>
+<div class="card" id="card2">
+<div class="ch"><span class="num">12</span><b>Golden SOLAR Lights Trading</b><span class="daytag d2">Day 2 · 北京 09:00–11:00</span><span class="reg">菲律宾 · UTC+8</span></div>
+<div class="meta">锚点: government, mega-project and tender supply ｜ <a href="https://wa.me/639260478935" target="_blank">打开 WhatsApp 聊天 ↗</a></div>
+<pre id="m2">Hi Golden Solar team,
+
+Siven from Minglu Lighting, Shenzhen. We make solar street lights, garden lights and flood lights, IP65/IP66, CE/RoHS/ISO9001, 3-yr warranty.
+
+TR408 all-in-one solar street light, 80-150W, built for municipal roads and large sites.
+
+Tell me your project type and I&#x27;ll send matching specs and photos.
+
+Siven</pre>
+<div class="acts"><button onclick="cp('m2',this)">复制话术</button>
+<label class="chk"><input type="checkbox" id="c2" onchange="mark(2,this)"> 已发送</label></div>
+</div>
+<div class="card" id="card3">
+<div class="ch"><span class="num">13</span><b>Greenergy Solar PH (Greenergy Development Corp.)</b><span class="daytag d2">Day 2 · 北京 09:00–11:00</span><span class="reg">菲律宾 · UTC+8</span></div>
+<div class="meta">锚点: government, mega-project and tender supply ｜ <a href="https://wa.me/639275791515" target="_blank">打开 WhatsApp 聊天 ↗</a></div>
+<pre id="m3">Hi Greenergy team,
+
+Siven from Minglu Lighting, Shenzhen. We make solar street lights, garden lights and flood lights, IP65/IP66, CE/RoHS/ISO9001, 3-yr warranty.
+
+TR408 all-in-one solar street light, 80-150W, built for municipal roads and large sites.
+
+Tell me your project type and I&#x27;ll send matching specs and photos.
+
+Siven</pre>
+<div class="acts"><button onclick="cp('m3',this)">复制话术</button>
+<label class="chk"><input type="checkbox" id="c3" onchange="mark(3,this)"> 已发送</label></div>
+</div>
+<div class="card" id="card4">
+<div class="ch"><span class="num">14</span><b>Helles Leben LED/Solar Products</b><span class="daytag d2">Day 2 · 北京 09:00–11:00</span><span class="reg">菲律宾 · UTC+8</span></div>
+<div class="meta">锚点: ready-stock wholesale replenishment ｜ <a href="https://wa.me/639982326646" target="_blank">打开 WhatsApp 聊天 ↗</a></div>
+<pre id="m4">Hi Helles Leben team,
+
+Siven from Minglu Lighting, Shenzhen. We make solar street lights, garden lights and flood lights, IP65/IP66, CE/RoHS/ISO9001, 3-yr warranty.
+
+Garden, lawn and flood lights held in stock for quick replenishment.
+
+Tell me your project type and I&#x27;ll send matching specs and photos.
+
+Siven</pre>
+<div class="acts"><button onclick="cp('m4',this)">复制话术</button>
+<label class="chk"><input type="checkbox" id="c4" onchange="mark(4,this)"> 已发送</label></div>
+</div>
+<div class="card" id="card5">
+<div class="ch"><span class="num">6</span><b>Al Mukhtar United</b><span class="daytag d1">Day 1 · 北京 13:00–15:00</span><span class="reg">阿曼 · UTC+4</span></div>
+<div class="meta">锚点: government, mega-project and tender supply ｜ <a href="https://wa.me/96898804442" target="_blank">打开 WhatsApp 聊天 ↗</a></div>
+<pre id="m5">Hi Al Mukhtar United team,
+
+Siven from Minglu Lighting, Shenzhen. We make solar street lights, garden lights and flood lights, IP65/IP66, CE/RoHS/ISO9001, 3-yr warranty.
+
+TR408 all-in-one solar street light, 80-150W, built for municipal roads and large sites.
+
+Tell me your project type and I&#x27;ll send matching specs and photos.
+
+Siven</pre>
+<div class="acts"><button onclick="cp('m5',this)">复制话术</button>
+<label class="chk"><input type="checkbox" id="c5" onchange="mark(5,this)"> 已发送</label></div>
+</div>
+<div class="card" id="card6">
+<div class="ch"><span class="num">7</span><b>Anchor General Trading</b><span class="daytag d1">Day 1 · 北京 13:00–15:00</span><span class="reg">阿联酋 · UTC+4</span></div>
+<div class="meta">锚点: dealer and reseller networks ｜ <a href="https://wa.me/971506467533" target="_blank">打开 WhatsApp 聊天 ↗</a></div>
+<pre id="m6">Hi Anchor General Trading team,
+
+Siven from Minglu Lighting, Shenzhen. We make solar street lights, garden lights and flood lights, IP65/IP66, CE/RoHS/ISO9001, 3-yr warranty.
+
+Full range for dealers: street, garden and flood lights, mixed containers supported.
+
+Tell me your project type and I&#x27;ll send matching specs and photos.
+
+Siven</pre>
+<div class="acts"><button onclick="cp('m6',this)">复制话术</button>
+<label class="chk"><input type="checkbox" id="c6" onchange="mark(6,this)"> 已发送</label></div>
+</div>
+<div class="card" id="card7">
+<div class="ch"><span class="num">9</span><b>Continental Shelf of Solar Tech (CSST)</b><span class="daytag d1">Day 1 · 北京 13:00–15:00</span><span class="reg">阿曼 · UTC+4</span></div>
+<div class="meta">锚点: government, mega-project and tender supply ｜ <a href="https://wa.me/96896955666" target="_blank">打开 WhatsApp 聊天 ↗</a></div>
+<pre id="m7">Hi CSST team,
+
+Siven from Minglu Lighting, Shenzhen. We make solar street lights, garden lights and flood lights, IP65/IP66, CE/RoHS/ISO9001, 3-yr warranty.
+
+TR408 all-in-one solar street light, 80-150W, built for municipal roads and large sites.
+
+Tell me your project type and I&#x27;ll send matching specs and photos.
+
+Siven</pre>
+<div class="acts"><button onclick="cp('m7',this)">复制话术</button>
+<label class="chk"><input type="checkbox" id="c7" onchange="mark(7,this)"> 已发送</label></div>
+</div>
+<div class="card" id="card8">
+<div class="ch"><span class="num">10</span><b>EcoSolaris</b><span class="daytag d1">Day 1 · 北京 13:00–15:00</span><span class="reg">阿联酋 · UTC+4</span></div>
+<div class="meta">锚点: ready-stock wholesale replenishment ｜ <a href="https://wa.me/971585118662" target="_blank">打开 WhatsApp 聊天 ↗</a></div>
+<pre id="m8">Hi EcoSolaris team,
+
+Siven from Minglu Lighting, Shenzhen. We make solar street lights, garden lights and flood lights, IP65/IP66, CE/RoHS/ISO9001, 3-yr warranty.
+
+Garden, lawn and flood lights held in stock for quick replenishment.
+
+Tell me your project type and I&#x27;ll send matching specs and photos.
+
+Siven</pre>
+<div class="acts"><button onclick="cp('m8',this)">复制话术</button>
+<label class="chk"><input type="checkbox" id="c8" onchange="mark(8,this)"> 已发送</label></div>
+</div>
+<div class="card" id="card9">
+<div class="ch"><span class="num">4</span><b>Dandy Solutions Ltd</b><span class="daytag d1">Day 1 · 北京 14:00–16:00</span><span class="reg">肯尼亚 · UTC+3</span></div>
+<div class="meta">锚点: ready-stock wholesale distribution ｜ <a href="https://wa.me/254748246998" target="_blank">打开 WhatsApp 聊天 ↗</a></div>
+<pre id="m9">Hi Dandy Solutions team,
+
+Siven from Minglu Lighting, Shenzhen. We make solar street lights, garden lights and flood lights, IP65/IP66, CE/RoHS/ISO9001, 3-yr warranty.
+
+Garden, lawn and flood lights held in stock for quick replenishment.
+
+Tell me your project type and I&#x27;ll send matching specs and photos.
+
+Siven</pre>
+<div class="acts"><button onclick="cp('m9',this)">复制话术</button>
+<label class="chk"><input type="checkbox" id="c9" onchange="mark(9,this)"> 已发送</label></div>
+</div>
+<div class="card" id="card10">
+<div class="ch"><span class="num">8</span><b>Bee Power Energy Solutions (The BEE)</b><span class="daytag d1">Day 1 · 北京 15:00–17:00</span><span class="reg">埃及 · UTC+2</span></div>
+<div class="meta">锚点: EPC and turnkey project supply ｜ <a href="https://wa.me/201001718882" target="_blank">打开 WhatsApp 聊天 ↗</a></div>
+<pre id="m10">Hi Bee Power team,
+
+Siven from Minglu Lighting, Shenzhen. We make solar street lights, garden lights and flood lights, IP65/IP66, CE/RoHS/ISO9001, 3-yr warranty.
+
+Street lights, flood lights and solar light towers for EPC and turnkey projects.
+
+Tell me your project type and I&#x27;ll send matching specs and photos.
+
+Siven</pre>
+<div class="acts"><button onclick="cp('m10',this)">复制话术</button>
+<label class="chk"><input type="checkbox" id="c10" onchange="mark(10,this)"> 已发送</label></div>
+</div>
+<div class="card" id="card11">
+<div class="ch"><span class="num">1</span><b>A M MILLIONS Company</b><span class="daytag d1">Day 1 · 北京 16:00–18:00</span><span class="reg">尼日利亚 · UTC+1</span></div>
+<div class="meta">锚点: ready-stock wholesale replenishment ｜ <a href="https://wa.me/2349164337200" target="_blank">打开 WhatsApp 聊天 ↗</a></div>
+<pre id="m11">Hi A M MILLIONS team,
+
+Siven from Minglu Lighting, Shenzhen. We make solar street lights, garden lights and flood lights, IP65/IP66, CE/RoHS/ISO9001, 3-yr warranty.
+
+Garden, lawn and flood lights held in stock for quick replenishment.
+
+Tell me your project type and I&#x27;ll send matching specs and photos.
+
+Siven</pre>
+<div class="acts"><button onclick="cp('m11',this)">复制话术</button>
+<label class="chk"><input type="checkbox" id="c11" onchange="mark(11,this)"> 已发送</label></div>
+</div>
+<div class="card" id="card12">
+<div class="ch"><span class="num">2</span><b>Affordable Solar Shop Ltd</b><span class="daytag d1">Day 1 · 北京 16:00–18:00</span><span class="reg">尼日利亚 · UTC+1</span></div>
+<div class="meta">锚点: ready-stock wholesale distribution ｜ <a href="https://wa.me/2348066895402" target="_blank">打开 WhatsApp 聊天 ↗</a></div>
+<pre id="m12">Hi Affordable Solar Shop team,
+
+Siven from Minglu Lighting, Shenzhen. We make solar street lights, garden lights and flood lights, IP65/IP66, CE/RoHS/ISO9001, 3-yr warranty.
+
+Garden, lawn and flood lights held in stock for quick replenishment.
+
+Tell me your project type and I&#x27;ll send matching specs and photos.
+
+Siven</pre>
+<div class="acts"><button onclick="cp('m12',this)">复制话术</button>
+<label class="chk"><input type="checkbox" id="c12" onchange="mark(12,this)"> 已发送</label></div>
+</div>
+<div class="card" id="card13">
+<div class="ch"><span class="num">5</span><b>Emebest Electrical &amp; Solar World</b><span class="daytag d1">Day 1 · 北京 16:00–18:00</span><span class="reg">尼日利亚 · UTC+1</span></div>
+<div class="meta">锚点: ready-stock wholesale distribution ｜ <a href="https://wa.me/2347069981764" target="_blank">打开 WhatsApp 聊天 ↗</a></div>
+<pre id="m13">Hi Emebest team,
+
+Siven from Minglu Lighting, Shenzhen. We make solar street lights, garden lights and flood lights, IP65/IP66, CE/RoHS/ISO9001, 3-yr warranty.
+
+Garden, lawn and flood lights held in stock for quick replenishment.
+
+Tell me your project type and I&#x27;ll send matching specs and photos.
+
+Siven</pre>
+<div class="acts"><button onclick="cp('m13',this)">复制话术</button>
+<label class="chk"><input type="checkbox" id="c13" onchange="mark(13,this)"> 已发送</label></div>
+</div>
+<div class="card" id="card14">
+<div class="ch"><span class="num">3</span><b>Continental Lighting</b><span class="daytag d1">Day 1 · 北京 17:00–19:00</span><span class="reg">加纳 · UTC+0</span></div>
+<div class="meta">锚点: solar and LED outdoor lighting distribution ｜ <a href="https://wa.me/233273744744" target="_blank">打开 WhatsApp 聊天 ↗</a></div>
+<pre id="m14">Hi Continental Lighting team,
+
+Siven from Minglu Lighting, Shenzhen. We make solar street lights, garden lights and flood lights, IP65/IP66, CE/RoHS/ISO9001, 3-yr warranty.
+
+Solar street, garden and flood lights for outdoor projects.
+
+Tell me your project type and I&#x27;ll send matching specs and photos.
+
+Siven</pre>
+<div class="acts"><button onclick="cp('m14',this)">复制话术</button>
+<label class="chk"><input type="checkbox" id="c14" onchange="mark(14,this)"> 已发送</label></div>
+</div>
+<div class="card" id="card15">
+<div class="ch"><span class="num">15</span><b>Grupo EIB（Electro Industriales Bogotá Ltda.）</b><span class="daytag d2">Day 2 · 北京 22:00–24:00</span><span class="reg">哥伦比亚 · UTC-5</span></div>
+<div class="meta">锚点: ready-stock wholesale replenishment ｜ <a href="https://wa.me/573103229640" target="_blank">打开 WhatsApp 聊天 ↗</a></div>
+<pre id="m15">Hi Gonzalo,
+
+Siven from Minglu Lighting, Shenzhen. We make solar street lights, garden lights and flood lights, IP65/IP66, CE/RoHS/ISO9001, 3-yr warranty.
+
+Garden, lawn and flood lights held in stock for quick replenishment.
+
+Tell me your project type and I&#x27;ll send matching specs and photos.
+
+Siven</pre>
+<div class="acts"><button onclick="cp('m15',this)">复制话术</button>
+<label class="chk"><input type="checkbox" id="c15" onchange="mark(15,this)"> 已发送</label></div>
+</div>
+<div class="foot">话术为英文，可直接粘贴 ｜ 勾选状态存于本机浏览器 ｜ 发送后同步更新 whatsapp-log.json</div>
+</div><script>
+var LS='minglu_wa_batch1_sent';
+function load(){try{return JSON.parse(localStorage.getItem(LS)||'{}')}catch(e){return{}}}
+function save(s){try{localStorage.setItem(LS,JSON.stringify(s))}catch(e){}}
+function refresh(){var s=load(),n=0;for(var k in s){if(s[k])n++}document.getElementById('pnum').innerText=n+' / 15';
+ document.getElementById('pbar').style.width=(n/15*100)+'%';
+ for(var i=1;i<=15;i++){var el=document.getElementById('c'+i);if(el)el.checked=!!s[i];var cd=document.getElementById('card'+i);if(cd)cd.className='card'+(s[i]?' sent':'')}}
+function mark(i,el){var s=load();s[i]=el.checked;save(s);refresh()}
+function reset(){if(confirm('清空所有已发送标记？')){save({});refresh()}}
+function cp(id,btn){var t=document.getElementById(id).innerText;
+if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(function(){ok(btn)})}
+else{var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');document.body.removeChild(a);ok(btn)}}
+function ok(b){var x=b.innerText;b.innerText='已复制 ✓';b.classList.add('done');setTimeout(function(){b.innerText=x;b.classList.remove('done')},1500)}
+refresh();
+</script></body></html>

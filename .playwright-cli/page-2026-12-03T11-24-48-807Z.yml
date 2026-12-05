@@ -1,0 +1,332 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "Minglu Lighting Logo Minglu Lighting" [ref=e4] [cursor=pointer]:
+        - /url: ../index.html
+        - img "Minglu Lighting Logo" [ref=e5]
+        - generic [ref=e6]: Minglu Lighting
+      - navigation [ref=e7]:
+        - link "Home" [ref=e8] [cursor=pointer]:
+          - /url: ../index.html
+        - link "Products ▾" [ref=e10] [cursor=pointer]:
+          - /url: ../products.html
+        - link "Projects" [ref=e11] [cursor=pointer]:
+          - /url: ../projects.html
+        - link "Blog" [ref=e12] [cursor=pointer]:
+          - /url: ../blog.html
+        - link "About" [ref=e13] [cursor=pointer]:
+          - /url: ../about.html
+        - link "Contact" [ref=e14] [cursor=pointer]:
+          - /url: ../contact.html
+      - link "Quick Quote" [ref=e16] [cursor=pointer]:
+        - /url: ../contact.html
+  - generic [ref=e18]:
+    - heading "Solar flood light" [level=1] [ref=e19]
+    - paragraph [ref=e20]: Solar Flood Light - Professional grade solar & LED lighting solution
+  - generic [ref=e22]:
+    - generic [ref=e23]:
+      - generic [ref=e24]:
+        - generic [ref=e25]:
+          - img "Solar flood light - Main Image" [ref=e26]
+          - button "Previous image" [ref=e27] [cursor=pointer]: ‹
+          - button "Next image" [ref=e28] [cursor=pointer]: ›
+        - generic [ref=e29]:
+          - button "Scroll thumbnails left" [ref=e30] [cursor=pointer]: ‹
+          - generic [ref=e31]:
+            - img "Solar flood light thumbnail 1" [ref=e33] [cursor=pointer]
+            - img "Solar flood light thumbnail 2" [ref=e35] [cursor=pointer]
+            - img "Solar flood light thumbnail 3" [ref=e37] [cursor=pointer]
+            - img "Solar flood light thumbnail 4" [ref=e39] [cursor=pointer]
+            - img "Solar flood light thumbnail 5" [ref=e41] [cursor=pointer]
+          - button "Scroll thumbnails right" [ref=e42] [cursor=pointer]: ›
+      - generic [ref=e43]:
+        - heading "Solar flood light" [level=2] [ref=e44]
+        - generic [ref=e45]:
+          - heading "Features" [level=3] [ref=e46]
+          - list [ref=e47]:
+            - listitem [ref=e48]: IP65/IP66 waterproof rated for all-weather outdoor use
+            - listitem [ref=e49]: High-efficiency LED lighting technology with excellent lumen output
+            - listitem [ref=e50]: Durable construction with premium materials for long service life
+            - listitem [ref=e51]: Easy installation with standard mounting options
+            - listitem [ref=e52]: Energy-saving solar powered with intelligent controller
+            - listitem [ref=e53]: Automatic dusk-to-dawn operation with built-in light sensor
+            - listitem [ref=e54]: Certified quality meeting international standards
+        - generic [ref=e55]:
+          - link "Get a Quote" [ref=e56] [cursor=pointer]:
+            - /url: ../contact.html?product=Solar%20flood%20light
+          - link "Inquiry on WhatsApp" [ref=e57] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20Solar%20flood%20light
+    - generic [ref=e60]:
+      - heading "Product Details" [level=2] [ref=e61]
+      - generic [ref=e62]:
+        - img "Solar flood light detail" [ref=e63]
+        - img "Solar flood light detail" [ref=e64]
+        - img "Solar flood light detail" [ref=e65]
+        - img "Solar flood light detail" [ref=e66]
+        - img "Solar flood light detail" [ref=e67]
+        - img "Solar flood light detail" [ref=e68]
+        - img "Solar flood light detail" [ref=e69]
+        - img "Solar flood light detail" [ref=e70]
+  - generic [ref=e73]:
+    - generic [ref=e74]:
+      - generic [ref=e75]: Solar
+      - heading "Technical Specifications" [level=2] [ref=e76]
+    - table [ref=e77]:
+      - rowgroup [ref=e78]:
+        - row [ref=e79]:
+          - cell "General" [ref=e80]
+        - row [ref=e81]:
+          - cell "Model" [ref=e82]
+          - cell "TX-36 / TX-48" [ref=e83]
+        - row [ref=e84]:
+          - cell "Material" [ref=e85]
+          - cell "Aluminum (lamp body)" [ref=e86]
+        - row [ref=e87]:
+          - cell "Color Options" [ref=e88]
+          - cell "Black / Grey / White" [ref=e89]
+        - row [ref=e90]:
+          - cell "Certifications" [ref=e91]
+          - cell "RoHS, CE, ISO 9001" [ref=e92]
+        - row [ref=e93]:
+          - cell "Warranty" [ref=e94]
+          - cell "3 years" [ref=e95]
+        - row [ref=e96]:
+          - cell "Solar Panel" [ref=e97]
+        - row [ref=e98]:
+          - cell "Type" [ref=e99]
+          - cell "High-efficiency monocrystalline silicon" [ref=e100]
+        - row [ref=e101]:
+          - cell "Power" [ref=e102]
+          - 'cell "TX-36: 5V/30W / TX-48: 5V/50W" [ref=e103]'
+        - row [ref=e104]:
+          - cell "Lifespan" [ref=e105]
+          - cell "10 years" [ref=e106]
+        - row [ref=e107]:
+          - cell "Battery" [ref=e108]
+        - row [ref=e109]:
+          - cell "Type" [ref=e110]
+          - cell "LiFePO4 (Lithium iron phosphate)" [ref=e111]
+        - row [ref=e112]:
+          - cell "Capacity" [ref=e113]
+          - 'cell "TX-36: 3.2V/30Ah / TX-48: 3.2V/50Ah" [ref=e114]'
+        - row [ref=e115]:
+          - cell "Lifespan" [ref=e116]
+          - cell "5 years" [ref=e117]
+        - row [ref=e118]:
+          - cell "LED Light" [ref=e119]
+        - row [ref=e120]:
+          - cell "LED Chip" [ref=e121]
+          - 'cell "Philips SMD 5050: TX-36: 36pcs / TX-48: 48pcs (200 lm/W)" [ref=e122]'
+        - row [ref=e123]:
+          - cell "Initial Luminous Flux" [ref=e124]
+          - 'cell "TX-36: 6,000 lm / TX-48: 10,000 lm (at 200 lm/W)" [ref=e125]'
+        - row [ref=e126]:
+          - cell "Color Temperature" [ref=e127]
+          - cell "3000K-3500K / 4000K-4500K / 6000K-6500K (optional)" [ref=e128]
+        - row [ref=e129]:
+          - cell "Beam Angle" [ref=e130]
+          - cell "70° + 140°" [ref=e131]
+        - row [ref=e132]:
+          - cell "Control & Performance" [ref=e133]
+        - row [ref=e134]:
+          - cell "Charging" [ref=e135]
+          - cell "MPPT charge, 5 hours per day with effective sunlight" [ref=e136]
+        - row [ref=e137]:
+          - cell "Backup / Discharge" [ref=e138]
+          - 'cell "Full power: 3 rainy days; saving mode: 1H 100% / 3H 70% / 4H 50% / 4H 30%" [ref=e139]'
+        - row [ref=e140]:
+          - cell "Control System" [ref=e141]
+          - cell "Light sensor + motion sensor + time control" [ref=e142]
+        - row [ref=e143]:
+          - cell "Ingress / Impact Protection" [ref=e144]
+          - cell "IP65 / IK08" [ref=e145]
+        - row [ref=e146]:
+          - cell "Working Temperature" [ref=e147]
+          - cell "-20°C ~ 60°C" [ref=e148]
+        - row [ref=e149]:
+          - cell "Mechanical" [ref=e150]
+        - row [ref=e151]:
+          - cell "Mounting Height" [ref=e152]
+          - cell "3–8 m (model-specific); wall- or pole-mount" [ref=e153]
+        - row [ref=e154]:
+          - cell "Pole Spacing" [ref=e155]
+          - cell "10–20 m (model-specific)" [ref=e156]
+        - row [ref=e157]:
+          - cell "Lamp Size" [ref=e158]
+          - 'cell "TX-36: L450×390×13mm / TX-48: L730×390×13mm" [ref=e159]'
+        - row [ref=e160]:
+          - cell "Net / Gross Weight" [ref=e161]
+          - 'cell "TX-36: 7.5/8kg / TX-48: 9.5/10kg" [ref=e162]'
+  - generic [ref=e164]:
+    - generic [ref=e165]:
+      - generic [ref=e166]: Overview
+      - heading "About the Solar flood light" [level=2] [ref=e167]
+    - paragraph [ref=e168]:
+      - text: The
+      - strong [ref=e169]: Solar flood light
+      - text: is a commercial-grade solar garden light engineered by Minglu Lighting for reliable, energy-efficient outdoor illumination. Built with high-efficiency LED technology and a durable, weather-resistant housing, it delivers consistent performance for municipal, commercial, and residential projects.
+    - generic [ref=e170]:
+      - generic [ref=e171]:
+        - heading "Typical Applications" [level=3] [ref=e172]
+        - list [ref=e173]:
+          - listitem [ref=e174]: ✓ Gardens & yards
+          - listitem [ref=e175]: ✓ Pathways & driveways
+          - listitem [ref=e176]: ✓ Patios & balconies
+          - listitem [ref=e177]: ✓ Parks & landscapes
+          - listitem [ref=e178]: ✓ Facades & entryways
+      - generic [ref=e179]:
+        - heading "Why Choose Minglu Lighting" [level=3] [ref=e180]
+        - list [ref=e181]:
+          - listitem [ref=e182]: ✓ ISO 9001, CE & RoHS certified for global compliance
+          - listitem [ref=e183]: ✓ OEM/ODM customization with factory-direct pricing
+          - listitem [ref=e184]: ✓ 5-year warranty backed by dedicated technical support
+          - listitem [ref=e185]: ✓ Fast worldwide shipping from our Shenzhen manufacturing base
+  - generic [ref=e187]:
+    - generic [ref=e188]:
+      - generic [ref=e189]: FAQ
+      - heading "Solar — FAQs" [level=2] [ref=e190]
+    - generic [ref=e191]:
+      - group [ref=e192]:
+        - generic "Is the Solar solar light waterproof? What is its IP rating? −" [ref=e193] [cursor=pointer]
+        - generic [ref=e194]:
+          - text: Yes. The Solar is rated
+          - strong [ref=e195]: IP65 / IK08
+          - text: impact protection, with a durable aluminum housing and PC lens. It is built to withstand rain, dust, heat and year-round outdoor use.
+      - group [ref=e196]:
+        - generic "How long does the Solar battery last and how many rainy days of backup? +" [ref=e197] [cursor=pointer]
+      - group [ref=e198]:
+        - generic "How bright is the Solar and can I choose the color temperature? +" [ref=e199] [cursor=pointer]
+      - group [ref=e200]:
+        - generic "Does the Solar turn on automatically at night? +" [ref=e201] [cursor=pointer]
+      - group [ref=e202]:
+        - generic "What certifications does the Solar have and what is the warranty? +" [ref=e203] [cursor=pointer]
+      - group [ref=e204]:
+        - generic "What mounting height and pole spacing is recommended for the Solar? +" [ref=e205] [cursor=pointer]
+      - group [ref=e206]:
+        - generic "Can the Solar be customized for my project (OEM/ODM)? +" [ref=e207] [cursor=pointer]
+      - group [ref=e208]:
+        - generic "What applications is the Solar suitable for? +" [ref=e209] [cursor=pointer]
+      - generic [ref=e210]:
+        - heading "Still have questions about the Solar?" [level=2] [ref=e211]
+        - paragraph [ref=e212]: Our team usually replies within 24 hours. Get a free quote or technical advice.
+        - generic [ref=e213]:
+          - link "Chat on WhatsApp" [ref=e214] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947
+          - link "Contact Us" [ref=e215] [cursor=pointer]:
+            - /url: ../contact.html
+  - generic [ref=e217]:
+    - generic [ref=e218]:
+      - generic [ref=e219]: Related
+      - heading "Related Products" [level=2] [ref=e220]
+    - generic [ref=e221]:
+      - generic [ref=e222]:
+        - link [ref=e223] [cursor=pointer]:
+          - /url: p55.html
+          - img "Solar garden light" [ref=e225]
+        - generic [ref=e226]:
+          - link:
+            - /url: p55.html
+          - heading [level=3] [ref=e227]:
+            - link:
+              - /url: p55.html
+            - link "Solar garden light" [ref=e228] [cursor=pointer]:
+              - /url: p55.html
+          - paragraph [ref=e229]: Solar Garden Light
+      - generic [ref=e230]:
+        - link [ref=e231] [cursor=pointer]:
+          - /url: p56.html
+          - img "Solar ground light" [ref=e233]
+        - generic [ref=e234]:
+          - link:
+            - /url: p56.html
+          - heading [level=3] [ref=e235]:
+            - link:
+              - /url: p56.html
+            - link "Solar ground light" [ref=e236] [cursor=pointer]:
+              - /url: p56.html
+          - paragraph [ref=e237]: Solar Garden Light
+      - generic [ref=e238]:
+        - link [ref=e239] [cursor=pointer]:
+          - /url: p57.html
+          - img "Solar buried light" [ref=e241]
+        - generic [ref=e242]:
+          - link:
+            - /url: p57.html
+          - heading [level=3] [ref=e243]:
+            - link:
+              - /url: p57.html
+            - link "Solar buried light" [ref=e244] [cursor=pointer]:
+              - /url: p57.html
+          - paragraph [ref=e245]: Solar Garden Light
+  - contentinfo [ref=e246]:
+    - generic [ref=e247]:
+      - generic [ref=e248]:
+        - generic [ref=e249]:
+          - generic [ref=e250]:
+            - img "Minglu Lighting" [ref=e251]
+            - generic [ref=e252]: Minglu Lighting
+          - paragraph [ref=e253]: Premium commercial solar and LED outdoor lighting manufacturer. Supplying reliable, sustainable lighting solutions worldwide.
+          - generic [ref=e254]:
+            - link "Facebook" [ref=e255] [cursor=pointer]:
+              - /url: https://www.facebook.com/minglulighting
+              - text: f
+            - link "Instagram" [ref=e256] [cursor=pointer]:
+              - /url: https://www.instagram.com/minglulighting
+              - text: ig
+            - link "WhatsApp" [ref=e257] [cursor=pointer]:
+              - /url: https://wa.me/8618098910947
+              - text: wa
+        - generic [ref=e258]:
+          - heading "Products" [level=4] [ref=e259]
+          - generic [ref=e260]:
+            - link "Solar Street Light" [ref=e261] [cursor=pointer]:
+              - /url: ../category/solar-street-light.html
+            - link "Solar Garden Light" [ref=e262] [cursor=pointer]:
+              - /url: ../category/solar-garden-light.html
+            - link "Solar Lawn Light" [ref=e263] [cursor=pointer]:
+              - /url: ../category/solar-lawn-light.html
+            - link "Solar Pillar Light" [ref=e264] [cursor=pointer]:
+              - /url: ../category/solar-pillar-light.html
+            - link "Solar Wall Light" [ref=e265] [cursor=pointer]:
+              - /url: ../category/solar-wall-light.html
+            - link "Solar Strip Light" [ref=e266] [cursor=pointer]:
+              - /url: ../category/solar-strip-light.html
+        - generic [ref=e267]:
+          - heading "Company" [level=4] [ref=e268]
+          - link "About Us" [ref=e269] [cursor=pointer]:
+            - /url: ../about.html
+          - link "Projects" [ref=e270] [cursor=pointer]:
+            - /url: ../projects.html
+          - link "Blog" [ref=e271] [cursor=pointer]:
+            - /url: ../blog.html
+          - link "FAQ" [ref=e272] [cursor=pointer]:
+            - /url: ../faq.html
+          - link "Contact" [ref=e273] [cursor=pointer]:
+            - /url: ../contact.html
+          - link "Privacy Policy" [ref=e274] [cursor=pointer]:
+            - /url: ../privacy.html
+        - generic [ref=e275]:
+          - heading "Contact" [level=4] [ref=e276]
+          - 'link "Phone: +86 18098910947" [ref=e277] [cursor=pointer]':
+            - /url: tel:+8618098910947
+          - 'link "WhatsApp: +86 18098910947" [ref=e278] [cursor=pointer]':
+            - /url: https://wa.me/8618098910947
+          - 'link "Email: minglulighting@gmail.com" [ref=e279] [cursor=pointer]':
+            - /url: mailto:minglulighting@gmail.com
+          - 'link "Address: No.12, Xichong East Road, Henglan Town, Zhongshan City, Guangdong, China" [ref=e280] [cursor=pointer]':
+            - /url: "#"
+      - generic [ref=e281]:
+        - generic [ref=e282]: © 2026 Minglu Lighting. All rights reserved.
+        - generic [ref=e283]:
+          - generic [ref=e284]: ISO 9001
+          - generic [ref=e285]: CE
+          - generic [ref=e286]: RoHS
+  - link "Chat Now" [ref=e287] [cursor=pointer]:
+    - /url: https://wa.me/8618098910947
+  - generic [ref=e292]:
+    - paragraph [ref=e293]:
+      - text: We use cookies to improve your experience. By continuing, you agree to our
+      - link "Privacy Policy" [ref=e294] [cursor=pointer]:
+        - /url: /privacy.html
+      - text: .
+    - button "Accept" [ref=e295] [cursor=pointer]

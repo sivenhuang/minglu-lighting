@@ -1,0 +1,2118 @@
+[
+ {
+  "pid": "p11",
+  "title": "T4 All in one solar street light",
+  "models": [
+   {
+    "model": "T4",
+    "aliases": [
+     "T4",
+     "T-4",
+     "T4 40W"
+    ],
+    "series": "T4-T7",
+    "category": "street",
+    "rated_power": "40W",
+    "led_chip": "Philips SMD 3030 96pcs",
+    "efficacy": "180 lm/W",
+    "solar_panel": "18V/40W mono",
+    "battery": "12V/20Ah Li",
+    "beam_angle": "70+140",
+    "cct": "3000K-3500K / 4000K-4500K / 6000K-6500K",
+    "lamp_size": "L920xW300xH90mm",
+    "package_size": "97.5x35.5x13cm",
+    "weight": "9kg/10kg",
+    "install_height": "5-6m",
+    "pole_spacing": "10-15m",
+    "material": "Aluminium Alloy",
+    "warranty": "3 years",
+    "price": 115,
+    "source": "3-Solar T4-T7 rows 3-27"
+   }
+  ],
+  "match": "manual"
+ },
+ {
+  "pid": "p135",
+  "title": "TL All in one solar street light",
+  "models": [
+   {
+    "model": "TL35125",
+    "aliases": [
+     "TL35125",
+     "TL-35125",
+     "TL",
+     "TL35125 with camera"
+    ],
+    "series": "TL",
+    "category": "street",
+    "rated_power": "100W",
+    "led_chip": "Philips SMD 3030 140pcs",
+    "efficacy": "180 lm/W",
+    "solar_panel": "5V/80W or 18V/80W",
+    "battery": "3.2V/90Ah or 12.8V/30Ah",
+    "beam_angle": "70+140",
+    "cct": "3000K-3500K / 4000K-4500K / 6000K-6500K",
+    "lamp_size": "L1250x350x150mm",
+    "package_size": "L145x39.5x11.5cm",
+    "weight": "14.3kg",
+    "install_height": "8-10m",
+    "pole_spacing": "15-20m",
+    "material": "Galvanized iron",
+    "warranty": "3 years",
+    "price": "$93.5/$119.5",
+    "source": "3-Solar TL rows 3-20"
+   },
+   {
+    "model": "TL41145",
+    "aliases": [
+     "TL41145",
+     "TL-41145",
+     "TL"
+    ],
+    "series": "TL",
+    "category": "street",
+    "rated_power": "150W",
+    "led_chip": "Philips SMD 3030 288pcs",
+    "efficacy": "180 lm/W",
+    "solar_panel": "5V/120W or 18V/120W",
+    "battery": "3.2V/120Ah or 12.8V/45Ah",
+    "beam_angle": "70+140",
+    "cct": "3000K-3500K / 4000K-4500K / 6000K-6500K",
+    "lamp_size": "L1450x410x170mm",
+    "package_size": "L176.5x46.5x11cm",
+    "weight": "17.8kg",
+    "install_height": "10-12m",
+    "pole_spacing": "20-25m",
+    "material": "Galvanized iron",
+    "warranty": "3 years",
+    "price": "$126.5/$165.5",
+    "source": "3-Solar TL rows 21-38"
+   }
+  ],
+  "match": "manual"
+ },
+ {
+  "pid": "p136",
+  "title": "TK348 All in one solar street light",
+  "models": [
+   {
+    "model": "TK348-A",
+    "aliases": [
+     "TK348-A",
+     "TK348A",
+     "TK-348A",
+     "TK348"
+    ],
+    "series": "TK348",
+    "category": "street",
+    "rated_power": "80W",
+    "led_chip": "Philips SMD 3030 96pcs",
+    "efficacy": "180 lm/W",
+    "solar_panel": "5V/50W or 18V/50W",
+    "battery": "3.2V/75Ah or 12.8V/18Ah",
+    "beam_angle": "70+140",
+    "cct": "3000K-3500K / 4000K-4500K / 6000K-6500K",
+    "lamp_size": "L760x355x125mm",
+    "package_size": "L88.5x40x10.5cm",
+    "weight": "8kg/8.5kg",
+    "install_height": "6-7m",
+    "pole_spacing": "15-20m",
+    "material": "Aluminium",
+    "warranty": "3 years",
+    "price": "$96.5/$110.5",
+    "source": "3-Solar TK348 rows 3-21"
+   },
+   {
+    "model": "TK348-B",
+    "aliases": [
+     "TK348-B",
+     "TK348B",
+     "TK-348B"
+    ],
+    "series": "TK348",
+    "category": "street",
+    "rated_power": "100W",
+    "led_chip": "Philips SMD 3030 144pcs",
+    "efficacy": "180 lm/W",
+    "solar_panel": "5V/60W or 18V/60W",
+    "battery": "3.2V/90Ah or 12.8V/24Ah",
+    "beam_angle": "70+140",
+    "cct": "3000K-3500K / 4000K-4500K / 6000K-6500K",
+    "lamp_size": "L960x355x125mm",
+    "package_size": "L110x40.5x10.5cm",
+    "weight": "10kg/10.5kg",
+    "install_height": "7-8m",
+    "pole_spacing": "20-25m",
+    "material": "Aluminium",
+    "warranty": "3 years",
+    "price": "$112.5/$123.5",
+    "source": "3-Solar TK348 rows 22-40"
+   },
+   {
+    "model": "TK348-C",
+    "aliases": [
+     "TK348-C",
+     "TK348C",
+     "TK-348C"
+    ],
+    "series": "TK348",
+    "category": "street",
+    "rated_power": "120W",
+    "led_chip": "Philips SMD 3030 192pcs",
+    "efficacy": "180 lm/W",
+    "solar_panel": "5V/80W or 18V/80W",
+    "battery": "3.2V/120Ah or 12.8V/30Ah",
+    "beam_angle": "70+140",
+    "cct": "3000K-3500K / 4000K-4500K / 6000K-6500K",
+    "lamp_size": "L1310x355x125mm",
+    "package_size": "L153x40.5x13.5cm",
+    "weight": "13kg/13.6kg",
+    "install_height": "8-9m",
+    "pole_spacing": "25-30m",
+    "material": "Aluminium",
+    "warranty": "3 years",
+    "price": "$131.5/$143.5",
+    "source": "3-Solar TK348 rows 41-59"
+   }
+  ],
+  "match": "manual"
+ },
+ {
+  "pid": "p137",
+  "title": "TR348 with camera All in one solar street light",
+  "models": [
+   {
+    "model": "TR348-B with Camera",
+    "aliases": [
+     "TR348-B with Camera",
+     "TR348B Camera",
+     "TR348-B-CAM"
+    ],
+    "series": "TR348",
+    "category": "street",
+    "rated_power": "100W",
+    "led_chip": "Philips SMD 3030 144pcs",
+    "efficacy": "160 lm/W",
+    "solar_panel": "5V/70W or 18V/70W",
+    "battery": "3.2V/90Ah or 12.8V/24Ah",
+    "beam_angle": "70+140",
+    "cct": "3000K-3500K / 4000K-4500K / 6000K-6500K",
+    "lamp_size": "L960xW355xH50mm",
+    "package_size": "L110x40.5x20.5cm",
+    "weight": "10kg/10.5kg",
+    "install_height": "7-8m",
+    "pole_spacing": "20-25m",
+    "material": "Aluminum",
+    "warranty": "3 years",
+    "price": "$136.5/$150.5",
+    "source": "3-Solar TR348 camera rows 3-27"
+   },
+   {
+    "model": "TR348-C with Camera",
+    "aliases": [
+     "TR348-C with Camera",
+     "TR348C Camera",
+     "TR348-C-CAM"
+    ],
+    "series": "TR348",
+    "category": "street",
+    "rated_power": "120W",
+    "led_chip": "Philips SMD 3030 192pcs",
+    "efficacy": "180 lm/W",
+    "solar_panel": "5V/90W or 18V/90W",
+    "battery": "3.2V/120Ah or 12.8V/30Ah",
+    "beam_angle": "70+140",
+    "cct": "3000K-3500K / 4000K-4500K / 6000K-6500K",
+    "lamp_size": "L1310xW355xH50mm",
+    "package_size": "L143x40.5x20.5cm",
+    "weight": "11kg/12kg",
+    "install_height": "8-9m",
+    "pole_spacing": "25-30m",
+    "material": "Aluminum",
+    "warranty": "3 years",
+    "price": "$160.5/$177.5",
+    "source": "3-Solar TR348 camera rows 28-52"
+   }
+  ],
+  "match": "manual"
+ },
+ {
+  "pid": "p138",
+  "title": "BY All in two solar street light",
+  "models": [
+   {
+    "model": "BY-3A",
+    "aliases": [
+     "BY-3A",
+     "BY3A",
+     "BY"
+    ],
+    "series": "BY",
+    "category": "street",
+    "rated_power": "60W / 80W / 100W / 120W / 150W / 200W",
+    "led_chip": "Philips SMD 5050 72pcs",
+    "efficacy": "200 lm/W",
+    "solar_panel": "18V/80W to 36V/250W mono",
+    "battery": "3.2V/150Ah to 25.6V/45Ah LiFePO4",
+    "beam_angle": "70+140",
+    "cct": "3000K-3500K / 4000K-4500K / 6000K-6500K",
+    "lamp_size": "L700x302x90mm",
+    "install_height": "9-14m",
+    "pole_spacing": "20-30m",
+    "material": "Aluminum",
+    "warranty": "3 years",
+    "price": "119.5-328.5",
+    "source": "3-Solar BY rows 3-65"
+   }
+  ],
+  "match": "manual"
+ },
+ {
+  "pid": "p139",
+  "title": "MTR All in two solar street light",
+  "models": [
+   {
+    "model": "MTR-3M 80W",
+    "aliases": [
+     "MTR-3M",
+     "MTR 80W",
+     "MTR-80W",
+     "MTR"
+    ],
+    "series": "MTR",
+    "category": "street",
+    "rated_power": "80W",
+    "led_chip": "Philips SMD 3030 144pcs",
+    "efficacy": "180 lm/W",
+    "solar_panel": "18V/100W mono",
+    "battery": "12.8V/30Ah LiFePO4",
+    "beam_angle": "70+140",
+    "cct": "3000K-3500K / 4000K-4500K / 6000K-6500K",
+    "lamp_size": "L513x302x50mm",
+    "install_height": "6-8m",
+    "pole_spacing": "20-25m",
+    "material": "Aluminum",
+    "warranty": "3 years",
+    "price": 168.5,
+    "source": "3-Solar MTR rows 3-23"
+   },
+   {
+    "model": "MTR-3M 120W",
+    "aliases": [
+     "MTR 120W",
+     "MTR-120W"
+    ],
+    "series": "MTR",
+    "category": "street",
+    "rated_power": "120W",
+    "led_chip": "Philips SMD 3030 144pcs",
+    "efficacy": "180 lm/W",
+    "solar_panel": "18V/150W mono",
+    "battery": "12.8V/45Ah LiFePO4",
+    "lamp_size": "L513x302x50mm",
+    "install_height": "8-10m",
+    "pole_spacing": "20-25m",
+    "material": "Aluminum",
+    "warranty": "3 years",
+    "price": 210.5,
+    "source": "3-Solar MTR rows 24-44"
+   },
+   {
+    "model": "MTR-4M 150W",
+    "aliases": [
+     "MTR-4M",
+     "MTR 150W",
+     "MTR-150W"
+    ],
+    "series": "MTR",
+    "category": "street",
+    "rated_power": "150W",
+    "led_chip": "Philips SMD 3030 192pcs",
+    "efficacy": "180 lm/W",
+    "solar_panel": "30V/200W mono",
+    "battery": "25.2V/50Ah LiFePO4",
+    "lamp_size": "L765x340x50mm",
+    "install_height": "10-12m",
+    "pole_spacing": "25-30m",
+    "material": "Aluminum",
+    "warranty": "3 years",
+    "price": 315.5,
+    "source": "3-Solar MTR rows 45-65"
+   },
+   {
+    "model": "MTR-4M 200W",
+    "aliases": [
+     "MTR 200W",
+     "MTR-200W"
+    ],
+    "series": "MTR",
+    "category": "street",
+    "rated_power": "200W",
+    "led_chip": "Philips SMD 3030 192pcs",
+    "efficacy": "180 lm/W",
+    "solar_panel": "30V/300W mono",
+    "battery": "25.2V/75Ah LiFePO4",
+    "lamp_size": "L765x340x50mm",
+    "install_height": "10-12m",
+    "pole_spacing": "25-30m",
+    "material": "Aluminum",
+    "warranty": "3 years",
+    "price": 410.5,
+    "source": "3-Solar MTR rows 66-86"
+   }
+  ],
+  "match": "manual"
+ },
+ {
+  "pid": "p140",
+  "title": "CF All in one solar street light",
+  "models": [
+   {
+    "model": "CF2040",
+    "aliases": [
+     "CF2040",
+     "CF-2040",
+     "CF 2040",
+     "CF2040 15W"
+    ],
+    "series": "CF",
+    "category": "street",
+    "rated_power": "15W",
+    "led_chip": "Philips SMD 3030 28pcs",
+    "efficacy": "180 lm/W",
+    "solar_panel": "5V/15W mono",
+    "battery": "3.2V/15Ah LiFePO4",
+    "beam_angle": "70+140",
+    "cct": "3000K-3500K / 4000K-4500K / 6000K-6500K",
+    "lamp_size": "L490xW200xH60mm",
+    "package_size": "L57xW29xH50.5cm 5pcs/ctn",
+    "weight": "1.87kg/10kg",
+    "install_height": "3-5m",
+    "pole_spacing": "10-15m",
+    "material": "Aluminum",
+    "warranty": "3 years",
+    "price": 21.5,
+    "source": "3-Solar CF rows 3-27"
+   },
+   {
+    "model": "CF3055",
+    "aliases": [
+     "CF3055",
+     "CF-3055",
+     "CF 3055"
+    ],
+    "series": "CF",
+    "category": "street",
+    "rated_power": "30W",
+    "led_chip": "SMD 3535 100pcs",
+    "efficacy": "180 lm/W",
+    "solar_panel": "5V/30W mono",
+    "battery": "3.2V/30Ah LiFePO4",
+    "beam_angle": "70+140",
+    "cct": "3000K-3500K / 4000K-4500K / 6000K-6500K",
+    "lamp_size": "L550xW300xH55mm",
+    "package_size": "L73x35x10.5cm 4pcs/ctn",
+    "weight": "4kg/4.5kg",
+    "install_height": "5-6m",
+    "pole_spacing": "15-20m",
+    "material": "Galvanized iron",
+    "warranty": "3 years",
+    "price": 31.5,
+    "source": "3-Solar CF rows 28-44"
+   },
+   {
+    "model": "CF3078",
+    "aliases": [
+     "CF3078",
+     "CF-3078",
+     "CF 3078"
+    ],
+    "series": "CF",
+    "category": "street",
+    "rated_power": "45W",
+    "led_chip": "SMD 5050 100pcs",
+    "efficacy": "200 lm/W",
+    "solar_panel": "5V/45W mono",
+    "battery": "3.2V/45Ah LiFePO4",
+    "beam_angle": "70+140",
+    "cct": "3000K-3500K / 4000K-4500K / 6000K-6500K",
+    "lamp_size": "L780xW300xH55mm",
+    "package_size": "L96.5x35x10.5cm",
+    "weight": "5.8kg/6.3kg",
+    "install_height": "7-8m",
+    "pole_spacing": "15-25m",
+    "material": "Galvanized iron",
+    "warranty": "3 years",
+    "price": 45.5,
+    "source": "3-Solar CF rows 45-61"
+   }
+  ],
+  "match": "manual"
+ },
+ {
+  "pid": "p141",
+  "title": "SG-6 Solar Lawn Light",
+  "models": [
+   {
+    "model": "SG-6",
+    "aliases": [
+     "SG-6",
+     "SG6",
+     "SG 6",
+     "SG-6 600H",
+     "SG-6 800H"
+    ],
+    "series": "SG",
+    "category": "garden",
+    "rated_power": "8W",
+    "led_chip": "SMD 3535",
+    "efficacy": "150 lm/W",
+    "solar_panel": "5V/8W",
+    "battery": "3.7V/4.4Ah",
+    "cct": "3 CCT switchable",
+    "price": "17.5/18.5",
+    "source": "1-All Solar garden light rows 17-18"
+   }
+  ],
+  "match": "manual"
+ },
+ {
+  "pid": "p142",
+  "title": "SG-1-Wall Solar wall light",
+  "models": [
+   {
+    "model": "SG-1",
+    "aliases": [
+     "SG-1",
+     "SG1",
+     "SG 1",
+     "SG-1-Wall"
+    ],
+    "series": "SG",
+    "category": "garden",
+    "rated_power": "8W",
+    "led_chip": "SMD 3535",
+    "efficacy": "150 lm/W",
+    "solar_panel": "5V/8W",
+    "battery": "3.7V/4.4Ah",
+    "cct": "3 CCT switchable",
+    "price": "12.5/13.5/15.5/17.5",
+    "source": "1-All Solar garden light rows 2-5"
+   }
+  ],
+  "match": "manual"
+ },
+ {
+  "pid": "p143",
+  "title": "TX-07 Solar wall light",
+  "models": [
+   {
+    "model": "TX-07",
+    "aliases": [
+     "TX-07",
+     "TX07",
+     "TX 07",
+     "TX07-1"
+    ],
+    "series": "TX",
+    "category": "flood",
+    "led_chip": "Philips SMD 3030 7pcs",
+    "efficacy": "180 lm/W",
+    "solar_panel": "5V/15W mono",
+    "battery": "3.7V/12000mAh",
+    "cct": "Single CCT / RGB",
+    "price": "$22.5/$24.5",
+    "source": "1-All main solar products rows 7-8"
+   }
+  ],
+  "match": "manual"
+ },
+ {
+  "pid": "p147",
+  "title": "Solar strip light (RGB)",
+  "models": [
+   {
+    "model": "LS2 360° RGB",
+    "aliases": [
+     "LS2 360 RGB",
+     "LS2"
+    ],
+    "series": "LS-Strip",
+    "category": "strip",
+    "led_chip": "30m 360° RGB LED strip",
+    "solar_panel": "5V/25W mono",
+    "battery": "3.2V/40Ah",
+    "cct": "RGB",
+    "beam_angle": "360°",
+    "price": "$51.5/$69.5",
+    "source": "1-All Solar strip light row 4"
+   },
+   {
+    "model": "LS1 360° 10M/20M",
+    "aliases": [
+     "LS1 360",
+     "LS1 360 10M",
+     "Solar strip light"
+    ],
+    "series": "LS-Strip",
+    "category": "strip",
+    "led_chip": "10m/20m 360° LED strip",
+    "solar_panel": "5V/12W mono",
+    "battery": "3.2V/12Ah",
+    "beam_angle": "360°",
+    "material": "Aluminum+ABS",
+    "price": "$28.5/$36.5",
+    "source": "1-All Solar strip light row 2"
+   }
+  ],
+  "match": "manual"
+ },
+ {
+  "pid": "p148",
+  "title": "TSP Solar street light",
+  "models": [
+   {
+    "model": "TSP-100W",
+    "aliases": [
+     "TSP-100W",
+     "TSP 100W",
+     "TSP"
+    ],
+    "series": "TSP",
+    "category": "street",
+    "rated_power": "15V/100W",
+    "solar_panel": "15V/100W mono",
+    "lamp_size": "L1020x171x171mm",
+    "package_size": "L108x26x24cm",
+    "weight": "6.6kg/7kg",
+    "material": "Monocrystalline silicon+aluminum",
+    "warranty": "3 years",
+    "price": 58.5,
+    "source": "1-All TSP rows 3-17",
+    "note": "photovoltaic tube component"
+   },
+   {
+    "model": "TSP-150W",
+    "aliases": [
+     "TSP-150W",
+     "TSP 150W"
+    ],
+    "series": "TSP",
+    "category": "street",
+    "rated_power": "22.5V/150W",
+    "solar_panel": "22.5V/150W mono",
+    "lamp_size": "L1520x171x171mm",
+    "weight": "10.2kg/10.5kg",
+    "material": "Monocrystalline silicon+aluminum",
+    "warranty": "3 years",
+    "price": 88.5,
+    "source": "1-All TSP rows 18-32"
+   },
+   {
+    "model": "TSP-200W",
+    "aliases": [
+     "TSP-200W",
+     "TSP 200W"
+    ],
+    "series": "TSP",
+    "category": "street",
+    "rated_power": "30V/200W",
+    "solar_panel": "30V/200W mono",
+    "lamp_size": "L2020x171x171mm",
+    "weight": "14.2kg/14.5kg",
+    "material": "Monocrystalline silicon+aluminum",
+    "warranty": "3 years",
+    "price": 115.5,
+    "source": "1-All TSP rows 33-44"
+   }
+  ],
+  "match": "manual"
+ },
+ {
+  "pid": "p149",
+  "title": "Solar Table",
+  "models": [
+   {
+    "model": "SS-2312",
+    "aliases": [
+     "SS-2312",
+     "Solar table"
+    ],
+    "series": "SS",
+    "category": "table",
+    "rated_power": "90W",
+    "led_chip": "RGB background light",
+    "solar_panel": "18V/90W mono",
+    "battery": "12V/36Ah",
+    "cct": "RGB",
+    "lamp_size": "L1800x450x450mm",
+    "material": "Galvanized steel",
+    "price": 830,
+    "source": "1-All Solar table & bench row 3"
+   },
+   {
+    "model": "SS-2202",
+    "aliases": [
+     "SS-2202",
+     "ST-2202"
+    ],
+    "series": "SS",
+    "category": "table",
+    "rated_power": "50W",
+    "solar_panel": "18V/50W mono",
+    "battery": "12V/25Ah",
+    "cct": "RGB",
+    "price": 388.5,
+    "source": "1-All Solar table & bench row 5"
+   }
+  ],
+  "match": "manual"
+ },
+ {
+  "pid": "p15",
+  "title": "MTR All in two solar street light",
+  "models": [
+   {
+    "model": "MTR-3M 80W",
+    "aliases": [
+     "MTR-3M",
+     "MTR 80W",
+     "MTR-80W",
+     "MTR"
+    ],
+    "series": "MTR",
+    "category": "street",
+    "rated_power": "80W",
+    "led_chip": "Philips SMD 3030 144pcs",
+    "efficacy": "180 lm/W",
+    "solar_panel": "18V/100W mono",
+    "battery": "12.8V/30Ah LiFePO4",
+    "beam_angle": "70+140",
+    "cct": "3000K-3500K / 4000K-4500K / 6000K-6500K",
+    "lamp_size": "L513x302x50mm",
+    "install_height": "6-8m",
+    "pole_spacing": "20-25m",
+    "material": "Aluminum",
+    "warranty": "3 years",
+    "price": 168.5,
+    "source": "3-Solar MTR rows 3-23"
+   },
+   {
+    "model": "MTR-3M 120W",
+    "aliases": [
+     "MTR 120W",
+     "MTR-120W"
+    ],
+    "series": "MTR",
+    "category": "street",
+    "rated_power": "120W",
+    "led_chip": "Philips SMD 3030 144pcs",
+    "efficacy": "180 lm/W",
+    "solar_panel": "18V/150W mono",
+    "battery": "12.8V/45Ah LiFePO4",
+    "lamp_size": "L513x302x50mm",
+    "install_height": "8-10m",
+    "pole_spacing": "20-25m",
+    "material": "Aluminum",
+    "warranty": "3 years",
+    "price": 210.5,
+    "source": "3-Solar MTR rows 24-44"
+   },
+   {
+    "model": "MTR-4M 150W",
+    "aliases": [
+     "MTR-4M",
+     "MTR 150W",
+     "MTR-150W"
+    ],
+    "series": "MTR",
+    "category": "street",
+    "rated_power": "150W",
+    "led_chip": "Philips SMD 3030 192pcs",
+    "efficacy": "180 lm/W",
+    "solar_panel": "30V/200W mono",
+    "battery": "25.2V/50Ah LiFePO4",
+    "lamp_size": "L765x340x50mm",
+    "install_height": "10-12m",
+    "pole_spacing": "25-30m",
+    "material": "Aluminum",
+    "warranty": "3 years",
+    "price": 315.5,
+    "source": "3-Solar MTR rows 45-65"
+   },
+   {
+    "model": "MTR-4M 200W",
+    "aliases": [
+     "MTR 200W",
+     "MTR-200W"
+    ],
+    "series": "MTR",
+    "category": "street",
+    "rated_power": "200W",
+    "led_chip": "Philips SMD 3030 192pcs",
+    "efficacy": "180 lm/W",
+    "solar_panel": "30V/300W mono",
+    "battery": "25.2V/75Ah LiFePO4",
+    "lamp_size": "L765x340x50mm",
+    "install_height": "10-12m",
+    "pole_spacing": "25-30m",
+    "material": "Aluminum",
+    "warranty": "3 years",
+    "price": 410.5,
+    "source": "3-Solar MTR rows 66-86"
+   }
+  ],
+  "match": "manual"
+ },
+ {
+  "pid": "p150",
+  "title": "CH-1 Solar table & chair",
+  "models": [
+   {
+    "model": "SS-2312",
+    "aliases": [
+     "SS-2312",
+     "Solar table"
+    ],
+    "series": "SS",
+    "category": "table",
+    "rated_power": "90W",
+    "led_chip": "RGB background light",
+    "solar_panel": "18V/90W mono",
+    "battery": "12V/36Ah",
+    "cct": "RGB",
+    "lamp_size": "L1800x450x450mm",
+    "material": "Galvanized steel",
+    "price": 830,
+    "source": "1-All Solar table & bench row 3"
+   },
+   {
+    "model": "SS-2302",
+    "aliases": [
+     "SS-2302"
+    ],
+    "series": "SS",
+    "category": "table",
+    "rated_power": "90W",
+    "solar_panel": "18V/90W mono",
+    "battery": "12V/36Ah",
+    "cct": "RGB",
+    "price": 670.5,
+    "source": "1-All Solar table & bench row 4"
+   }
+  ],
+  "match": "manual"
+ },
+ {
+  "pid": "p151",
+  "title": "CH-2 Solar table & chair",
+  "models": [
+   {
+    "model": "SS-2202",
+    "aliases": [
+     "SS-2202",
+     "ST-2202"
+    ],
+    "series": "SS",
+    "category": "table",
+    "rated_power": "50W",
+    "solar_panel": "18V/50W mono",
+    "battery": "12V/25Ah",
+    "cct": "RGB",
+    "price": 388.5,
+    "source": "1-All Solar table & bench row 5"
+   },
+   {
+    "model": "SS-2209",
+    "aliases": [
+     "SS-2209"
+    ],
+    "series": "SS",
+    "category": "table",
+    "rated_power": "90W",
+    "solar_panel": "18V/90W mono",
+    "battery": "12V/36Ah",
+    "cct": "RGB",
+    "price": 825.5,
+    "source": "1-All Solar table & bench row 6"
+   }
+  ],
+  "match": "manual"
+ },
+ {
+  "pid": "p152",
+  "title": "TX07-1 Solar lawn light",
+  "models": [
+   {
+    "model": "TX-07",
+    "aliases": [
+     "TX-07",
+     "TX07",
+     "TX 07",
+     "TX07-1"
+    ],
+    "series": "TX",
+    "category": "flood",
+    "led_chip": "Philips SMD 3030 7pcs",
+    "efficacy": "180 lm/W",
+    "solar_panel": "5V/15W mono",
+    "battery": "3.7V/12000mAh",
+    "cct": "Single CCT / RGB",
+    "price": "$22.5/$24.5",
+    "source": "1-All main solar products rows 7-8"
+   }
+  ],
+  "match": "manual"
+ },
+ {
+  "pid": "p153",
+  "title": "SG-6 Solar garden lawn light",
+  "models": [
+   {
+    "model": "SG-6",
+    "aliases": [
+     "SG-6",
+     "SG6",
+     "SG 6",
+     "SG-6 600H",
+     "SG-6 800H"
+    ],
+    "series": "SG",
+    "category": "garden",
+    "rated_power": "8W",
+    "led_chip": "SMD 3535",
+    "efficacy": "150 lm/W",
+    "solar_panel": "5V/8W",
+    "battery": "3.7V/4.4Ah",
+    "cct": "3 CCT switchable",
+    "price": "17.5/18.5",
+    "source": "1-All Solar garden light rows 17-18"
+   }
+  ],
+  "match": "manual"
+ },
+ {
+  "pid": "p2",
+  "title": "TR248B All in one solar street light",
+  "models": [
+   {
+    "model": "TR248-B",
+    "aliases": [
+     "TR248-B",
+     "TR248B",
+     "TR-248B"
+    ],
+    "series": "TR248",
+    "category": "street",
+    "rated_power": "60W",
+    "led_chip": "Philips SMD 3030 108pcs",
+    "efficacy": "180 lm/W",
+    "solar_panel": "5V/45W mono",
+    "battery": "3.2V/60Ah LiFePO4",
+    "beam_angle": "70+140",
+    "cct": "3000K-3500K / 4000K-4500K / 6000K-6500K",
+    "lamp_size": "L1080xW250xH125mm",
+    "package_size": "L114.5xW26xH11cm",
+    "weight": "7.1kg/7.5kg",
+    "install_height": "5-6m",
+    "pole_spacing": "20-25m",
+    "material": "Aluminum",
+    "warranty": "3 years",
+    "price": 75.5,
+    "source": "3-Solar TR248 rows 28-52"
+   }
+  ],
+  "match": "manual"
+ },
+ {
+  "pid": "p20",
+  "title": "T5 All in one solar street light",
+  "models": [
+   {
+    "model": "T5",
+    "aliases": [
+     "T5",
+     "T-5",
+     "T5 50W"
+    ],
+    "series": "T4-T7",
+    "category": "street",
+    "rated_power": "50W",
+    "led_chip": "Philips SMD 3030 144pcs",
+    "efficacy": "180 lm/W",
+    "solar_panel": "18V/80W mono",
+    "battery": "12.8V/24Ah Li",
+    "beam_angle": "70+140",
+    "cct": "3000K-3500K / 4000K-4500K / 6000K-6500K",
+    "lamp_size": "L1150xW300xH90mm",
+    "package_size": "122x34.5x15.5cm",
+    "weight": "12kg/13kg",
+    "install_height": "5-7m",
+    "pole_spacing": "10-15m",
+    "material": "Aluminium Alloy",
+    "warranty": "3 years",
+    "price": 135,
+    "source": "3-Solar T4-T7 rows 28-52"
+   }
+  ],
+  "match": "manual"
+ },
+ {
+  "pid": "p22",
+  "title": "TR348 All in one solar street light",
+  "models": [
+   {
+    "model": "TR348-A",
+    "aliases": [
+     "TR348-A",
+     "TR348A",
+     "TR-348A"
+    ],
+    "series": "TR348",
+    "category": "street",
+    "rated_power": "80W",
+    "led_chip": "Philips SMD 3030 144pcs",
+    "efficacy": "180 lm/W",
+    "solar_panel": "5V/50W or 18V/50W",
+    "battery": "3.2V/75Ah or 12.8V/18Ah",
+    "beam_angle": "70+140",
+    "cct": "3000K-3500K / 4000K-4500K / 6000K-6500K",
+    "lamp_size": "L760xW355xH50mm",
+    "package_size": "L97.5x40.5x10.5cm",
+    "weight": "8kg/8.5kg",
+    "install_height": "6-7m",
+    "pole_spacing": "15-20m",
+    "material": "Aluminum",
+    "warranty": "3 years",
+    "price": "$75.5/$98.5",
+    "source": "3-Solar TR348 rows 3-27"
+   },
+   {
+    "model": "TR348-B",
+    "aliases": [
+     "TR348-B",
+     "TR348B",
+     "TR-348B"
+    ],
+    "series": "TR348",
+    "category": "street",
+    "rated_power": "100W",
+    "led_chip": "Philips SMD 3030 144pcs",
+    "efficacy": "180 lm/W",
+    "solar_panel": "5V/70W or 18V/70W",
+    "battery": "3.2V/90Ah or 12.8V/24Ah",
+    "beam_angle": "70+140",
+    "cct": "3000K-3500K / 4000K-4500K / 6000K-6500K",
+    "lamp_size": "L960xW355xH50mm",
+    "package_size": "L118.5x40.5x10.5cm",
+    "weight": "10kg/10.5kg",
+    "install_height": "7-8m",
+    "pole_spacing": "20-25m",
+    "material": "Aluminum",
+    "warranty": "3 years",
+    "price": "$91.5/$114.5",
+    "source": "3-Solar TR348 rows 28-52"
+   },
+   {
+    "model": "TR348-C",
+    "aliases": [
+     "TR348-C",
+     "TR348C",
+     "TR-348C"
+    ],
+    "series": "TR348",
+    "category": "street",
+    "rated_power": "120W",
+    "led_chip": "Philips SMD 3030 192pcs",
+    "efficacy": "180 lm/W",
+    "solar_panel": "5V/90W or 18V/90W",
+    "battery": "3.2V/120Ah or 12.8V/30Ah",
+    "beam_angle": "70+140",
+    "cct": "3000K-3500K / 4000K-4500K / 6000K-6500K",
+    "lamp_size": "L1310xW355xH50mm",
+    "package_size": "L153.5x40.5x11cm",
+    "weight": "11kg/12kg",
+    "install_height": "8-9m",
+    "pole_spacing": "25-30m",
+    "material": "Aluminum",
+    "warranty": "3 years",
+    "price": "$115.5/$132.5",
+    "source": "3-Solar TR348 rows 53-77"
+   }
+  ],
+  "match": "manual"
+ },
+ {
+  "pid": "p26",
+  "title": "MTR All in two solar street light",
+  "models": [
+   {
+    "model": "MTR-3M 80W",
+    "aliases": [
+     "MTR-3M",
+     "MTR 80W",
+     "MTR-80W",
+     "MTR"
+    ],
+    "series": "MTR",
+    "category": "street",
+    "rated_power": "80W",
+    "led_chip": "Philips SMD 3030 144pcs",
+    "efficacy": "180 lm/W",
+    "solar_panel": "18V/100W mono",
+    "battery": "12.8V/30Ah LiFePO4",
+    "beam_angle": "70+140",
+    "cct": "3000K-3500K / 4000K-4500K / 6000K-6500K",
+    "lamp_size": "L513x302x50mm",
+    "install_height": "6-8m",
+    "pole_spacing": "20-25m",
+    "material": "Aluminum",
+    "warranty": "3 years",
+    "price": 168.5,
+    "source": "3-Solar MTR rows 3-23"
+   },
+   {
+    "model": "MTR-3M 120W",
+    "aliases": [
+     "MTR 120W",
+     "MTR-120W"
+    ],
+    "series": "MTR",
+    "category": "street",
+    "rated_power": "120W",
+    "led_chip": "Philips SMD 3030 144pcs",
+    "efficacy": "180 lm/W",
+    "solar_panel": "18V/150W mono",
+    "battery": "12.8V/45Ah LiFePO4",
+    "lamp_size": "L513x302x50mm",
+    "install_height": "8-10m",
+    "pole_spacing": "20-25m",
+    "material": "Aluminum",
+    "warranty": "3 years",
+    "price": 210.5,
+    "source": "3-Solar MTR rows 24-44"
+   },
+   {
+    "model": "MTR-4M 150W",
+    "aliases": [
+     "MTR-4M",
+     "MTR 150W",
+     "MTR-150W"
+    ],
+    "series": "MTR",
+    "category": "street",
+    "rated_power": "150W",
+    "led_chip": "Philips SMD 3030 192pcs",
+    "efficacy": "180 lm/W",
+    "solar_panel": "30V/200W mono",
+    "battery": "25.2V/50Ah LiFePO4",
+    "lamp_size": "L765x340x50mm",
+    "install_height": "10-12m",
+    "pole_spacing": "25-30m",
+    "material": "Aluminum",
+    "warranty": "3 years",
+    "price": 315.5,
+    "source": "3-Solar MTR rows 45-65"
+   },
+   {
+    "model": "MTR-4M 200W",
+    "aliases": [
+     "MTR 200W",
+     "MTR-200W"
+    ],
+    "series": "MTR",
+    "category": "street",
+    "rated_power": "200W",
+    "led_chip": "Philips SMD 3030 192pcs",
+    "efficacy": "180 lm/W",
+    "solar_panel": "30V/300W mono",
+    "battery": "25.2V/75Ah LiFePO4",
+    "lamp_size": "L765x340x50mm",
+    "install_height": "10-12m",
+    "pole_spacing": "25-30m",
+    "material": "Aluminum",
+    "warranty": "3 years",
+    "price": 410.5,
+    "source": "3-Solar MTR rows 66-86"
+   }
+  ],
+  "match": "manual"
+ },
+ {
+  "pid": "p3",
+  "title": "LY30 All in one solar street light",
+  "models": [
+   {
+    "model": "LY-A",
+    "aliases": [
+     "LY-A",
+     "LYA",
+     "LY30-A",
+     "LY30"
+    ],
+    "series": "LY",
+    "category": "street",
+    "rated_power": "30W",
+    "led_chip": "Philips SMD 5050 42pcs",
+    "efficacy": "200 lm/W",
+    "solar_panel": "5V/25W mono",
+    "battery": "3.2V/30Ah LiFePO4",
+    "beam_angle": "70+140",
+    "cct": "3000K-3500K / 4000K-4500K / 6000K-6500K",
+    "lamp_size": "L635xW205xH125mm",
+    "package_size": "L76.5xW26xH11cm",
+    "weight": "3.2kg/3.7kg",
+    "install_height": "4-5m",
+    "pole_spacing": "10-15m",
+    "material": "Aluminum",
+    "warranty": "3 years",
+    "price": 42.5,
+    "source": "3-Solar LY rows 3-27"
+   },
+   {
+    "model": "LY-B",
+    "aliases": [
+     "LY-B",
+     "LYB",
+     "LY30-B"
+    ],
+    "series": "LY",
+    "category": "street",
+    "rated_power": "40W",
+    "led_chip": "Philips SMD 5050 98pcs",
+    "efficacy": "200 lm/W",
+    "solar_panel": "5V/35W mono",
+    "battery": "3.2V/45Ah LiFePO4",
+    "beam_angle": "70+140",
+    "cct": "3000K-3500K / 4000K-4500K / 6000K-6500K",
+    "lamp_size": "L920xW205xH125mm",
+    "package_size": "L104xW26xH11cm",
+    "weight": "5.3kg/5.8kg",
+    "install_height": "5-6m",
+    "pole_spacing": "20-25m",
+    "material": "Aluminum",
+    "warranty": "3 years",
+    "price": 55.5,
+    "source": "3-Solar LY rows 28-52"
+   },
+   {
+    "model": "LY-C",
+    "aliases": [
+     "LY-C",
+     "LYC",
+     "LY30-C"
+    ],
+    "series": "LY",
+    "category": "street",
+    "rated_power": "50W",
+    "led_chip": "Philips SMD 5050 90pcs",
+    "efficacy": "200 lm/W",
+    "solar_panel": "5V/45W mono",
+    "battery": "3.2V/60Ah LiFePO4",
+    "beam_angle": "70+140",
+    "cct": "3000K-3500K / 4000K-4500K / 6000K-6500K",
+    "lamp_size": "L1200xW205xH125mm",
+    "package_size": "L134.5xW26xH11cm",
+    "weight": "6.1kg/6.6kg",
+    "install_height": "8-10m",
+    "pole_spacing": "25-30m",
+    "material": "Aluminum",
+    "warranty": "3 years",
+    "price": 67.5,
+    "source": "3-Solar LY rows 53-77"
+   },
+   {
+    "model": "LY-D",
+    "aliases": [
+     "LY-D",
+     "LYD",
+     "LY30-D"
+    ],
+    "series": "LY",
+    "category": "street",
+    "rated_power": "100W",
+    "led_chip": "Philips SMD 5050 140pcs",
+    "efficacy": "200 lm/W",
+    "solar_panel": "5V/60W mono",
+    "battery": "3.2V/75Ah LiFePO4",
+    "beam_angle": "70+140",
+    "cct": "3000K-3500K / 4000K-4500K / 6000K-6500K",
+    "lamp_size": "L1530xW205xH125mm",
+    "install_height": "7-9m",
+    "pole_spacing": "25-30m",
+    "material": "Aluminum",
+    "warranty": "3 years",
+    "price": 88.5,
+    "source": "3-Solar LY rows 78-102"
+   }
+  ],
+  "match": "manual"
+ },
+ {
+  "pid": "p30",
+  "title": "T6 All in one solar street light",
+  "models": [
+   {
+    "model": "T6",
+    "aliases": [
+     "T6",
+     "T-6",
+     "T6 80W"
+    ],
+    "series": "T4-T7",
+    "category": "street",
+    "rated_power": "80W",
+    "led_chip": "Philips SMD 3030 192pcs",
+    "efficacy": "180 lm/W",
+    "solar_panel": "18V/100W mono",
+    "battery": "12V/42Ah Li",
+    "beam_angle": "70+140",
+    "cct": "3000K-3500K / 4000K-4500K / 6000K-6500K",
+    "lamp_size": "L1170xW425xH90mm",
+    "package_size": "122x47.5x13cm",
+    "weight": "16kg/17.5kg",
+    "install_height": "6-8m",
+    "pole_spacing": "10-20m",
+    "material": "Aluminium Alloy",
+    "warranty": "3 years",
+    "price": 195,
+    "source": "3-Solar T4-T7 rows 78-102"
+   }
+  ],
+  "match": "manual"
+ },
+ {
+  "pid": "p35",
+  "title": "LY All in one solar street light",
+  "models": [
+   {
+    "model": "LY-A",
+    "aliases": [
+     "LY-A",
+     "LYA",
+     "LY30-A",
+     "LY30"
+    ],
+    "series": "LY",
+    "category": "street",
+    "rated_power": "30W",
+    "led_chip": "Philips SMD 5050 42pcs",
+    "efficacy": "200 lm/W",
+    "solar_panel": "5V/25W mono",
+    "battery": "3.2V/30Ah LiFePO4",
+    "beam_angle": "70+140",
+    "cct": "3000K-3500K / 4000K-4500K / 6000K-6500K",
+    "lamp_size": "L635xW205xH125mm",
+    "package_size": "L76.5xW26xH11cm",
+    "weight": "3.2kg/3.7kg",
+    "install_height": "4-5m",
+    "pole_spacing": "10-15m",
+    "material": "Aluminum",
+    "warranty": "3 years",
+    "price": 42.5,
+    "source": "3-Solar LY rows 3-27"
+   },
+   {
+    "model": "LY-B",
+    "aliases": [
+     "LY-B",
+     "LYB",
+     "LY30-B"
+    ],
+    "series": "LY",
+    "category": "street",
+    "rated_power": "40W",
+    "led_chip": "Philips SMD 5050 98pcs",
+    "efficacy": "200 lm/W",
+    "solar_panel": "5V/35W mono",
+    "battery": "3.2V/45Ah LiFePO4",
+    "beam_angle": "70+140",
+    "cct": "3000K-3500K / 4000K-4500K / 6000K-6500K",
+    "lamp_size": "L920xW205xH125mm",
+    "package_size": "L104xW26xH11cm",
+    "weight": "5.3kg/5.8kg",
+    "install_height": "5-6m",
+    "pole_spacing": "20-25m",
+    "material": "Aluminum",
+    "warranty": "3 years",
+    "price": 55.5,
+    "source": "3-Solar LY rows 28-52"
+   },
+   {
+    "model": "LY-C",
+    "aliases": [
+     "LY-C",
+     "LYC",
+     "LY30-C"
+    ],
+    "series": "LY",
+    "category": "street",
+    "rated_power": "50W",
+    "led_chip": "Philips SMD 5050 90pcs",
+    "efficacy": "200 lm/W",
+    "solar_panel": "5V/45W mono",
+    "battery": "3.2V/60Ah LiFePO4",
+    "beam_angle": "70+140",
+    "cct": "3000K-3500K / 4000K-4500K / 6000K-6500K",
+    "lamp_size": "L1200xW205xH125mm",
+    "package_size": "L134.5xW26xH11cm",
+    "weight": "6.1kg/6.6kg",
+    "install_height": "8-10m",
+    "pole_spacing": "25-30m",
+    "material": "Aluminum",
+    "warranty": "3 years",
+    "price": 67.5,
+    "source": "3-Solar LY rows 53-77"
+   },
+   {
+    "model": "LY-D",
+    "aliases": [
+     "LY-D",
+     "LYD",
+     "LY30-D"
+    ],
+    "series": "LY",
+    "category": "street",
+    "rated_power": "100W",
+    "led_chip": "Philips SMD 5050 140pcs",
+    "efficacy": "200 lm/W",
+    "solar_panel": "5V/60W mono",
+    "battery": "3.2V/75Ah LiFePO4",
+    "beam_angle": "70+140",
+    "cct": "3000K-3500K / 4000K-4500K / 6000K-6500K",
+    "lamp_size": "L1530xW205xH125mm",
+    "install_height": "7-9m",
+    "pole_spacing": "25-30m",
+    "material": "Aluminum",
+    "warranty": "3 years",
+    "price": 88.5,
+    "source": "3-Solar LY rows 78-102"
+   }
+  ],
+  "match": "manual"
+ },
+ {
+  "pid": "p5",
+  "title": "CF2040 All in one solar street light",
+  "models": [
+   {
+    "model": "CF2040",
+    "aliases": [
+     "CF2040",
+     "CF-2040",
+     "CF 2040",
+     "CF2040 15W"
+    ],
+    "series": "CF",
+    "category": "street",
+    "rated_power": "15W",
+    "led_chip": "Philips SMD 3030 28pcs",
+    "efficacy": "180 lm/W",
+    "solar_panel": "5V/15W mono",
+    "battery": "3.2V/15Ah LiFePO4",
+    "beam_angle": "70+140",
+    "cct": "3000K-3500K / 4000K-4500K / 6000K-6500K",
+    "lamp_size": "L490xW200xH60mm",
+    "package_size": "L57xW29xH50.5cm 5pcs/ctn",
+    "weight": "1.87kg/10kg",
+    "install_height": "3-5m",
+    "pole_spacing": "10-15m",
+    "material": "Aluminum",
+    "warranty": "3 years",
+    "price": 21.5,
+    "source": "3-Solar CF rows 3-27"
+   }
+  ],
+  "match": "manual"
+ },
+ {
+  "pid": "p54",
+  "title": "T6 All in one solar street light",
+  "models": [
+   {
+    "model": "T6",
+    "aliases": [
+     "T6",
+     "T-6",
+     "T6 80W"
+    ],
+    "series": "T4-T7",
+    "category": "street",
+    "rated_power": "80W",
+    "led_chip": "Philips SMD 3030 192pcs",
+    "efficacy": "180 lm/W",
+    "solar_panel": "18V/100W mono",
+    "battery": "12V/42Ah Li",
+    "beam_angle": "70+140",
+    "cct": "3000K-3500K / 4000K-4500K / 6000K-6500K",
+    "lamp_size": "L1170xW425xH90mm",
+    "package_size": "122x47.5x13cm",
+    "weight": "16kg/17.5kg",
+    "install_height": "6-8m",
+    "pole_spacing": "10-20m",
+    "material": "Aluminium Alloy",
+    "warranty": "3 years",
+    "price": 195,
+    "source": "3-Solar T4-T7 rows 78-102"
+   }
+  ],
+  "match": "manual"
+ },
+ {
+  "pid": "p56",
+  "title": "Solar ground light",
+  "models": [
+   {
+    "model": "DM-125",
+    "aliases": [
+     "DM-125",
+     "Solar ground light"
+    ],
+    "series": "DM",
+    "category": "buried",
+    "led_chip": "Philips SMD 3030 12pcs",
+    "solar_panel": "4.5V/2W mono",
+    "battery": "3.7V/2000mAh",
+    "lamp_size": "Φ125x30mm",
+    "material": "Aluminum+PC",
+    "price": 12.5,
+    "source": "1-All main solar products row 2"
+   },
+   {
+    "model": "DM-170",
+    "aliases": [
+     "DM-170"
+    ],
+    "series": "DM",
+    "category": "buried",
+    "led_chip": "Philips SMD 3030 8pcs",
+    "efficacy": "150 lm/W",
+    "solar_panel": "4.5V/3W mono",
+    "battery": "3.7V/4000mAh",
+    "lamp_size": "Φ170x55mm",
+    "material": "Aluminum+Glass",
+    "price": 15.5,
+    "source": "1-All main solar products row 3"
+   },
+   {
+    "model": "DM-210",
+    "aliases": [
+     "DM-210"
+    ],
+    "series": "DM",
+    "category": "buried",
+    "led_chip": "Philips SMD 3030 12pcs",
+    "solar_panel": "4.5V/5W mono",
+    "battery": "3.7V/4000mAh",
+    "lamp_size": "Φ210x55mm",
+    "material": "Aluminum+Glass",
+    "price": 18.5,
+    "source": "1-All main solar products row 4"
+   }
+  ],
+  "match": "manual"
+ },
+ {
+  "pid": "p57",
+  "title": "Solar buried light",
+  "models": [
+   {
+    "model": "DZ-0408",
+    "aliases": [
+     "DZ-0408",
+     "Solar tile light"
+    ],
+    "series": "DZ",
+    "category": "buried",
+    "led_chip": "Philips SMD 3030 20pcs",
+    "efficacy": "150 lm/W",
+    "solar_panel": "5V/1.5W mono",
+    "battery": "3.7V/2200mAh",
+    "lamp_size": "200x200x55mm",
+    "price": 13.5,
+    "source": "1-All main solar products row 5"
+   },
+   {
+    "model": "DZ-0808",
+    "aliases": [
+     "DZ-0808"
+    ],
+    "series": "DZ",
+    "category": "buried",
+    "led_chip": "Philips SMD 3030 40pcs",
+    "efficacy": "150 lm/W",
+    "solar_panel": "5V/3.1W mono",
+    "battery": "3.7V/4400mAh",
+    "lamp_size": "200x200x55mm",
+    "price": 18.5,
+    "source": "1-All main solar products row 6"
+   }
+  ],
+  "match": "manual"
+ },
+ {
+  "pid": "p58",
+  "title": "Solar flood light",
+  "models": [
+   {
+    "model": "BW-A1/B1/C1",
+    "aliases": [
+     "BW-A1",
+     "BW-B1",
+     "BW-C1",
+     "BW"
+    ],
+    "series": "BW",
+    "category": "flood",
+    "rated_power": "300W / 400W / 500W",
+    "led_chip": "Philips SMD 3030 96/140/192pcs",
+    "efficacy": "180 lm/W",
+    "luminous_flux": "≥6000lm",
+    "solar_panel": "5V/30W / 40W / 50W",
+    "battery": "3.2V/30Ah / 45Ah / 60Ah",
+    "price": "$35.5/$45.5/$56.5",
+    "source": "3-Solar Solar flood light rows 3-17"
+   },
+   {
+    "model": "BW-A2/B2/C2",
+    "aliases": [
+     "BW-A2",
+     "BW-B2",
+     "BW-C2"
+    ],
+    "series": "BW",
+    "category": "flood",
+    "rated_power": "400W / 500W / 600W",
+    "led_chip": "Philips SMD 3030 96/140/192pcs",
+    "efficacy": "180 lm/W",
+    "luminous_flux": "≥7000lm",
+    "solar_panel": "5V/40W / 50W / 60W",
+    "battery": "3.2V/45Ah / 60Ah / 75Ah",
+    "price": "$44.5/$53.5/$68.5",
+    "source": "3-Solar Solar flood light rows 19-33"
+   },
+   {
+    "model": "BW-A3/B3/C3",
+    "aliases": [
+     "BW-A3",
+     "BW-B3",
+     "BW-C3"
+    ],
+    "series": "BW",
+    "category": "flood",
+    "rated_power": "500W / 600W / 800W",
+    "led_chip": "Philips SMD 3030 96/140/192pcs",
+    "efficacy": "180 lm/W",
+    "luminous_flux": "≥9000lm",
+    "solar_panel": "5V/50W / 70W / 80W",
+    "battery": "3.2V/60Ah / 75Ah / 90Ah",
+    "price": "$52.5/$62.5/$74.5",
+    "source": "3-Solar Solar flood light rows 35-50"
+   }
+  ],
+  "match": "manual"
+ },
+ {
+  "pid": "p6",
+  "title": "TR248 All in one solar street light",
+  "models": [
+   {
+    "model": "TR248-A",
+    "aliases": [
+     "TR248-A",
+     "TR248A",
+     "TR-248A",
+     "TR248 A"
+    ],
+    "series": "TR248",
+    "category": "street",
+    "rated_power": "45W",
+    "led_chip": "Philips SMD 3030 72pcs",
+    "efficacy": "180 lm/W",
+    "solar_panel": "5V/30W mono",
+    "battery": "3.2V/45Ah LiFePO4",
+    "beam_angle": "70+140",
+    "cct": "3000K-3500K / 4000K-4500K / 6000K-6500K",
+    "lamp_size": "L760xW250xH125mm",
+    "package_size": "L82.5xW26xH11cm",
+    "weight": "6kg/6.5kg",
+    "install_height": "4-5m",
+    "pole_spacing": "10-15m",
+    "material": "Aluminum",
+    "warranty": "3 years",
+    "price": 59.5,
+    "source": "3-Solar TR248 rows 3-27"
+   },
+   {
+    "model": "TR248-B",
+    "aliases": [
+     "TR248-B",
+     "TR248B",
+     "TR-248B"
+    ],
+    "series": "TR248",
+    "category": "street",
+    "rated_power": "60W",
+    "led_chip": "Philips SMD 3030 108pcs",
+    "efficacy": "180 lm/W",
+    "solar_panel": "5V/45W mono",
+    "battery": "3.2V/60Ah LiFePO4",
+    "beam_angle": "70+140",
+    "cct": "3000K-3500K / 4000K-4500K / 6000K-6500K",
+    "lamp_size": "L1080xW250xH125mm",
+    "package_size": "L114.5xW26xH11cm",
+    "weight": "7.1kg/7.5kg",
+    "install_height": "5-6m",
+    "pole_spacing": "20-25m",
+    "material": "Aluminum",
+    "warranty": "3 years",
+    "price": 75.5,
+    "source": "3-Solar TR248 rows 28-52"
+   },
+   {
+    "model": "TR248-C",
+    "aliases": [
+     "TR248-C",
+     "TR248C",
+     "TR-248C"
+    ],
+    "series": "TR248",
+    "category": "street",
+    "rated_power": "80W",
+    "led_chip": "Philips SMD 3030 144pcs",
+    "efficacy": "180 lm/W",
+    "solar_panel": "5V/60W mono",
+    "battery": "3.2V/75Ah LiFePO4",
+    "beam_angle": "70+140",
+    "cct": "3000K-3500K / 4000K-4500K / 6000K-6500K",
+    "lamp_size": "L1390xW250xH125mm",
+    "package_size": "L145.5xW26xH11cm",
+    "weight": "8.5kg/9kg",
+    "install_height": "5-7m",
+    "pole_spacing": "25-30m",
+    "material": "Aluminum",
+    "warranty": "3 years",
+    "price": 91.5,
+    "source": "3-Solar TR248 rows 53-77"
+   },
+   {
+    "model": "TR248-A1",
+    "aliases": [
+     "TR248-A1",
+     "TR248A1"
+    ],
+    "series": "TR248",
+    "category": "street",
+    "rated_power": "60W",
+    "led_chip": "Philips SMD 3030 144pcs",
+    "efficacy": "180 lm/W",
+    "solar_panel": "5V/60W mono",
+    "battery": "3.2V/75Ah LiFePO4",
+    "beam_angle": "70+140",
+    "cct": "3000K-3500K / 4000K-4500K / 6000K-6500K",
+    "lamp_size": "L1390xW250xH125mm",
+    "install_height": "5-7m",
+    "pole_spacing": "25-30m",
+    "material": "Aluminum",
+    "warranty": "3 years",
+    "price": 52.5,
+    "source": "3-Solar TR248 rows 78-102"
+   },
+   {
+    "model": "TR248-B1",
+    "aliases": [
+     "TR248-B1",
+     "TR248B1"
+    ],
+    "series": "TR248",
+    "category": "street",
+    "rated_power": "60W",
+    "led_chip": "Philips SMD 3030 144pcs",
+    "efficacy": "180 lm/W",
+    "solar_panel": "5V/60W mono",
+    "battery": "3.2V/75Ah LiFePO4",
+    "lamp_size": "L1390xW250xH125mm",
+    "install_height": "5-7m",
+    "pole_spacing": "25-30m",
+    "material": "Aluminum",
+    "warranty": "3 years",
+    "price": 65.5,
+    "source": "3-Solar TR248 rows 103-127"
+   },
+   {
+    "model": "TR248-C1",
+    "aliases": [
+     "TR248-C1",
+     "TR248C1"
+    ],
+    "series": "TR248",
+    "category": "street",
+    "rated_power": "60W",
+    "led_chip": "Philips SMD 3030 144pcs",
+    "efficacy": "180 lm/W",
+    "solar_panel": "5V/60W mono",
+    "battery": "3.2V/75Ah LiFePO4",
+    "lamp_size": "L1390xW250xH125mm",
+    "install_height": "5-7m",
+    "pole_spacing": "25-30m",
+    "material": "Aluminum",
+    "warranty": "3 years",
+    "price": 82.5,
+    "source": "3-Solar TR248 rows 128-152"
+   }
+  ],
+  "match": "manual"
+ },
+ {
+  "pid": "p61",
+  "title": "Solar underground light",
+  "models": [
+   {
+    "model": "DM-125",
+    "aliases": [
+     "DM-125",
+     "Solar ground light"
+    ],
+    "series": "DM",
+    "category": "buried",
+    "led_chip": "Philips SMD 3030 12pcs",
+    "solar_panel": "4.5V/2W mono",
+    "battery": "3.7V/2000mAh",
+    "lamp_size": "Φ125x30mm",
+    "material": "Aluminum+PC",
+    "price": 12.5,
+    "source": "1-All main solar products row 2"
+   },
+   {
+    "model": "DM-170",
+    "aliases": [
+     "DM-170"
+    ],
+    "series": "DM",
+    "category": "buried",
+    "led_chip": "Philips SMD 3030 8pcs",
+    "efficacy": "150 lm/W",
+    "solar_panel": "4.5V/3W mono",
+    "battery": "3.7V/4000mAh",
+    "lamp_size": "Φ170x55mm",
+    "material": "Aluminum+Glass",
+    "price": 15.5,
+    "source": "1-All main solar products row 3"
+   },
+   {
+    "model": "DM-210",
+    "aliases": [
+     "DM-210"
+    ],
+    "series": "DM",
+    "category": "buried",
+    "led_chip": "Philips SMD 3030 12pcs",
+    "solar_panel": "4.5V/5W mono",
+    "battery": "3.7V/4000mAh",
+    "lamp_size": "Φ210x55mm",
+    "material": "Aluminum+Glass",
+    "price": 18.5,
+    "source": "1-All main solar products row 4"
+   }
+  ],
+  "match": "manual"
+ },
+ {
+  "pid": "p8",
+  "title": "TR248A All in one solar street light",
+  "models": [
+   {
+    "model": "TR248-A",
+    "aliases": [
+     "TR248-A",
+     "TR248A",
+     "TR-248A",
+     "TR248 A"
+    ],
+    "series": "TR248",
+    "category": "street",
+    "rated_power": "45W",
+    "led_chip": "Philips SMD 3030 72pcs",
+    "efficacy": "180 lm/W",
+    "solar_panel": "5V/30W mono",
+    "battery": "3.2V/45Ah LiFePO4",
+    "beam_angle": "70+140",
+    "cct": "3000K-3500K / 4000K-4500K / 6000K-6500K",
+    "lamp_size": "L760xW250xH125mm",
+    "package_size": "L82.5xW26xH11cm",
+    "weight": "6kg/6.5kg",
+    "install_height": "4-5m",
+    "pole_spacing": "10-15m",
+    "material": "Aluminum",
+    "warranty": "3 years",
+    "price": 59.5,
+    "source": "3-Solar TR248 rows 3-27"
+   }
+  ],
+  "match": "manual"
+ },
+ {
+  "pid": "p9",
+  "title": "TR300 All in one solar street light",
+  "models": [
+   {
+    "model": "TR300-A",
+    "aliases": [
+     "TR300-A",
+     "TR300A",
+     "TR-300A"
+    ],
+    "series": "TR300",
+    "category": "street",
+    "rated_power": "60W",
+    "led_chip": "Philips SMD 3030 96pcs",
+    "efficacy": "180 lm/W",
+    "solar_panel": "5V/40W mono",
+    "battery": "3.2V/45Ah LiFePO4",
+    "beam_angle": "70+140",
+    "cct": "3000K-3500K / 4000K-4500K / 6000K-6500K",
+    "lamp_size": "L755xW300xH125mm",
+    "package_size": "L87.5x35.5x10.5cm",
+    "weight": "7kg/7.5kg",
+    "install_height": "4-5m",
+    "pole_spacing": "10-15m",
+    "material": "Aluminium",
+    "warranty": "3 years",
+    "price": 67.5,
+    "source": "3-Solar TR300 rows 3-20"
+   },
+   {
+    "model": "TR300-B",
+    "aliases": [
+     "TR300-B",
+     "TR300B",
+     "TR-300B"
+    ],
+    "series": "TR300",
+    "category": "street",
+    "rated_power": "80W",
+    "led_chip": "Philips SMD 3030 144pcs",
+    "efficacy": "180 lm/W",
+    "solar_panel": "5V/50W mono",
+    "battery": "3.2V/60Ah LiFePO4",
+    "beam_angle": "70+140",
+    "cct": "3000K-3500K / 4000K-4500K / 6000K-6500K",
+    "lamp_size": "L885xW300xH125mm",
+    "package_size": "L101.5x35.5x10.5cm",
+    "weight": "8kg/8.5kg",
+    "install_height": "5-7m",
+    "pole_spacing": "20-25m",
+    "material": "Aluminium",
+    "warranty": "3 years",
+    "price": 76.5,
+    "source": "3-Solar TR300 rows 21-38"
+   },
+   {
+    "model": "TR300-C",
+    "aliases": [
+     "TR300-C",
+     "TR300C",
+     "TR-300C"
+    ],
+    "series": "TR300",
+    "category": "street",
+    "rated_power": "100W",
+    "led_chip": "Philips SMD 3030 192pcs",
+    "efficacy": "180 lm/W",
+    "solar_panel": "5V/60W mono",
+    "battery": "3.2V/75Ah LiFePO4",
+    "beam_angle": "70+140",
+    "cct": "3000K-3500K / 4000K-4500K / 6000K-6500K",
+    "lamp_size": "L1135xW300xH125mm",
+    "install_height": "6-8m",
+    "pole_spacing": "25-30m",
+    "material": "Aluminium",
+    "warranty": "3 years",
+    "price": 91.5,
+    "source": "3-Solar TR300 rows 39-56"
+   }
+  ],
+  "match": "manual"
+ },
+ {
+  "pid": "p95",
+  "title": "Solar strip light",
+  "models": [
+   {
+    "model": "LS1 360° 10M/20M",
+    "aliases": [
+     "LS1 360",
+     "LS1 360 10M",
+     "Solar strip light"
+    ],
+    "series": "LS-Strip",
+    "category": "strip",
+    "led_chip": "10m/20m 360° LED strip",
+    "solar_panel": "5V/12W mono",
+    "battery": "3.2V/12Ah",
+    "beam_angle": "360°",
+    "material": "Aluminum+ABS",
+    "price": "$28.5/$36.5",
+    "source": "1-All Solar strip light row 2"
+   },
+   {
+    "model": "LS1 360° 30M/40M",
+    "aliases": [
+     "LS1 360 30M"
+    ],
+    "series": "LS-Strip",
+    "category": "strip",
+    "led_chip": "30m/40m 360° LED strip",
+    "solar_panel": "5V/25W mono",
+    "battery": "3.2V/30Ah",
+    "beam_angle": "360°",
+    "price": "$52.5/$59.5",
+    "source": "1-All Solar strip light row 3"
+   }
+  ],
+  "match": "manual"
+ },
+ {
+  "pid": "p96",
+  "title": "Solar powered led strip light",
+  "models": [
+   {
+    "model": "LS1 180° 10M/20M",
+    "aliases": [
+     "LS1 180 10M"
+    ],
+    "series": "LS-Strip",
+    "category": "strip",
+    "led_chip": "10m/20m 180° LED strip",
+    "solar_panel": "5V/12W mono",
+    "battery": "3.2V/12Ah",
+    "beam_angle": "180°",
+    "price": "$25.5/$34.5",
+    "source": "1-All Solar strip light row 8"
+   },
+   {
+    "model": "LS1 180° 30M/40M",
+    "aliases": [
+     "LS1 180 30M"
+    ],
+    "series": "LS-Strip",
+    "category": "strip",
+    "led_chip": "30m/40m 180° LED strip",
+    "solar_panel": "5V/25W mono",
+    "battery": "3.2V/30Ah",
+    "beam_angle": "180°",
+    "price": "$49.5/$56.5",
+    "source": "1-All Solar strip light row 9"
+   }
+  ],
+  "match": "manual"
+ },
+ {
+  "pid": "p97",
+  "title": "Solar Flood Light SFL-97",
+  "models": [
+   {
+    "model": "BW-A1/B1/C1",
+    "aliases": [
+     "BW-A1",
+     "BW-B1",
+     "BW-C1",
+     "BW"
+    ],
+    "series": "BW",
+    "category": "flood",
+    "rated_power": "300W / 400W / 500W",
+    "led_chip": "Philips SMD 3030 96/140/192pcs",
+    "efficacy": "180 lm/W",
+    "luminous_flux": "≥6000lm",
+    "solar_panel": "5V/30W / 40W / 50W",
+    "battery": "3.2V/30Ah / 45Ah / 60Ah",
+    "price": "$35.5/$45.5/$56.5",
+    "source": "3-Solar Solar flood light rows 3-17"
+   },
+   {
+    "model": "BW-A2/B2/C2",
+    "aliases": [
+     "BW-A2",
+     "BW-B2",
+     "BW-C2"
+    ],
+    "series": "BW",
+    "category": "flood",
+    "rated_power": "400W / 500W / 600W",
+    "led_chip": "Philips SMD 3030 96/140/192pcs",
+    "efficacy": "180 lm/W",
+    "luminous_flux": "≥7000lm",
+    "solar_panel": "5V/40W / 50W / 60W",
+    "battery": "3.2V/45Ah / 60Ah / 75Ah",
+    "price": "$44.5/$53.5/$68.5",
+    "source": "3-Solar Solar flood light rows 19-33"
+   },
+   {
+    "model": "BW-A3/B3/C3",
+    "aliases": [
+     "BW-A3",
+     "BW-B3",
+     "BW-C3"
+    ],
+    "series": "BW",
+    "category": "flood",
+    "rated_power": "500W / 600W / 800W",
+    "led_chip": "Philips SMD 3030 96/140/192pcs",
+    "efficacy": "180 lm/W",
+    "luminous_flux": "≥9000lm",
+    "solar_panel": "5V/50W / 70W / 80W",
+    "battery": "3.2V/60Ah / 75Ah / 90Ah",
+    "price": "$52.5/$62.5/$74.5",
+    "source": "3-Solar Solar flood light rows 35-50"
+   }
+  ],
+  "match": "manual"
+ },
+ {
+  "pid": "p98",
+  "title": "Solar light tower",
+  "models": [
+   {
+    "model": "XY-350",
+    "aliases": [
+     "XY-350",
+     "Solar light tower",
+     "mobile lighting tower"
+    ],
+    "series": "Tower",
+    "category": "tower",
+    "rated_power": "4x150W",
+    "led_chip": "4x150W",
+    "efficacy": "160 lm/W",
+    "luminous_flux": "1500-2000 m²",
+    "solar_panel": "4x500W mono",
+    "battery": "24V/16kWh LiFePO4",
+    "lamp_size": "2.1x1.85x2.85m",
+    "install_height": "6m mast",
+    "material": "Q235 galvanized steel",
+    "warranty": "1-2 years",
+    "price": 6820,
+    "source": "1-All Solar move lighting tower rows 3-16"
+   },
+   {
+    "model": "SY-275",
+    "aliases": [
+     "SY-275"
+    ],
+    "series": "Tower",
+    "category": "tower",
+    "rated_power": "4x150W",
+    "efficacy": "160 lm/W",
+    "solar_panel": "4x475W mono",
+    "battery": "24V/16kWh LiFePO4",
+    "lamp_size": "1.8x1.2x1.2m",
+    "install_height": "6m mast",
+    "price": 5098,
+    "source": "1-All Solar move lighting tower rows 19-30"
+   }
+  ],
+  "match": "manual"
+ }
+]

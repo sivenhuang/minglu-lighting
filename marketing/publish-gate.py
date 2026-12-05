@@ -10,7 +10,8 @@
   1. 图片索引数 == 磁盘图片数（防 git add -u 漏提交新文件）
   2. 工作区无未提交改动（防 local 与远端不一致）
   3. 所有 HTML/JS 引用的图片在本地可达
-  4. 96 个产品页三源一致：HTML 缩略图 == data.js galleryImages == JSON-LD image
+  4. 96 个产品页四源一致：HTML 缩略图 == data.js galleryImages == JSON-LD image，
+     详情图 HTML == data.js detailImages
   5. 所有 JSON-LD 可解析
   6. sitemap 格式合法、loc 无重复、lastmod 为 YYYY-MM-DD
   7. 版本号引用统一（products-data.js / main.js / style.css 无混杂版本）
@@ -93,9 +94,15 @@ def c_three_sources():
     D = open('assets/js/products-data.js', encoding='utf-8').read()
     products = {}
     for m in re.finditer(r'\{id:"(p[^"]+|DB-820)"', D):
-        seg = D[m.start():m.start()+2000]
+        start = m.start()
+        nxt = D.find('{id:"p', start + 10)
+        seg = D[start:(nxt if nxt > 0 else len(D))]
         gm = re.search(r'galleryImages:\[([^\]]*)\]', seg)
-        products[m.group(1)] = [unquote(x) for x in re.findall(r'"assets/images/([^"]+)"', gm.group(1))] if gm else []
+        dm = re.search(r'detailImages:\[([^\]]*)\]', seg)
+        products[m.group(1)] = {
+            'gallery': [unquote(x) for x in re.findall(r'"assets/images/([^"]+)"', gm.group(1))] if gm else [],
+            'detail': [unquote(x) for x in re.findall(r'"assets/images/([^"]+)"', dm.group(1))] if dm else [],
+        }
     probs = []
     # 单图产品无需缩略图条，属正常设计
     single_image_pages = {'p125'}
@@ -106,11 +113,16 @@ def c_three_sources():
         html = [unquote(x) for x in re.findall(r'<img[^>]+src="\.\./assets/images/([^"]+)"', m.group(1))] if m else []
         jm = re.search(r'"image"\s*:\s*\[(.*?)\]', s, re.S)
         js = [unquote(x.split('/assets/images/')[-1]) for x in re.findall(r'"(https://minglulighting.com/assets/images/[^"]+)"', jm.group(1))] if jm else []
-        data = products.get(pid, [])
+        entry = products.get(pid, {'gallery': [], 'detail': []})
+        data = entry['gallery']
         if html != data and not (pid in single_image_pages and len(data) == 1 and len(html) == 0):
             probs.append('%s HTML(%d) != DATA(%d)' % (pid, len(html), len(data)))
         if js != data:
             probs.append('%s JSONLD(%d) != DATA(%d)' % (pid, len(js), len(data)))
+        hm = re.search(r'<div class="detail-images-grid" id="detailImagesGrid">(.*?)</div>', s, re.S)
+        html_detail = [unquote(x) for x in re.findall(r'<img[^>]+src="\.\./assets/images/([^"]+)"', hm.group(1))] if hm else []
+        if html_detail != entry['detail']:
+            probs.append('%s DETAIL HTML(%d) != DATA(%d)' % (pid, len(html_detail), len(entry['detail'])))
     return probs[:40]
 
 
@@ -203,7 +215,7 @@ def main():
     check('图片索引与磁盘一致', c_image_count)
     check('工作区干净', c_worktree)
     check('本地图片引用可达', c_local_refs)
-    check('产品页三源一致', c_three_sources)
+    check('产品页四源一致', c_three_sources)
     check('JSON-LD 可解析', c_jsonld)
     check('sitemap 合法', c_sitemap)
     check('版本号统一', c_versions)

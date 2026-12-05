@@ -1,0 +1,309 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "Minglu Lighting Minglu Lighting" [ref=e4] [cursor=pointer]:
+        - /url: ../index.html
+        - img "Minglu Lighting" [ref=e5]
+        - generic [ref=e6]: Minglu Lighting
+      - navigation [ref=e7]:
+        - link "Home" [ref=e8] [cursor=pointer]:
+          - /url: ../index.html
+        - link "Products ▾" [ref=e10] [cursor=pointer]:
+          - /url: ../products.html
+        - link "Projects" [ref=e11] [cursor=pointer]:
+          - /url: ../projects.html
+        - link "Blog" [ref=e12] [cursor=pointer]:
+          - /url: ../blog.html
+        - link "About" [ref=e13] [cursor=pointer]:
+          - /url: ../about.html
+        - link "Contact" [ref=e14] [cursor=pointer]:
+          - /url: ../contact.html
+      - link "Quick Quote" [ref=e16] [cursor=pointer]:
+        - /url: ../contact.html
+  - generic [ref=e18]:
+    - heading "LED Flood Light" [level=1] [ref=e19]
+    - paragraph [ref=e20]: Professional-grade LED flood lights delivering powerful illumination for stadiums, construction sites, and outdoor industrial areas.
+  - generic [ref=e23]:
+    - link "All Products" [ref=e24] [cursor=pointer]:
+      - /url: ../products.html
+    - link "Solar Street Light" [ref=e25] [cursor=pointer]:
+      - /url: solar-street-light.html
+    - link "Solar Garden Light" [ref=e26] [cursor=pointer]:
+      - /url: solar-garden-light.html
+    - link "Solar Lawn Light" [ref=e27] [cursor=pointer]:
+      - /url: solar-lawn-light.html
+    - link "Solar Pillar Light" [ref=e28] [cursor=pointer]:
+      - /url: solar-pillar-light.html
+    - link "Solar Wall Light" [ref=e29] [cursor=pointer]:
+      - /url: solar-wall-light.html
+    - link "Solar Strip Light" [ref=e30] [cursor=pointer]:
+      - /url: solar-strip-light.html
+    - link "Solar Table & Chair" [ref=e31] [cursor=pointer]:
+      - /url: solar-table-chair.html
+    - link "Solar Flood Light" [ref=e32] [cursor=pointer]:
+      - /url: solar-flood-light.html
+    - link "Solar Light Tower" [ref=e33] [cursor=pointer]:
+      - /url: solar-light-tower.html
+    - link "LED Street Light" [ref=e34] [cursor=pointer]:
+      - /url: led-street-light.html
+    - link "LED Flood Light" [ref=e35] [cursor=pointer]:
+      - /url: led-flood-light.html
+    - link "LED High Bay Light" [ref=e36] [cursor=pointer]:
+      - /url: led-high-bay-light.html
+  - generic [ref=e38]:
+    - generic [ref=e39]:
+      - generic [ref=e40]:
+        - link "Minglu LED Flood Light M2 2-150W LED Flood Light Minglu Lighting M2-150W led flood light fixtures. IP65/IP66 waterproof rated for all-weather outdoor use, High-efficiency 2W-150W LED…" [ref=e41] [cursor=pointer]:
+          - /url: ../product/p127.html
+          - img "Minglu LED Flood Light M2 2-150W" [ref=e42]
+          - generic [ref=e43]: LED Flood Light
+          - generic:
+            - paragraph: Minglu Lighting M2-150W led flood light fixtures. IP65/IP66 waterproof rated for all-weather outdoor use, High-efficiency 2W-150W LED…
+        - generic [ref=e44]:
+          - heading [level=3] [ref=e45]:
+            - link "Minglu LED Flood Light M2 2-150W" [ref=e46] [cursor=pointer]:
+              - /url: ../product/p127.html
+          - link "WhatsApp" [ref=e48] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20Minglu%20LED%20Flood%20Light%20M2%202-150W
+      - generic [ref=e51]:
+        - link "Minglu LED Flood Light LFL-1 LED Flood Light" [ref=e52] [cursor=pointer]:
+          - /url: ../product/p144.html
+          - img "Minglu LED Flood Light LFL-1" [ref=e53]
+          - generic [ref=e54]: LED Flood Light
+        - generic [ref=e55]:
+          - heading [level=3] [ref=e56]:
+            - link "Minglu LED Flood Light LFL-1" [ref=e57] [cursor=pointer]:
+              - /url: ../product/p144.html
+          - link "WhatsApp" [ref=e59] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20Minglu%20LED%20Flood%20Light%20LFL-1
+      - generic [ref=e62]:
+        - link "Minglu LED Flood Light 100W Lens 6000K LED Flood Light Minglu Lighting 100w waterproof IP66 high power led floodlight lens daylight white 6000K Light Source:LED" [ref=e63] [cursor=pointer]:
+          - /url: ../product/p114.html
+          - img "Minglu LED Flood Light 100W Lens 6000K" [ref=e64]
+          - generic [ref=e65]: LED Flood Light
+          - generic:
+            - paragraph: Minglu Lighting 100w waterproof IP66 high power led floodlight lens daylight white 6000K Light Source:LED
+        - generic [ref=e66]:
+          - heading [level=3] [ref=e67]:
+            - link "Minglu LED Flood Light 100W Lens 6000K" [ref=e68] [cursor=pointer]:
+              - /url: ../product/p114.html
+          - link "WhatsApp" [ref=e70] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20Minglu%20LED%20Flood%20Light%20100W%20Lens%206000K
+      - generic [ref=e73]:
+        - link "Minglu LED Flood Light 150W LED Flood Light Minglu Lighting 150 watt led flood light. IP65/IP66 waterproof rated for all-weather outdoor use, High-efficiency LED lighting technology…" [ref=e74] [cursor=pointer]:
+          - /url: ../product/p115.html
+          - img "Minglu LED Flood Light 150W" [ref=e75]
+          - generic [ref=e76]: LED Flood Light
+          - generic:
+            - paragraph: Minglu Lighting 150 watt led flood light. IP65/IP66 waterproof rated for all-weather outdoor use, High-efficiency LED lighting technology…
+        - generic [ref=e77]:
+          - heading [level=3] [ref=e78]:
+            - link "Minglu LED Flood Light 150W" [ref=e79] [cursor=pointer]:
+              - /url: ../product/p115.html
+          - link "WhatsApp" [ref=e81] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20Minglu%20LED%20Flood%20Light%20150W
+      - generic [ref=e84]:
+        - link "Minglu LED Flood Light 100W High Lumen LED Flood Light Minglu Lighting High lumen led flood light 100 watt best price" [ref=e85] [cursor=pointer]:
+          - /url: ../product/p116.html
+          - img "Minglu LED Flood Light 100W High Lumen" [ref=e86]
+          - generic [ref=e87]: LED Flood Light
+          - generic:
+            - paragraph: Minglu Lighting High lumen led flood light 100 watt best price
+        - generic [ref=e88]:
+          - heading [level=3] [ref=e89]:
+            - link "Minglu LED Flood Light 100W High Lumen" [ref=e90] [cursor=pointer]:
+              - /url: ../product/p116.html
+          - link "WhatsApp" [ref=e92] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20Minglu%20LED%20Flood%20Light%20100W%20High%20Lumen
+      - generic [ref=e95]:
+        - link "Minglu LED Flood Light Energy Saving 100-200W LED Flood Light Minglu Lighting Outdoor energy saving 100 watt 150 watt 200 watt modular led flood light bulb daylight 1.More modules ar" [ref=e96] [cursor=pointer]:
+          - /url: ../product/p117.html
+          - img "Minglu LED Flood Light Energy Saving 100-200W" [ref=e97]
+          - generic [ref=e98]: LED Flood Light
+          - generic:
+            - paragraph: Minglu Lighting Outdoor energy saving 100 watt 150 watt 200 watt modular led flood light bulb daylight 1.More modules ar
+        - generic [ref=e99]:
+          - heading [level=3] [ref=e100]:
+            - link "Minglu LED Flood Light Energy Saving 100-200W" [ref=e101] [cursor=pointer]:
+              - /url: ../product/p117.html
+          - link "WhatsApp" [ref=e103] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20Minglu%20LED%20Flood%20Light%20Energy%20Saving%20100-200W
+      - generic [ref=e106]:
+        - link "Minglu LED Flood Light COB Tunnel 150W LED Flood Light Minglu Lighting High power 150lm/W cob outdoor IP66 led tunnel light fixtures 150w Light Source:LED" [ref=e107] [cursor=pointer]:
+          - /url: ../product/p118.html
+          - img "Minglu LED Flood Light COB Tunnel 150W" [ref=e108]
+          - generic [ref=e109]: LED Flood Light
+          - generic:
+            - paragraph: Minglu Lighting High power 150lm/W cob outdoor IP66 led tunnel light fixtures 150w Light Source:LED
+        - generic [ref=e110]:
+          - heading [level=3] [ref=e111]:
+            - link "Minglu LED Flood Light COB Tunnel 150W" [ref=e112] [cursor=pointer]:
+              - /url: ../product/p118.html
+          - link "WhatsApp" [ref=e114] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20Minglu%20LED%20Flood%20Light%20COB%20Tunnel%20150W
+      - generic [ref=e117]:
+        - link "Minglu LED Flood Light Adjustable Wall Mount 150W LED Flood Light Minglu Lighting High power SMD adjustable outdoor led wall mount security flood lights 150 watt 1. Optical light distrib" [ref=e118] [cursor=pointer]:
+          - /url: ../product/p119.html
+          - img "Minglu LED Flood Light Adjustable Wall Mount 150W" [ref=e119]
+          - generic [ref=e120]: LED Flood Light
+          - generic:
+            - paragraph: Minglu Lighting High power SMD adjustable outdoor led wall mount security flood lights 150 watt 1. Optical light distrib
+        - generic [ref=e121]:
+          - heading [level=3] [ref=e122]:
+            - link "Minglu LED Flood Light Adjustable Wall Mount 150W" [ref=e123] [cursor=pointer]:
+              - /url: ../product/p119.html
+          - link "WhatsApp" [ref=e125] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20Minglu%20LED%20Flood%20Light%20Adjustable%20Wall%20Mount%20150W
+      - generic [ref=e128]:
+        - link "Minglu LED Flood Light 150lm/W 50-300W LED Flood Light Minglu Lighting 150lm/W IP66 waterproof 50w 100w 150w 200w 250w 300w led flood light fixtures AC85-265V. IP66 waterproof rated for…" [ref=e129] [cursor=pointer]:
+          - /url: ../product/p120.html
+          - img "Minglu LED Flood Light 150lm/W 50-300W" [ref=e130]
+          - generic [ref=e131]: LED Flood Light
+          - generic:
+            - paragraph: Minglu Lighting 150lm/W IP66 waterproof 50w 100w 150w 200w 250w 300w led flood light fixtures AC85-265V. IP66 waterproof rated for…
+        - generic [ref=e132]:
+          - heading [level=3] [ref=e133]:
+            - link "Minglu LED Flood Light 150lm/W 50-300W" [ref=e134] [cursor=pointer]:
+              - /url: ../product/p120.html
+          - link "WhatsApp" [ref=e136] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20Minglu%20LED%20Flood%20Light%20150lm%2FW%2050-300W
+      - generic [ref=e139]:
+        - link "Minglu LED Flood Light COB Module 200W LED Flood Light Minglu Lighting High power high lumen 150lm/W IP66 200w cob led flood light module 6500K white light exterior lighting L" [ref=e140] [cursor=pointer]:
+          - /url: ../product/p122.html
+          - img "Minglu LED Flood Light COB Module 200W" [ref=e141]
+          - generic [ref=e142]: LED Flood Light
+          - generic:
+            - paragraph: Minglu Lighting High power high lumen 150lm/W IP66 200w cob led flood light module 6500K white light exterior lighting L
+        - generic [ref=e143]:
+          - heading [level=3] [ref=e144]:
+            - link "Minglu LED Flood Light COB Module 200W" [ref=e145] [cursor=pointer]:
+              - /url: ../product/p122.html
+          - link "WhatsApp" [ref=e147] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20Minglu%20LED%20Flood%20Light%20COB%20Module%20200W
+      - generic [ref=e150]:
+        - link "Minglu LED Flood Light Tunnel 150W LED Flood Light Minglu Lighting 150w led tunnel light waterproof. IP65/IP66 waterproof rated for all-weather outdoor use, High-efficiency 150W LED lighting…" [ref=e151] [cursor=pointer]:
+          - /url: ../product/p123.html
+          - img "Minglu LED Flood Light Tunnel 150W" [ref=e152]
+          - generic [ref=e153]: LED Flood Light
+          - generic:
+            - paragraph: Minglu Lighting 150w led tunnel light waterproof. IP65/IP66 waterproof rated for all-weather outdoor use, High-efficiency 150W LED lighting…
+        - generic [ref=e154]:
+          - heading [level=3] [ref=e155]:
+            - link "Minglu LED Flood Light Tunnel 150W" [ref=e156] [cursor=pointer]:
+              - /url: ../product/p123.html
+          - link "WhatsApp" [ref=e158] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20Minglu%20LED%20Flood%20Light%20Tunnel%20150W
+      - generic [ref=e161]:
+        - link "Minglu LED Flood Light Solar 100-120W LED Flood Light Solar Flood Lights Dusk to Dawn :Solar flood light will turn on at dusk and turn off at dawn automatic when you turn on" [ref=e162] [cursor=pointer]:
+          - /url: ../product/p125.html
+          - img "Minglu LED Flood Light Solar 100-120W" [ref=e163]
+          - generic [ref=e164]: LED Flood Light
+          - generic:
+            - paragraph: Solar Flood Lights Dusk to Dawn :Solar flood light will turn on at dusk and turn off at dawn automatic when you turn on
+        - generic [ref=e165]:
+          - heading [level=3] [ref=e166]:
+            - link "Minglu LED Flood Light Solar 100-120W" [ref=e167] [cursor=pointer]:
+              - /url: ../product/p125.html
+          - link "WhatsApp" [ref=e169] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20Minglu%20LED%20Flood%20Light%20Solar%20100-120W
+      - generic [ref=e172]:
+        - 'link "Minglu LED Flood Light 200W LED Flood Light Minglu Lighting led flood light 200w: commercial-grade LED Flood Light with factory-direct pricing from Shenzhen." [ref=e173] [cursor=pointer]':
+          - /url: ../product/p126.html
+          - img "Minglu LED Flood Light 200W" [ref=e174]
+          - generic [ref=e175]: LED Flood Light
+          - generic:
+            - paragraph: "Minglu Lighting led flood light 200w: commercial-grade LED Flood Light with factory-direct pricing from Shenzhen."
+        - generic [ref=e176]:
+          - heading [level=3] [ref=e177]:
+            - link "Minglu LED Flood Light 200W" [ref=e178] [cursor=pointer]:
+              - /url: ../product/p126.html
+          - link "WhatsApp" [ref=e180] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20Minglu%20LED%20Flood%20Light%20200W
+      - generic [ref=e183]:
+        - 'link "Minglu LED Flood Light Security 100W 12000LM LED Flood Light Minglu Lighting outdoor led security flood lights: commercial-grade LED Flood Light with factory-direct pricing from Shenzhen." [ref=e184] [cursor=pointer]':
+          - /url: ../product/p128.html
+          - img "Minglu LED Flood Light Security 100W 12000LM" [ref=e185]
+          - generic [ref=e186]: LED Flood Light
+          - generic:
+            - paragraph: "Minglu Lighting outdoor led security flood lights: commercial-grade LED Flood Light with factory-direct pricing from Shenzhen."
+        - generic [ref=e187]:
+          - heading [level=3] [ref=e188]:
+            - link "Minglu LED Flood Light Security 100W 12000LM" [ref=e189] [cursor=pointer]:
+              - /url: ../product/p128.html
+          - link "WhatsApp" [ref=e191] [cursor=pointer]:
+            - /url: https://wa.me/8618098910947?text=Hi%20Minglu%20Lighting%2C%20I%20have%20a%20project%20and%20need%20a%20quote%20for%3A%20Minglu%20LED%20Flood%20Light%20Security%20100W%2012000LM
+    - generic [ref=e194]:
+      - heading "Need a Custom Quote for LED Flood Lights?" [level=3] [ref=e195]
+      - paragraph [ref=e196]: Contact us for competitive pricing, spec sheets, and lead times. Flexible MOQ starting from 10 units.
+      - link "Chat on WhatsApp" [ref=e197] [cursor=pointer]:
+        - /url: https://wa.me/8618098910947
+  - contentinfo [ref=e200]:
+    - generic [ref=e201]:
+      - generic [ref=e202]:
+        - generic [ref=e203]:
+          - generic [ref=e204]:
+            - img "Minglu Lighting" [ref=e205]
+            - generic [ref=e206]: Minglu Lighting
+          - paragraph [ref=e207]: Premium commercial solar and LED outdoor lighting manufacturer. Supplying reliable, sustainable lighting solutions worldwide.
+          - generic [ref=e208]:
+            - link "Facebook" [ref=e209] [cursor=pointer]:
+              - /url: https://www.facebook.com/minglulighting
+              - text: f
+            - link "Instagram" [ref=e210] [cursor=pointer]:
+              - /url: https://www.instagram.com/minglulighting
+              - text: ig
+            - link "WhatsApp" [ref=e211] [cursor=pointer]:
+              - /url: https://wa.me/8618098910947
+              - text: wa
+        - generic [ref=e212]:
+          - heading "Products" [level=4] [ref=e213]
+          - generic [ref=e214]:
+            - link "Solar Street Light" [ref=e215] [cursor=pointer]:
+              - /url: ../category/solar-street-light.html
+            - link "Solar Garden Light" [ref=e216] [cursor=pointer]:
+              - /url: ../category/solar-garden-light.html
+            - link "Solar Lawn Light" [ref=e217] [cursor=pointer]:
+              - /url: ../category/solar-lawn-light.html
+            - link "Solar Pillar Light" [ref=e218] [cursor=pointer]:
+              - /url: ../category/solar-pillar-light.html
+            - link "Solar Wall Light" [ref=e219] [cursor=pointer]:
+              - /url: ../category/solar-wall-light.html
+            - link "Solar Strip Light" [ref=e220] [cursor=pointer]:
+              - /url: ../category/solar-strip-light.html
+        - generic [ref=e221]:
+          - heading "Company" [level=4] [ref=e222]
+          - link "About Us" [ref=e223] [cursor=pointer]:
+            - /url: ../about.html
+          - link "Projects" [ref=e224] [cursor=pointer]:
+            - /url: ../projects.html
+          - link "Blog" [ref=e225] [cursor=pointer]:
+            - /url: ../blog.html
+          - link "Contact" [ref=e226] [cursor=pointer]:
+            - /url: ../contact.html
+          - link "FAQ" [ref=e227] [cursor=pointer]:
+            - /url: ../faq.html
+          - link "Privacy Policy" [ref=e228] [cursor=pointer]:
+            - /url: ../privacy.html
+        - generic [ref=e229]:
+          - heading "Contact" [level=4] [ref=e230]
+          - 'link "Phone: +86 18098910947" [ref=e231] [cursor=pointer]':
+            - /url: tel:+8618098910947
+          - 'link "WhatsApp: +86 18098910947" [ref=e232] [cursor=pointer]':
+            - /url: https://wa.me/8618098910947
+          - 'link "Email: minglulighting@gmail.com" [ref=e233] [cursor=pointer]':
+            - /url: mailto:minglulighting@gmail.com
+          - 'link "Address: No.12, Xichong East Road, Henglan Town, Zhongshan City, Guangdong, China" [ref=e234] [cursor=pointer]':
+            - /url: "#"
+      - generic [ref=e235]:
+        - generic [ref=e236]: © 2026 Minglu Lighting. All rights reserved.
+        - generic [ref=e237]:
+          - generic [ref=e238]: ISO 9001
+          - generic [ref=e239]: CE
+          - generic [ref=e240]: RoHS
+  - generic [ref=e242]:
+    - paragraph [ref=e243]:
+      - text: We use cookies to improve your experience. By continuing, you agree to our
+      - link "Privacy Policy" [ref=e244] [cursor=pointer]:
+        - /url: /privacy.html
+      - text: .
+    - button "Accept" [ref=e245] [cursor=pointer]
