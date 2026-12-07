@@ -179,6 +179,20 @@ assert not [r for r in rows if re.search(r'\b(FOB|price|quote|factory direct|sam
 
 for i, r in enumerate(rows, 1):
     r['num'] = i
+
+# 合并已有发送状态，按 wa 号码匹配。重跑脚本不会冲掉已发记录。
+try:
+    old = json.load(open(P + 'whatsapp-log.json', encoding='utf-8'))
+    sent_by_wa = {re.sub(r'\D', '', r['wa']): r for r in old if r.get('status') == '已发'}
+    for r in rows:
+        prev = sent_by_wa.get(re.sub(r'\D', '', r['wa']))
+        if prev:
+            r['status'] = '已发'
+            r['sent_at'] = prev.get('sent_at', '')
+            r['replied'] = prev.get('replied', False)
+except FileNotFoundError:
+    pass
+
 json.dump(rows, open(P + '_wa_plan_all.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=2)
 
 log = [{k: r[k] for k in ('num', 'company', 'wa', 'country', 'window', 'date', 'priority', 'status', 'replied', 'sent_at')} for r in rows]
