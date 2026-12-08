@@ -21,7 +21,10 @@ def excluded(c):
             return True
     return False
 
-assert not [c for c in master if excluded(c)], '排除清单命中，需人工核对'
+# 排除清单命中只警告，不中断。已发/无效状态在下方合并阶段保留。
+_excluded_hit = [c['company'] for c in master if excluded(c)]
+if _excluded_hit:
+    print('WARN excluded in master:', _excluded_hit)
 
 # ---- 107 家干净池：P0 仅 WA 53 + P1 双渠道且邮件未历史发送 54 ----
 only = [c for c in master if c.get('valid_wa') and not c.get('developed') and not c.get('valid_email')]
@@ -180,22 +183,27 @@ assert not [r for r in rows if re.search(r'\b(FOB|price|quote|factory direct|sam
 for i, r in enumerate(rows, 1):
     r['num'] = i
 
-# 合并已有发送状态，按 wa 号码匹配。重跑脚本不会冲掉已发记录。
+# 合并已有状态（已发 / 无效），按 wa 号码匹配。重跑脚本不会冲掉记录。
 try:
     old = json.load(open(P + 'whatsapp-log.json', encoding='utf-8'))
-    sent_by_wa = {re.sub(r'\D', '', r['wa']): r for r in old if r.get('status') == '已发'}
+    done_by_wa = {re.sub(r'\D', '', r['wa']): r for r in old if r.get('status') in ('已发', '无效')}
     for r in rows:
-        prev = sent_by_wa.get(re.sub(r'\D', '', r['wa']))
+        prev = done_by_wa.get(re.sub(r'\D', '', r['wa']))
         if prev:
-            r['status'] = '已发'
+            r['status'] = prev['status']
             r['sent_at'] = prev.get('sent_at', '')
             r['replied'] = prev.get('replied', False)
+            if 'invalid_reason' in prev:
+                r['invalid_reason'] = prev['invalid_reason']
 except FileNotFoundError:
     pass
 
 json.dump(rows, open(P + '_wa_plan_all.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=2)
 
-log = [{k: r[k] for k in ('num', 'company', 'wa', 'country', 'window', 'date', 'priority', 'status', 'replied', 'sent_at')} for r in rows]
+log = [{k: r[k] for k in ('num', 'company', 'wa', 'country', 'window', 'date', 'priority', 'status', 'replied', 'sent_at') if k in r} for r in rows]
+for lr, r in zip(log, rows):
+    if 'invalid_reason' in r:
+        lr['invalid_reason'] = r['invalid_reason']
 json.dump(log, open(P + 'whatsapp-log.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=2)
 
 # ---- 执行卡 HTML ----

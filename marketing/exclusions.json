@@ -1,15 +1,18 @@
 {
   "note": "永久排除清单：命中任一规则的公司/号码/邮箱，在所有客户表、开发队列、草稿中一律剔除。每次构建脚本读取本文件。",
-  "updated": "2026-12-03",
+  "updated": "2026-12-08",
   "companies": [
     "megalight",
     "megasamsotite",
     "global solar solution",
     "globalsolarsolution",
-    "gss"
+    "gss",
+    "medc"
   ],
   "phones_digits": [
-    "966544333871"
+    "966544333871",
+    "639260478935",
+    "639982326646"
   ],
   "emails": []
 }

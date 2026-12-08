@@ -139,9 +139,10 @@
     "window": "09:00–11:00",
     "date": "2026-12-09",
     "priority": "P0",
-    "status": "待发",
+    "status": "无效",
     "replied": false,
-    "sent_at": ""
+    "sent_at": "",
+    "invalid_reason": "未注册 WhatsApp（2026-12-08 点开确认）"
   },
   {
     "num": 13,
@@ -163,9 +164,10 @@
     "window": "09:00–11:00",
     "date": "2026-12-09",
     "priority": "P0",
-    "status": "待发",
+    "status": "无效",
     "replied": false,
-    "sent_at": ""
+    "sent_at": "",
+    "invalid_reason": "未注册 WhatsApp（2026-12-08 点开确认）"
   },
   {
     "num": 15,
