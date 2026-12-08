@@ -1,0 +1,962 @@
+[
+ {
+  "seq": 1,
+  "id": "DB-820",
+  "name": "DB-820 All in one solar street light",
+  "cat": "Solar Street Light",
+  "battery": "LiFePO4",
+  "charging": "5 hours of effective sunlight",
+  "working": "12 hours",
+  "ip": "IP65"
+ },
+ {
+  "seq": 2,
+  "id": "p1",
+  "name": "CF2040 All in one solar street light",
+  "cat": "Solar Street Light",
+  "battery": "LiFePO4",
+  "charging": "5 hours of effective sunlight",
+  "working": "12 hours",
+  "ip": "IP65"
+ },
+ {
+  "seq": 3,
+  "id": "p105",
+  "name": "Modular LED Street Light",
+  "cat": "LED Street Light",
+  "battery": "",
+  "charging": "",
+  "working": "",
+  "ip": "IP65"
+ },
+ {
+  "seq": 4,
+  "id": "p106",
+  "name": "High power modular smd led street light wholesale",
+  "cat": "LED Street Light",
+  "battery": "",
+  "charging": "",
+  "working": "",
+  "ip": "IP65"
+ },
+ {
+  "seq": 5,
+  "id": "p107",
+  "name": "outdoor led street lamp lantern 150W",
+  "cat": "LED Street Light",
+  "battery": "",
+  "charging": "",
+  "working": "",
+  "ip": "IP65"
+ },
+ {
+  "seq": 6,
+  "id": "p108",
+  "name": "Led street lights",
+  "cat": "LED Street Light",
+  "battery": "",
+  "charging": "",
+  "working": "",
+  "ip": "IP65"
+ },
+ {
+  "seq": 7,
+  "id": "p109",
+  "name": "Dlc etl cetl led street light 50w 100w 150w 200w 250w 300w led shoebox parking lot area light",
+  "cat": "LED Street Light",
+  "battery": "",
+  "charging": "",
+  "working": "",
+  "ip": "IP65"
+ },
+ {
+  "seq": 8,
+  "id": "p11",
+  "name": "T4 30w all in one solar street light",
+  "cat": "Solar Street Light",
+  "battery": "LiFePO4",
+  "charging": "5 hours of effective sunlight",
+  "working": "12 hours",
+  "ip": "IP65"
+ },
+ {
+  "seq": 9,
+  "id": "p110",
+  "name": "Energy saving street lamp heads led street light fixtures manufacturers",
+  "cat": "LED Street Light",
+  "battery": "",
+  "charging": "",
+  "working": "",
+  "ip": "IP65"
+ },
+ {
+  "seq": 10,
+  "id": "p112",
+  "name": "High power outdoor waterproof ip65 modular smd 60w 100w 150w 200w 250w 300w led street light",
+  "cat": "LED Street Light",
+  "battery": "",
+  "charging": "",
+  "working": "",
+  "ip": "IP65"
+ },
+ {
+  "seq": 11,
+  "id": "p113",
+  "name": "China led street light manufacturers",
+  "cat": "LED Street Light",
+  "battery": "",
+  "charging": "",
+  "working": "",
+  "ip": "IP65"
+ },
+ {
+  "seq": 12,
+  "id": "p114",
+  "name": "100w waterproof ip66 high power led floodlight lens daylight white 6000k",
+  "cat": "LED Flood Light",
+  "battery": "",
+  "charging": "",
+  "working": "",
+  "ip": "IP65"
+ },
+ {
+  "seq": 13,
+  "id": "p117",
+  "name": "Outdoor energy saving 100 watt 150 watt 200 watt led flood light bulb daylight",
+  "cat": "LED Flood Light",
+  "battery": "",
+  "charging": "",
+  "working": "",
+  "ip": "IP65"
+ },
+ {
+  "seq": 14,
+  "id": "p118",
+  "name": "High power 150lmw cob outdoor ip66 led tunnel light fixtures 150w",
+  "cat": "LED Flood Light",
+  "battery": "",
+  "charging": "",
+  "working": "",
+  "ip": "IP65"
+ },
+ {
+  "seq": 15,
+  "id": "p119",
+  "name": "High power smd adjustable outdoor led wall mount security flood lights 150 watt",
+  "cat": "LED Flood Light",
+  "battery": "",
+  "charging": "",
+  "working": "",
+  "ip": "IP65"
+ },
+ {
+  "seq": 16,
+  "id": "p120",
+  "name": "150lm/W IP66 waterproof 50w 100w 150w 200w 250w 300w led flood light fixtures AC85-265V",
+  "cat": "LED Flood Light",
+  "battery": "",
+  "charging": "",
+  "working": "",
+  "ip": "IP65"
+ },
+ {
+  "seq": 17,
+  "id": "p122",
+  "name": "High power high lumen 150lmw ip66 200w cob led flood light module 6500k white light exterior ligh...",
+  "cat": "LED Flood Light",
+  "battery": "",
+  "charging": "",
+  "working": "",
+  "ip": "IP65"
+ },
+ {
+  "seq": 18,
+  "id": "p123",
+  "name": "150w led tunnel light waterproof",
+  "cat": "LED Flood Light",
+  "battery": "",
+  "charging": "",
+  "working": "",
+  "ip": "IP65"
+ },
+ {
+  "seq": 19,
+  "id": "p125",
+  "name": "high quality 100w 120w solar powered led flood light dusk to dawn",
+  "cat": "LED Flood Light",
+  "battery": "",
+  "charging": "",
+  "working": "",
+  "ip": "IP65"
+ },
+ {
+  "seq": 20,
+  "id": "p126",
+  "name": "led flood light 200w",
+  "cat": "LED Flood Light",
+  "battery": "",
+  "charging": "",
+  "working": "",
+  "ip": "IP65"
+ },
+ {
+  "seq": 21,
+  "id": "p127",
+  "name": "M2-150W led flood light fixtures",
+  "cat": "LED Flood Light",
+  "battery": "",
+  "charging": "",
+  "working": "",
+  "ip": "IP65"
+ },
+ {
+  "seq": 22,
+  "id": "p128",
+  "name": "outdoor led security flood lights",
+  "cat": "LED Flood Light",
+  "battery": "",
+  "charging": "",
+  "working": "",
+  "ip": "IP65"
+ },
+ {
+  "seq": 23,
+  "id": "p13",
+  "name": "T13 All in one solar street light",
+  "cat": "Solar Street Light",
+  "battery": "LiFePO4",
+  "charging": "5 hours of effective sunlight",
+  "working": "12 hours",
+  "ip": "IP65"
+ },
+ {
+  "seq": 24,
+  "id": "p132",
+  "name": "Basketball, Tennis, Badminton Court Light UFO LED High Bay Light",
+  "cat": "LED High Bay Light",
+  "battery": "",
+  "charging": "",
+  "working": "",
+  "ip": "IP65"
+ },
+ {
+  "seq": 25,
+  "id": "p133",
+  "name": "High lumen ip65 outdoor waterproof 100w 150w 200w ufo led high bay light",
+  "cat": "LED High Bay Light",
+  "battery": "",
+  "charging": "",
+  "working": "",
+  "ip": "IP65"
+ },
+ {
+  "seq": 26,
+  "id": "p134",
+  "name": "TR408 All in one solar street light",
+  "cat": "Solar Street Light",
+  "battery": "LiFePO4",
+  "charging": "5 hours of effective sunlight",
+  "working": "12 hours",
+  "ip": "IP65"
+ },
+ {
+  "seq": 27,
+  "id": "p135",
+  "name": "TL All in one solar street light",
+  "cat": "Solar Street Light",
+  "battery": "LiFePO4",
+  "charging": "5 hours of effective sunlight",
+  "working": "12 hours",
+  "ip": "IP65"
+ },
+ {
+  "seq": 28,
+  "id": "p136",
+  "name": "TK348 All in one solar street light",
+  "cat": "Solar Street Light",
+  "battery": "LiFePO4",
+  "charging": "5 hours of effective sunlight",
+  "working": "12 hours",
+  "ip": "IP65"
+ },
+ {
+  "seq": 29,
+  "id": "p137",
+  "name": "TR348 with camera All in one solar street light",
+  "cat": "Solar Street Light",
+  "battery": "LiFePO4",
+  "charging": "5 hours of effective sunlight",
+  "working": "12 hours",
+  "ip": "IP65"
+ },
+ {
+  "seq": 30,
+  "id": "p138",
+  "name": "BY All in two solar street light",
+  "cat": "Solar Street Light",
+  "battery": "LiFePO4",
+  "charging": "5 hours of effective sunlight",
+  "working": "12 hours",
+  "ip": "IP65"
+ },
+ {
+  "seq": 31,
+  "id": "p139",
+  "name": "MTR All in two solar street light",
+  "cat": "Solar Street Light",
+  "battery": "LiFePO4",
+  "charging": "5 hours of effective sunlight",
+  "working": "12 hours",
+  "ip": "IP65"
+ },
+ {
+  "seq": 32,
+  "id": "p140",
+  "name": "CF All in one solar street light",
+  "cat": "Solar Street Light",
+  "battery": "LiFePO4",
+  "charging": "5 hours of effective sunlight",
+  "working": "12 hours",
+  "ip": "IP65"
+ },
+ {
+  "seq": 33,
+  "id": "p141",
+  "name": "Solar Lawn Light(SG-6)",
+  "cat": "Solar Garden/Lawn Lights",
+  "battery": "Ternary lithium battery",
+  "charging": "5 hours of effective sunlight",
+  "working": "12 hours",
+  "ip": "IP65"
+ },
+ {
+  "seq": 34,
+  "id": "p142",
+  "name": "Solar wall light(SG-2)",
+  "cat": "Solar Wall Light",
+  "battery": "LiFePO4",
+  "charging": "5 hours of effective sunlight",
+  "working": "12 hours",
+  "ip": "IP65"
+ },
+ {
+  "seq": 35,
+  "id": "p143",
+  "name": "Solar wall light(TX-07)",
+  "cat": "Solar Wall Light",
+  "battery": "LiFePO4",
+  "charging": "5 hours of effective sunlight",
+  "working": "12 hours",
+  "ip": "IP65"
+ },
+ {
+  "seq": 36,
+  "id": "p144",
+  "name": "LFL-1 LED flood light",
+  "cat": "LED Flood Light",
+  "battery": "",
+  "charging": "",
+  "working": "",
+  "ip": "IP65"
+ },
+ {
+  "seq": 37,
+  "id": "p145",
+  "name": "UFO LED high bay light",
+  "cat": "LED High Bay Light",
+  "battery": "",
+  "charging": "",
+  "working": "",
+  "ip": "IP65"
+ },
+ {
+  "seq": 38,
+  "id": "p146",
+  "name": "GP LED high bay light",
+  "cat": "LED High Bay Light",
+  "battery": "",
+  "charging": "",
+  "working": "",
+  "ip": "IP65"
+ },
+ {
+  "seq": 39,
+  "id": "p147",
+  "name": "Solar strip light(RGB)",
+  "cat": "Solar Strip Light",
+  "battery": "LiFePO4",
+  "charging": "5 hours of effective sunlight",
+  "working": "12 hours",
+  "ip": "IP65 / IK08"
+ },
+ {
+  "seq": 40,
+  "id": "p148",
+  "name": "TSP Solar street light",
+  "cat": "Solar Street Light",
+  "battery": "LiFePO4",
+  "charging": "5 hours of effective sunlight",
+  "working": "12 hours",
+  "ip": "IP65"
+ },
+ {
+  "seq": 41,
+  "id": "p149",
+  "name": "Solar table(SS-2202)",
+  "cat": "Solar Table & Chair",
+  "battery": "LiFePO4",
+  "charging": "5 hours of effective sunlight",
+  "working": "12 hours",
+  "ip": "IP65 / IK08"
+ },
+ {
+  "seq": 42,
+  "id": "p15",
+  "name": "MTR 80w 120w 150w 200w All in two solar street light",
+  "cat": "Solar Street Light",
+  "battery": "LiFePO4",
+  "charging": "5 hours of effective sunlight",
+  "working": "12 hours",
+  "ip": "IP65"
+ },
+ {
+  "seq": 43,
+  "id": "p150",
+  "name": "Solar chair(SS-2302)",
+  "cat": "Solar Table & Chair",
+  "battery": "LiFePO4",
+  "charging": "5 hours of effective sunlight",
+  "working": "12 hours",
+  "ip": "IP65 / IK08"
+ },
+ {
+  "seq": 44,
+  "id": "p151",
+  "name": "Solar chair(SS-2303)",
+  "cat": "Solar Table & Chair",
+  "battery": "LiFePO4",
+  "charging": "5 hours of effective sunlight",
+  "working": "12 hours",
+  "ip": "IP65 / IK08"
+ },
+ {
+  "seq": 45,
+  "id": "p152",
+  "name": "Solar lawn light(TX07)",
+  "cat": "Solar Garden/Lawn Lights",
+  "battery": "Ternary lithium battery",
+  "charging": "5 hours of effective sunlight",
+  "working": "12 hours",
+  "ip": "IP65"
+ },
+ {
+  "seq": 46,
+  "id": "p153",
+  "name": "Solar garden light(SG-6)",
+  "cat": "Solar Garden/Lawn Lights",
+  "battery": "Ternary lithium battery",
+  "charging": "5 hours of effective sunlight",
+  "working": "12 hours",
+  "ip": "IP65"
+ },
+ {
+  "seq": 47,
+  "id": "p154",
+  "name": "Solar light tower(XY-350)",
+  "cat": "Solar Light Tower",
+  "battery": "LiFePO4",
+  "charging": "MPPT controller, 5 hours of effective sunshine",
+  "working": "",
+  "ip": "IP65 / IK08"
+ },
+ {
+  "seq": 48,
+  "id": "p2",
+  "name": "TR248 All in one solar street light",
+  "cat": "Solar Street Light",
+  "battery": "LiFePO4",
+  "charging": "5 hours of effective sunlight",
+  "working": "12 hours",
+  "ip": "IP65"
+ },
+ {
+  "seq": 49,
+  "id": "p20",
+  "name": "T5 All in one solar street light",
+  "cat": "Solar Street Light",
+  "battery": "LiFePO4",
+  "charging": "5 hours of effective sunlight",
+  "working": "12 hours",
+  "ip": "IP65"
+ },
+ {
+  "seq": 50,
+  "id": "p22",
+  "name": "TR348 All in one solar street light",
+  "cat": "Solar Street Light",
+  "battery": "LiFePO4",
+  "charging": "5 hours of effective sunlight",
+  "working": "12 hours",
+  "ip": "IP65"
+ },
+ {
+  "seq": 51,
+  "id": "p23",
+  "name": "T12 All in one solar street light",
+  "cat": "Solar Street Light",
+  "battery": "LiFePO4",
+  "charging": "5 hours of effective sunlight",
+  "working": "12 hours",
+  "ip": "IP65"
+ },
+ {
+  "seq": 52,
+  "id": "p26",
+  "name": "MTR All in tow 80w 120w 150w 200w solar street light",
+  "cat": "Solar Street Light",
+  "battery": "LiFePO4",
+  "charging": "5 hours of effective sunlight",
+  "working": "12 hours",
+  "ip": "IP65"
+ },
+ {
+  "seq": 53,
+  "id": "p3",
+  "name": "LY30 All in one solar street light",
+  "cat": "Solar Street Light",
+  "battery": "LiFePO4",
+  "charging": "5 hours of effective sunlight",
+  "working": "12 hours",
+  "ip": "IP65"
+ },
+ {
+  "seq": 54,
+  "id": "p30",
+  "name": "T6 All in one solar street light",
+  "cat": "Solar Street Light",
+  "battery": "LiFePO4",
+  "charging": "5 hours of effective sunlight",
+  "working": "12 hours",
+  "ip": "IP65"
+ },
+ {
+  "seq": 55,
+  "id": "p31",
+  "name": "Solar wall light(SW-1)",
+  "cat": "Solar Wall Light",
+  "battery": "LiFePO4",
+  "charging": "5 hours of effective sunlight",
+  "working": "12 hours",
+  "ip": "IP65"
+ },
+ {
+  "seq": 56,
+  "id": "p35",
+  "name": "LY All in one solar street light",
+  "cat": "Solar Street Light",
+  "battery": "LiFePO4",
+  "charging": "5 hours of effective sunlight",
+  "working": "12 hours",
+  "ip": "IP65"
+ },
+ {
+  "seq": 57,
+  "id": "p45",
+  "name": "T22/T23/T24 All in one solar street light",
+  "cat": "Solar Street Light",
+  "battery": "LiFePO4",
+  "charging": "5 hours of effective sunlight",
+  "working": "12 hours",
+  "ip": "IP65"
+ },
+ {
+  "seq": 58,
+  "id": "p47",
+  "name": "T22/T23/T24 50W 60W 80W All in one solar street light",
+  "cat": "Solar Street Light",
+  "battery": "LiFePO4",
+  "charging": "5 hours of effective sunlight",
+  "working": "12 hours",
+  "ip": "IP65"
+ },
+ {
+  "seq": 59,
+  "id": "p5",
+  "name": "CF2040 30W All in one solar street light",
+  "cat": "Solar Street Light",
+  "battery": "LiFePO4",
+  "charging": "5 hours of effective sunlight",
+  "working": "12 hours",
+  "ip": "IP65"
+ },
+ {
+  "seq": 60,
+  "id": "p54",
+  "name": "T6 60w all in one solar street light",
+  "cat": "Solar Street Light",
+  "battery": "LiFePO4",
+  "charging": "5 hours of effective sunlight",
+  "working": "12 hours",
+  "ip": "IP65"
+ },
+ {
+  "seq": 61,
+  "id": "p55",
+  "name": "Solar yard light(SG-670)",
+  "cat": "Solar Yard Light",
+  "battery": "LiFePO4",
+  "charging": "5 hours of effective sunlight",
+  "working": "12 hours",
+  "ip": "IP65"
+ },
+ {
+  "seq": 62,
+  "id": "p56",
+  "name": "Solar ground light(DM-125)",
+  "cat": "Solar Garden/Lawn Lights",
+  "battery": "Ternary lithium battery",
+  "charging": "5 hours of effective sunlight",
+  "working": "12 hours",
+  "ip": "IP65"
+ },
+ {
+  "seq": 63,
+  "id": "p57",
+  "name": "Solar buried light(DM-210)",
+  "cat": "Solar Garden/Lawn Lights",
+  "battery": "Ternary lithium battery",
+  "charging": "5 hours of effective sunlight",
+  "working": "12 hours",
+  "ip": "IP65"
+ },
+ {
+  "seq": 64,
+  "id": "p58",
+  "name": "Solar flood light(TX36/48)",
+  "cat": "Solar Flood Light",
+  "battery": "LiFePO4",
+  "charging": "5 hours of effective sunlight",
+  "working": "12 hours",
+  "ip": "IP65"
+ },
+ {
+  "seq": 65,
+  "id": "p60",
+  "name": "Solar yard light(LS)",
+  "cat": "Solar Yard Light",
+  "battery": "LiFePO4",
+  "charging": "5 hours of effective sunlight",
+  "working": "12 hours",
+  "ip": "IP65"
+ },
+ {
+  "seq": 66,
+  "id": "p61",
+  "name": "Solar underground light(DM-125)",
+  "cat": "Solar Garden/Lawn Lights",
+  "battery": "Ternary lithium battery",
+  "charging": "5 hours of effective sunlight",
+  "working": "12 hours",
+  "ip": "IP65"
+ },
+ {
+  "seq": 67,
+  "id": "p63",
+  "name": "Solar spot light(TX-07)",
+  "cat": "Solar Garden/Lawn Lights",
+  "battery": "Ternary lithium battery",
+  "charging": "5 hours of effective sunlight",
+  "working": "12 hours",
+  "ip": "IP65"
+ },
+ {
+  "seq": 68,
+  "id": "p65",
+  "name": "Solar yard light(SG-PR545)",
+  "cat": "Solar Yard Light",
+  "battery": "LiFePO4",
+  "charging": "5 hours of effective sunlight",
+  "working": "12 hours",
+  "ip": "IP65"
+ },
+ {
+  "seq": 69,
+  "id": "p66",
+  "name": "Solar yard light(SG-Y395)",
+  "cat": "Solar Yard Light",
+  "battery": "LiFePO4",
+  "charging": "5 hours of effective sunlight",
+  "working": "12 hours",
+  "ip": "IP65"
+ },
+ {
+  "seq": 70,
+  "id": "p68",
+  "name": "Solar yard light(SG-2*3pcs)",
+  "cat": "Solar Yard Light",
+  "battery": "LiFePO4",
+  "charging": "5 hours of effective sunlight",
+  "working": "12 hours",
+  "ip": "IP65"
+ },
+ {
+  "seq": 71,
+  "id": "p70",
+  "name": "Solar yard light(SG-485)",
+  "cat": "Solar Yard Light",
+  "battery": "LiFePO4",
+  "charging": "5 hours of effective sunlight",
+  "working": "12 hours",
+  "ip": "IP65"
+ },
+ {
+  "seq": 72,
+  "id": "p71",
+  "name": "Solar yard light(SG-PS400)",
+  "cat": "Solar Yard Light",
+  "battery": "LiFePO4",
+  "charging": "5 hours of effective sunlight",
+  "working": "12 hours",
+  "ip": "IP65"
+ },
+ {
+  "seq": 73,
+  "id": "p73",
+  "name": "Solar yard light(SG-Y540)",
+  "cat": "Solar Yard Light",
+  "battery": "LiFePO4",
+  "charging": "5 hours of effective sunlight",
+  "working": "12 hours",
+  "ip": "IP65"
+ },
+ {
+  "seq": 74,
+  "id": "p75",
+  "name": "Solar lawn light(SG-1)",
+  "cat": "Solar Garden/Lawn Lights",
+  "battery": "Ternary lithium battery",
+  "charging": "5 hours of effective sunlight",
+  "working": "12 hours",
+  "ip": "IP65"
+ },
+ {
+  "seq": 75,
+  "id": "p76",
+  "name": "Solar yard light(R6)",
+  "cat": "Solar Yard Light",
+  "battery": "LiFePO4",
+  "charging": "5 hours of effective sunlight",
+  "working": "12 hours",
+  "ip": "IP65"
+ },
+ {
+  "seq": 76,
+  "id": "p77",
+  "name": "Solar lawn light(SG-5)",
+  "cat": "Solar Garden/Lawn Lights",
+  "battery": "Ternary lithium battery",
+  "charging": "5 hours of effective sunlight",
+  "working": "12 hours",
+  "ip": "IP65"
+ },
+ {
+  "seq": 77,
+  "id": "p78",
+  "name": "Solar lawn light(SG-2)",
+  "cat": "Solar Garden/Lawn Lights",
+  "battery": "Ternary lithium battery",
+  "charging": "5 hours of effective sunlight",
+  "working": "12 hours",
+  "ip": "IP65"
+ },
+ {
+  "seq": 78,
+  "id": "p79",
+  "name": "Solar lawn light(SG-2)",
+  "cat": "Solar Garden/Lawn Lights",
+  "battery": "Ternary lithium battery",
+  "charging": "5 hours of effective sunlight",
+  "working": "12 hours",
+  "ip": "IP65"
+ },
+ {
+  "seq": 79,
+  "id": "p8",
+  "name": "TR248 All in one solar street light",
+  "cat": "Solar Street Light",
+  "battery": "LiFePO4",
+  "charging": "5 hours of effective sunlight",
+  "working": "12 hours",
+  "ip": "IP65"
+ },
+ {
+  "seq": 80,
+  "id": "p80",
+  "name": "Solar lawn light(SG-2)",
+  "cat": "Solar Garden/Lawn Lights",
+  "battery": "Ternary lithium battery",
+  "charging": "5 hours of effective sunlight",
+  "working": "12 hours",
+  "ip": "IP65"
+ },
+ {
+  "seq": 81,
+  "id": "p82",
+  "name": "Solar lawn light(SG-5)",
+  "cat": "Solar Garden/Lawn Lights",
+  "battery": "Ternary lithium battery",
+  "charging": "5 hours of effective sunlight",
+  "working": "12 hours",
+  "ip": "IP65"
+ },
+ {
+  "seq": 82,
+  "id": "p84",
+  "name": "Solar lawn light(SG-5)",
+  "cat": "Solar Garden/Lawn Lights",
+  "battery": "Ternary lithium battery",
+  "charging": "5 hours of effective sunlight",
+  "working": "12 hours",
+  "ip": "IP65"
+ },
+ {
+  "seq": 83,
+  "id": "p86",
+  "name": "Solar pillar light(SG-2)",
+  "cat": "Solar Pillar Light",
+  "battery": "Ternary lithium battery",
+  "charging": "5 hours of effective sunlight",
+  "working": "12 hours",
+  "ip": "IP65"
+ },
+ {
+  "seq": 84,
+  "id": "p87",
+  "name": "Solar pillar light(SG-3)",
+  "cat": "Solar Pillar Light",
+  "battery": "Ternary lithium battery",
+  "charging": "5 hours of effective sunlight",
+  "working": "12 hours",
+  "ip": "IP65"
+ },
+ {
+  "seq": 85,
+  "id": "p88",
+  "name": "Solar pillar light(SG-1)",
+  "cat": "Solar Pillar Light",
+  "battery": "Ternary lithium battery",
+  "charging": "5 hours of effective sunlight",
+  "working": "12 hours",
+  "ip": "IP65"
+ },
+ {
+  "seq": 86,
+  "id": "p89",
+  "name": "Solar pillar light(SG-1)",
+  "cat": "Solar Pillar Light",
+  "battery": "Ternary lithium battery",
+  "charging": "5 hours of effective sunlight",
+  "working": "12 hours",
+  "ip": "IP65"
+ },
+ {
+  "seq": 87,
+  "id": "p9",
+  "name": "TR300 All in one solar street light",
+  "cat": "Solar Street Light",
+  "battery": "LiFePO4",
+  "charging": "5 hours of effective sunlight",
+  "working": "12 hours",
+  "ip": "IP65"
+ },
+ {
+  "seq": 88,
+  "id": "p90",
+  "name": "Solar pillar light(SG-3)",
+  "cat": "Solar Pillar Light",
+  "battery": "Ternary lithium battery",
+  "charging": "5 hours of effective sunlight",
+  "working": "12 hours",
+  "ip": "IP65"
+ },
+ {
+  "seq": 89,
+  "id": "p91",
+  "name": "Solar pillar light(SG-2)",
+  "cat": "Solar Pillar Light",
+  "battery": "Ternary lithium battery",
+  "charging": "5 hours of effective sunlight",
+  "working": "12 hours",
+  "ip": "IP65"
+ },
+ {
+  "seq": 90,
+  "id": "p92",
+  "name": "Solar pillar light(SG-2)",
+  "cat": "Solar Pillar Light",
+  "battery": "Ternary lithium battery",
+  "charging": "5 hours of effective sunlight",
+  "working": "12 hours",
+  "ip": "IP65"
+ },
+ {
+  "seq": 91,
+  "id": "p93",
+  "name": "Solar pillar light(SG-9)",
+  "cat": "Solar Pillar Light",
+  "battery": "Ternary lithium battery",
+  "charging": "5 hours of effective sunlight",
+  "working": "12 hours",
+  "ip": "IP65"
+ },
+ {
+  "seq": 92,
+  "id": "p94",
+  "name": "Solar pillar light(SG-9)",
+  "cat": "Solar Pillar Light",
+  "battery": "Ternary lithium battery",
+  "charging": "5 hours of effective sunlight",
+  "working": "12 hours",
+  "ip": "IP65"
+ },
+ {
+  "seq": 93,
+  "id": "p95",
+  "name": "Solar strip light",
+  "cat": "Solar Strip Light",
+  "battery": "LiFePO4",
+  "charging": "5 hours of effective sunlight",
+  "working": "12 hours",
+  "ip": "IP65"
+ },
+ {
+  "seq": 94,
+  "id": "p96",
+  "name": "Solar strip light",
+  "cat": "Solar Strip Light",
+  "battery": "LiFePO4",
+  "charging": "5 hours of effective sunlight",
+  "working": "12 hours",
+  "ip": "IP65"
+ },
+ {
+  "seq": 95,
+  "id": "p97",
+  "name": "Solar flood light(BW-A/B/C)",
+  "cat": "Solar Flood Light",
+  "battery": "LiFePO4",
+  "charging": "5 hours of effective sunlight",
+  "working": "12 hours",
+  "ip": "IP65"
+ },
+ {
+  "seq": 96,
+  "id": "p98",
+  "name": "Solar light tower",
+  "cat": "Solar Light Tower",
+  "battery": "LiFePO4",
+  "charging": "5 hours of effective sunlight",
+  "working": "12 hours",
+  "ip": "IP65 / IK08"
+ }
+]
