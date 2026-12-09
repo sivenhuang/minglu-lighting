@@ -1,15 +1,18 @@
 """
 统一 72 款太阳能产品页规格表，以 p134 为模板。
 
-规则（用户 2026-12-08 确认）：
+规则（用户 2026-12-09 更新）：
 1. General 组 Power = 原 Rated Power（General 与 LED 同时存在时取 LED 值），放在 Model 下
 2. Solar Panel 组 Power 改名 Solar Panel Power
-3. 全对齐 p134 分组/字段名/字段顺序，缺失字段补占位值
-4. 模板外字段（Mast/Trailer/Deployment 等）保留到 Additional 组
+3. p134 字段改名：Ingress / Impact Protection → Waterproof；Lamp Size → Product Size；
+   Package Size → Packaging Size；Mounting Height → Installation height；
+   Pole Spacing → Installation spacing
+4. 只保留 6 大项，模板外字段（Mast/Trailer/Deployment 等）删除
 
 用法：
     python marketing/unify_solar_specs.py          # dry-run
     python marketing/unify_solar_specs.py --apply  # 写入
+    python marketing/unify_solar_specs.py --preview p134
 """
 import re, glob, sys, collections
 
@@ -22,10 +25,9 @@ TEMPLATE = [
     ('LED Light', ['LED Chip', 'Efficacy', 'Initial Luminous Flux',
                    'Color Temperature', 'Beam Angle', 'Lifespan']),
     ('Control & Performance', ['Charging', 'Backup / Discharge', 'Working Time',
-                               'Control System', 'Working Temperature',
-                               'Ingress / Impact Protection']),
-    ('Mechanical', ['Lamp Size', 'Package Size', 'Net / Gross Weight',
-                    'Mounting Height', 'Pole Spacing']),
+                               'Control System', 'Working Temperature', 'Waterproof']),
+    ('Mechanical', ['Product Size', 'Packaging Size', 'Net / Gross Weight',
+                    'Installation height', 'Installation spacing']),
 ]
 
 PLACEHOLDER = {
@@ -40,11 +42,11 @@ PLACEHOLDER = {
     ('LED Light', 'Color Temperature'): '3000K-6500K (optional)',
     ('LED Light', 'Beam Angle'): 'Model-specific',
     ('LED Light', 'Lifespan'): '100,000 hours',
-    ('Mechanical', 'Lamp Size'): 'Model-specific',
-    ('Mechanical', 'Package Size'): 'Model-specific',
+    ('Mechanical', 'Product Size'): 'Model-specific',
+    ('Mechanical', 'Packaging Size'): 'Model-specific',
     ('Mechanical', 'Net / Gross Weight'): 'Model-specific',
-    ('Mechanical', 'Mounting Height'): 'Model-specific',
-    ('Mechanical', 'Pole Spacing'): 'Model-specific',
+    ('Mechanical', 'Installation height'): 'Model-specific',
+    ('Mechanical', 'Installation spacing'): 'Model-specific',
 }
 
 SPECIAL = {'Deployment', 'Trailer Size', 'Mast', 'Illumination Coverage',
@@ -129,20 +131,23 @@ def map_field(group, label):
              'Backup': 'Backup / Discharge', 'Working Time': 'Working Time',
              'Control System': 'Control System', 'Control Modes': 'Control System',
              'Working Temperature': 'Working Temperature',
-             'Ingress / Impact Protection': 'Ingress / Impact Protection',
-             'Ingress Protection': 'Ingress / Impact Protection'}
+             'Ingress / Impact Protection': 'Waterproof',
+             'Ingress Protection': 'Waterproof',
+             'Waterproof': 'Waterproof'}
         if label in m:
             return ('Control & Performance', m[label])
     if group == 'Mechanical':
-        m = {'Lamp Size': 'Lamp Size', 'Lamp Body Size': 'Lamp Size',
-             'Dimensions (Lamp)': 'Lamp Size', 'Dimensions': 'Lamp Size',
-             'Package Size': 'Package Size', 'Carton Size': 'Package Size',
+        m = {'Lamp Size': 'Product Size', 'Lamp Body Size': 'Product Size',
+             'Dimensions (Lamp)': 'Product Size', 'Dimensions': 'Product Size',
+             'Product Size': 'Product Size',
+             'Package Size': 'Packaging Size', 'Carton Size': 'Packaging Size',
+             'Packaging Size': 'Packaging Size',
              'Net / Gross Weight': 'Net / Gross Weight', 'Net Weight': 'Net / Gross Weight',
-             'Mounting Height': 'Mounting Height', 'Pole Spacing': 'Pole Spacing'}
+             'Mounting Height': 'Installation height', 'Installation height': 'Installation height',
+             'Pole Spacing': 'Installation spacing', 'Installation spacing': 'Installation spacing'}
         if label in m:
             return ('Mechanical', m[label])
-    if label in SPECIAL:
-        return ('SPECIAL', label)
+    # 模板外字段按用户要求删除，不保留 Additional 组
     return None
 
 
@@ -237,7 +242,7 @@ print('=== 占位值填充统计 ===')
 for k, v in total_ph.most_common():
     print(str(v).rjust(4), k)
 print()
-print('=== 未映射字段（需人工确认，避免丢信息）===')
+print('=== 模板外字段（按用户要求删除）===')
 if total_unmapped:
     for pid, items in total_unmapped[:20]:
         print(pid, items[:6])
