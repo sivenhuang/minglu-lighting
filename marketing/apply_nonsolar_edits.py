@@ -1,5 +1,5 @@
 """
-按 output/非太阳能产品规格审查表-2026-12-09.xlsx 的「更正_」列更新 72 款产品页规格值。
+按非太阳能产品规格审查表的「更正_」列更新 24 款产品页规格值。
 
 规则：
 - 只写入已填写（非空）的更正单元格；空列忽略
@@ -11,12 +11,16 @@
 用法：
     python marketing/apply_nonsolar_edits.py
     python marketing/apply_nonsolar_edits.py --apply
+    python marketing/apply_nonsolar_edits.py --xlsx <path> --apply
 """
 import re, glob, sys, collections
 import openpyxl
 
 APPLY = '--apply' in sys.argv
 XLSX = 'output/非太阳能产品规格审查表-2026-12-09.xlsx'
+if '--xlsx' in sys.argv:
+    XLSX = sys.argv[sys.argv.index('--xlsx') + 1]
+print('数据源:', XLSX)
 
 wb = openpyxl.load_workbook(XLSX, read_only=True)
 ws = wb['规格审查']
