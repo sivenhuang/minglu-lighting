@@ -10,3 +10,6 @@ scrape-progress.json
 
 # WorkBuddy project memory (private, not for public repo)
 .workbuddy/
+
+# Internal WhatsApp execution cards (contain customer contacts)
+marketing/Minglu-WhatsApp-*.html
