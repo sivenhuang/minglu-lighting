@@ -1,7 +1,7 @@
 # Google Ads + GA4 追踪配置指引
 
 > 更新日期：2026-10-27
-> 适用账号：Google Ads `527-797-8483`（AW-18267116692） / GA4 `G-543007082`
+> 适用账号：Google Ads `527-797-8483`（AW-18267116692） / GA4 `G-94KWTC5HK4`
 
 ---
 
@@ -9,7 +9,7 @@
 
 | 层 | 标识 | 位置 | 作用 |
 |---|---|---|---|
-| GA4 属性 | `G-543007082` | 全站 147 页 | 行为分析、关键事件、跨渠道归因 |
+| GA4 属性 | `G-94KWTC5HK4` | 全站 147 页 | 行为分析、关键事件、跨渠道归因 |
 | Ads 标签 | `AW-18267116692` | 全站 147 页 | 广告点击归因（GCLID） |
 | Ads 转化 ID | `AW-18267116692/ONaACOu2sswcEJSpuIZE` | `main.js` | 询盘转化上报目标 |
 | 转化事件（GA4） | `generate_lead` | `main.js` 全局委托 + contact.html + thank-you.html | 询盘关键事件 |
@@ -50,7 +50,7 @@ Google 官方明确要求避免此情况（来源：support.google.com/analytics
 若你希望用 GA4 的跨渠道归因（最终功劳模型）驱动 Smart Bidding：
 1. Ads 后台 → 工具与设置 → 衡量 → 转化。
 2. 找到 web 标签创建的 `conversion` 动作，**改为「次要」**（或移除）。
-3. 新建转化操作 → 导入 → 选择 GA4 属性 `G-543007082` → 勾选 `generate_lead` → 导入。
+3. 新建转化操作 → 导入 → 选择 GA4 属性 `G-94KWTC5HK4` → 勾选 `generate_lead` → 导入。
 4. 确认导入的 `generate_lead` 被标为「主要」。
 5. **在同一个工作会话内完成上述两步**，官方建议如此以避免数据缺口。
 
@@ -88,7 +88,7 @@ grep -rhoE 'main\.js\?v=[0-9]+' --include="*.html" . | sort | uniq -c
 
 # 确认全站 Ads + GA4 标签齐备（应各 147）
 grep -rl "AW-18267116692" --include="*.html" . | wc -l
-grep -rl "G-543007082"  --include="*.html" . | wc -l
+grep -rl "G-94KWTC5HK4"  --include="*.html" . | wc -l
 
 # 确认旧 GA4 属性已清零（应为 0）
 grep -rl "G-94KWTC5HK4" --include="*.html" . | wc -l
