@@ -5,12 +5,15 @@
 > Use the **exact NAP + boilerplate** from `company-nap-boilerplate.md` on every submission.
 >
 > Legend — **Priority:** 🔴 do first · 🟡 next · ⚪ optional | **Link type:** DF = dofollow, NF = nofollow (still valuable for referral traffic & brand signals)
+>
+> **Execution order (updated 2026-12-15):** Tier 3 industry directories → Tier 2 GBP/Bing → Tier 4 social → Tier 5 content.
+> Tier 1 B2B marketplaces were removed by user decision 2026-07-23 and are kept below only as a record — **do not execute**.
 
 ---
 
-## Tier 1 — B2B export marketplaces (most relevant, bring inquiries + link)
+## Tier 1 — B2B export marketplaces — REMOVED, DO NOT EXECUTE
 
-> **STATUS: NOT EXECUTED.** User decision 2026-07-23: Minglu will not use B2B marketplaces (Alibaba / Made-in-China / Global Sources etc.). Skip this entire tier. Focus link-building on Tier 3 industry directories and Tier 4 social.
+> **STATUS: CANCELLED.** User decision 2026-07-23: Minglu will not use B2B marketplaces (Alibaba / Made-in-China / Global Sources etc.). This entire tier is skipped. Start at Tier 3.
 
 | # | Platform | Priority | Signup | Notes |
 |---|---|---|---|---|
@@ -41,13 +44,15 @@
 
 ---
 
-## Tier 3 — Industry & niche lighting directories
+## Tier 3 — Industry & niche lighting directories — START HERE
+
+> Highest ROI for Minglu: industry relevance + targeted traffic + a real backlink. Do these before GBP/Bing.
 
 | # | Platform | Priority | Notes |
 |---|---|---|---|
-| 18 | LEDinside supplier directory | 🟡 | Lighting-industry specific. |
-| 19 | Lux Review / LEDs Magazine directories | ⚪ | Industry authority links. |
-| 20 | Energy / solar B2B directories (e.g. ENF Solar) | 🟡 | https://www.enfsolar.com/ — solar-specific, high relevance. |
+| 20 | ENF Solar supplier directory | 🔴 | https://www.enfsolar.com/ — solar-specific, high relevance. Start here. |
+| 18 | LEDinside supplier directory | 🔴 | Lighting-industry specific. |
+| 19 | Lux Review / LEDs Magazine directories | 🟡 | Industry authority links. |
 | 21 | ThomasNet (if targeting US) | ⚪ | https://www.thomasnet.com/ — US industrial buyers. |
 
 ---
@@ -83,5 +88,24 @@
 
 ## Suggested tracker columns
 `Platform | Profile URL | Account email | Status (todo/live/verifying) | Link type | Date | Notes`
+
+---
+
+## Do this next — ordered queue (2026-12-15)
+
+These are the only actions that move off-page authority. Work top-down; stop after each if time runs out.
+
+| Step | Platform | Why now | Verification needed |
+|---|---|---|---|
+| 1 | ENF Solar supplier profile | Solar-specific directory; relevant traffic + authority link | Email |
+| 2 | LEDinside supplier directory | Lighting-industry peers and buyers | Email |
+| 3 | LinkedIn Company Page | B2B credibility; strongest social entity signal | Email + phone |
+| 4 | Google Business Profile | Brand knowledge panel + Maps citation | Postcard/phone/video |
+| 5 | Bing Places | Import from GBP in one step | Uses GBP verification |
+| 6 | Crunchbase | Company entity corroboration | Email |
+| 7 | YouTube + Pinterest | Product/install content; each description links back | Email |
+| 8 | Guest posts / resource pages | Editorial links; slowest but highest trust | Outreach |
+
+**Rules that matter:** use the exact NAP from `company-nap-boilerplate.md` everywhere; never invent a LinkedIn/YouTube/Pinterest profile that does not yet exist; log every created URL in the tracker above.
 
 > **What Eson can pre-fill for you:** the boilerplate text, keyword-optimized descriptions, and image selection for any platform on request. **What needs you:** account creation, email/phone verification, and any paid-tier decisions.
