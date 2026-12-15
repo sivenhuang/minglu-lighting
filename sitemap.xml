@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://minglulighting.com/about.html</loc>
     <lastmod>2026-12-05</lastmod>
@@ -26,15 +26,23 @@
   </url>
   <url>
     <loc>https://minglulighting.com/blog/led-high-bay-light-spacing-guide-2026.html</loc>
-    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <lastmod>2026-12-15</lastmod>
+    <image:image>
+      <image:loc>https://minglulighting.com/assets/images/led-high-bay/20210607112803667.webp</image:loc>
+      <image:title>UFO LED high bay fixture for warehouse spacing layouts</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://minglulighting.com/blog/solar-garden-light-spacing-guide-2026.html</loc>
-    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <lastmod>2026-12-15</lastmod>
+    <image:image>
+      <image:loc>https://minglulighting.com/assets/images/products/solar-garden-light-ls500-1.webp</image:loc>
+      <image:title>Solar pathway lights spaced along a garden walkway</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://minglulighting.com/blog/solar-street-light-ip-ik-rating-guide-2026.html</loc>
@@ -122,9 +130,17 @@
   </url>
   <url>
     <loc>https://minglulighting.com/blog/solar-vs-grid-street-light-5-year-tco.html</loc>
-    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <lastmod>2026-12-15</lastmod>
+    <image:image>
+      <image:loc>https://minglulighting.com/assets/images/all-products/20220712173533472.webp</image:loc>
+      <image:title>All-in-one solar street light used in a five year TCO comparison</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://minglulighting.com/assets/images/led-street/20210601162817194.webp</image:loc>
+      <image:title>Grid-connected LED street light fixture mounted on a pole</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://minglulighting.com/blog/top-solar-street-light-manufacturers-china-2026.html</loc>
@@ -182,9 +198,17 @@
   </url>
   <url>
     <loc>https://minglulighting.com/category/solar-street-light.html</loc>
-    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <lastmod>2026-12-15</lastmod>
+    <image:image>
+      <image:loc>https://minglulighting.com/assets/images/all-products/20220712173533472.webp</image:loc>
+      <image:title>TR348 all in one solar street light product photo</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://minglulighting.com/assets/images/products/TR408/lb/%E4%B8%BB%E5%9B%BE1.webp</image:loc>
+      <image:title>TR408 all in one solar street light product photo</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://minglulighting.com/category/solar-strip-light.html</loc>
