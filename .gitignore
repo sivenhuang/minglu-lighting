@@ -13,3 +13,16 @@ scrape-progress.json
 
 # Internal WhatsApp execution cards (contain customer contacts)
 marketing/Minglu-WhatsApp-*.html
+marketing/_wa_*.json
+marketing/whatsapp-log.json
+marketing/exclusions.json
+marketing/build_wa_*.py
+marketing/update_wa_*.py
+marketing/whatsapp-outreach-plan.md
+
+# Local reports, temporary scripts and browser snapshots
+output/
+tmp/
+.playwright-cli/
+__pycache__/
+*.pyc
