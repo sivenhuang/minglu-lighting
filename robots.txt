@@ -1,4 +1,12 @@
 User-agent: *
 Allow: /
 
+# UI filter states only; canonical clean URLs are in sitemap.xml.
+Disallow: /contact.html?product=
+Disallow: /products.html?category=
+Disallow: /products.html?solar-street-light=
+Disallow: /products.html?solar-yard-light=
+Disallow: /products.html?led-street-light=
+Disallow: /products.html?led-flood-light=
+
 Sitemap: https://minglulighting.com/sitemap.xml

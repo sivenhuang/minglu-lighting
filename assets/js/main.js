@@ -179,8 +179,13 @@ function initProductsPage() {
 
     // Check URL param
     const params = new URLSearchParams(window.location.search);
+    const qParam = (params.get('q') || '').trim().toLowerCase();
     const catParam = params.get('category');
-    if (catParam && filterBar) {
+    if (qParam) {
+        renderProductList(PRODUCTS.filter(p =>
+            [p.name, p.shortName, p.category, p.description].some(v => (v || '').toLowerCase().includes(qParam))
+        ), 'No products match your search.');
+    } else if (catParam && filterBar) {
         const btn = filterBar.querySelector(`[data-category="${catParam}"]`);
         if (btn) {
             filterBar.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
@@ -192,14 +197,18 @@ function initProductsPage() {
     }
 }
 
-function renderProductsGrid(filter) {
+function renderProductList(list, emptyText) {
     const grid = document.getElementById('productsGrid');
-    if (!grid || typeof PRODUCTS === 'undefined') return;
+    if (!grid) return;
+    grid.innerHTML = list.length
+        ? list.map(p => buildProductCard(p)).join('')
+        : '<p style="grid-column:1/-1;text-align:center;color:var(--gray-500);padding:60px 0;">' + (emptyText || 'No products found.') + '</p>';
+}
+
+function renderProductsGrid(filter) {
+    if (typeof PRODUCTS === 'undefined') return;
     const filtered = filter === 'all' ? PRODUCTS : PRODUCTS.filter(p => p.categorySlug === filter);
-    grid.innerHTML = filtered.map(p => buildProductCard(p)).join('');
-    if (filtered.length === 0) {
-        grid.innerHTML = '<p style="grid-column:1/-1;text-align:center;color:var(--gray-500);padding:60px 0;">No products found in this category.</p>';
-    }
+    renderProductList(filtered, 'No products found in this category.');
 }
 
 /* ===== Product detail page ===== */
