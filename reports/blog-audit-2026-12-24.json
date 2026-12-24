@@ -1,0 +1,3829 @@
+{
+  "summary": {
+    "audit_date": "2026-12-24",
+    "total_posts": 31,
+    "average_score": 77.8,
+    "buckets": {
+      "90+ Excellent": 2,
+      "70-89 Good": 29,
+      "50-69 Needs Work": 0,
+      "<50 Poor": 0
+    },
+    "orphan_editorial": 0,
+    "dead_end": 0,
+    "not_in_sitemap": 0,
+    "cannibalization_pairs": 6,
+    "stale_high": 6,
+    "site_checks": {
+      "robots_allows": true,
+      "llms_txt": true,
+      "sitemap_urls": 138,
+      "blog_index_present": true
+    },
+    "analyzer_note": "cb-blog-audit bundled analyze_blog.py absent; equivalent mechanical analyzer implemented against quality-scoring.md 100-pt rubric."
+  },
+  "results": [
+    {
+      "file": "blog/solar-street-light-winter-cold-weather-guide-2026.html",
+      "slug": "solar-street-light-winter-cold-weather-guide-2026.html",
+      "url": "https://minglulighting.com/blog/solar-street-light-winter-cold-weather-guide-2026.html",
+      "score": 95,
+      "rating": "Excellent",
+      "categories": {
+        "content": 25,
+        "seo": 25,
+        "eeat": 15,
+        "technical": 15,
+        "ai_citation": 15
+      },
+      "maxima": {
+        "content": 30,
+        "seo": 25,
+        "eeat": 15,
+        "technical": 15,
+        "ai_citation": 15
+      },
+      "issues": [],
+      "facts": {
+        "title": "Winter Solar Street Lights: Battery & Panel Guide | Minglu",
+        "title_length": 58,
+        "description": "Design solar street lights for winter: LiFePO4 charging limits, sub-zero capacity derating, snow-shedding tilt, MPPT checks and a worked autonomy example.",
+        "description_length": 154,
+        "h1": [
+          "Solar Street Lights in Winter: Battery, Panel and Autonomy Design Guide"
+        ],
+        "h2": [
+          "1. What Winter Actually Changes for a Solar Street Light",
+          "2. Why LiFePO4 Charging Below 0°C Is the Hard Limit",
+          "3. Derating Usable Capacity for Cold Nights",
+          "4. Panel Tilt, Snow Shedding and Short Winter Days",
+          "5. Worked Example: 60 W LED Light at 45°N in January",
+          "6. Cold-Climate Specification Checklist for Tenders",
+          "7. Commissioning and Winter Maintenance",
+          "8. Frequently Asked Questions",
+          "9. Data Sources",
+          "10. Conclusion"
+        ],
+        "h3_count": 9,
+        "heading_skips": 0,
+        "word_count": 2331,
+        "flesch": 38.8,
+        "avg_paragraph_words": 55.8,
+        "tables": 4,
+        "thead_tables": 4,
+        "quick_answer": true,
+        "faq": true,
+        "cta": true,
+        "source_section": true,
+        "self_mentions": 2,
+        "internal_body_links": 9,
+        "body_link_targets": [
+          "https://minglulighting.com/blog/how-to-calculate-solar-street-light-battery-panel-size.html",
+          "https://minglulighting.com/blog/future-of-solar-municipal-lighting-2026.html",
+          "https://minglulighting.com/blog/solar-street-light-battery-life-replacement-guide-2026.html",
+          "https://minglulighting.com/blog/solar-street-light-pole-foundation-guide-2026.html",
+          "https://minglulighting.com/blog/solar-street-light-ip-ik-rating-guide-2026.html",
+          "https://minglulighting.com/blog/solar-street-light-installation-guide.html",
+          "https://minglulighting.com/category/solar-street-light.html",
+          "https://minglulighting.com/contact.html",
+          "https://minglulighting.com/contact.html"
+        ],
+        "external_links": [
+          "https://docs.nlr.gov/docs/fy17osti/68705.pdf",
+          "https://sciencedirect.com/science/article/pii/S0017931020335511",
+          "https://sciencedirect.com/science/article/pii/S0378775313020387",
+          "https://sciencedirect.com/science/article/pii/S2352152X18303694",
+          "https://sciencedirect.com/science/article/pii/S2352152X26041241"
+        ],
+        "schema_types": [
+          "Answer",
+          "Article",
+          "BreadcrumbList",
+          "FAQPage",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "Person",
+          "Question"
+        ],
+        "date_published": "2026-12-24",
+        "date_modified": "2026-12-24",
+        "images": 2,
+        "img_no_alt": 0,
+        "img_no_dim": 0,
+        "img_non_webp": 0,
+        "first_image_lazy": false,
+        "tokens": [
+          "autonomy",
+          "battery",
+          "capacity",
+          "charging",
+          "checks",
+          "derating",
+          "design",
+          "example",
+          "lifepo4",
+          "lights",
+          "limits",
+          "minglu",
+          "mppt",
+          "panel",
+          "shedding",
+          "snow",
+          "solar",
+          "street",
+          "sub",
+          "tilt",
+          "winter",
+          "worked",
+          "zero"
+        ]
+      },
+      "link_graph": {
+        "inbound_total": 2,
+        "inbound_from_blog_index": true,
+        "inbound_editorial": 1,
+        "outbound_total": 2,
+        "in_sitemap": true,
+        "canonical_self": true
+      },
+      "freshness": {
+        "last_updated": "2026-12-24",
+        "days_stale": 0,
+        "priority": "Low",
+        "effort": "Light"
+      }
+    },
+    {
+      "file": "blog/solar-street-light-battery-life-replacement-guide-2026.html",
+      "slug": "solar-street-light-battery-life-replacement-guide-2026.html",
+      "url": "https://minglulighting.com/blog/solar-street-light-battery-life-replacement-guide-2026.html",
+      "score": 92,
+      "rating": "Excellent",
+      "categories": {
+        "content": 25,
+        "seo": 23,
+        "eeat": 15,
+        "technical": 14,
+        "ai_citation": 15
+      },
+      "maxima": {
+        "content": 30,
+        "seo": 25,
+        "eeat": 15,
+        "technical": 15,
+        "ai_citation": 15
+      },
+      "issues": [
+        "schema-no-person"
+      ],
+      "facts": {
+        "title": "Solar Street Light Battery Life & Replacement | Minglu",
+        "title_length": 54,
+        "description": "Solar street light battery life explained: LiFePO4 vs lead-acid, seven replacement warning signs, a 10-year cost model and UN 38.3 shipping documents.",
+        "description_length": 150,
+        "h1": [
+          "Solar Street Light Battery Life and Replacement Guide: LiFePO4 vs Lead-Acid, Warning Signs and 10-Year Cost"
+        ],
+        "h2": [
+          "1. How Long Does a Solar Street Light Battery Actually Last?",
+          "2. What Actually Shortens Battery Life in the Field",
+          "3. LiFePO4 vs Lead-Acid: The 10-Year Cost Logic",
+          "4. Seven Warning Signs That a Battery Needs Replacement",
+          "5. Replacement Workflow for B2B Fleets",
+          "6. How to Specify the Battery Before You Buy",
+          "Frequently Asked Questions",
+          "Data Sources",
+          "Conclusion"
+        ],
+        "h3_count": 8,
+        "heading_skips": 0,
+        "word_count": 2971,
+        "flesch": 40.8,
+        "avg_paragraph_words": 59.1,
+        "tables": 3,
+        "thead_tables": 3,
+        "quick_answer": true,
+        "faq": true,
+        "cta": true,
+        "source_section": true,
+        "self_mentions": 1,
+        "internal_body_links": 11,
+        "body_link_targets": [
+          "https://minglulighting.com/blog/how-to-calculate-solar-street-light-battery-panel-size.html",
+          "https://minglulighting.com/blog/all-in-one-vs-split-solar-street-light-2026.html",
+          "https://minglulighting.com/blog/solar-vs-grid-street-light-5-year-tco.html",
+          "https://minglulighting.com/blog/how-to-calculate-solar-street-light-battery-panel-size.html",
+          "https://minglulighting.com/blog/solar-street-light-ip-ik-rating-guide-2026.html",
+          "https://minglulighting.com/blog/solar-street-light-wholesale-import-guide-2026.html",
+          "https://minglulighting.com/blog/how-to-calculate-solar-street-light-battery-panel-size.html",
+          "https://minglulighting.com/blog/solar-street-light-installation-guide.html",
+          "https://minglulighting.com/category/solar-street-light.html",
+          "https://minglulighting.com/products.html",
+          "https://minglulighting.com/contact.html"
+        ],
+        "external_links": [
+          "https://dgsmartec.com/why-choose-a-12-8v-30ah-lithium-iron-phosphate-battery-as-the-core-power-source-for-solar-street-lights",
+          "https://sandia.gov/ess-ssl/wp-content/uploads/2021/03/ESHB-Ch3_Lithium-Batteries_Preger.pdf",
+          "https://sandia.gov/research/publications/details/degradation-of-commercial-lithium-ion-cells-as-a-function-of-chemistry-and-2020-01-09",
+          "https://unece.org/DAM/trans/doc/2018/dgac10c3/UN-SCETDG-53-INF38e.pdf",
+          "https://www.energy.gov/cmei/2022-grid-energy-storage-technology-cost-and-performance-assessment",
+          "https://www.lifepo4-lithiumbatteries.com/sale-54876035-ecolite-25-6v-42ah-solar-street-light-lifepo4-battery-ip65-high-durability-fast-charging-for-outdoor.html",
+          "https://www.nlr.gov/docs/fy26osti/99880.pdf",
+          "https://www.osti.gov/pages/biblio/1421782"
+        ],
+        "schema_types": [
+          "Answer",
+          "Article",
+          "BreadcrumbList",
+          "FAQPage",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "Question"
+        ],
+        "date_published": "2026-12-23",
+        "date_modified": "2026-12-23",
+        "images": 2,
+        "img_no_alt": 0,
+        "img_no_dim": 0,
+        "img_non_webp": 0,
+        "first_image_lazy": false,
+        "tokens": [
+          "acid",
+          "battery",
+          "cost",
+          "documents",
+          "explained",
+          "lead",
+          "life",
+          "lifepo4",
+          "light",
+          "minglu",
+          "model",
+          "replacement",
+          "seven",
+          "shipping",
+          "signs",
+          "solar",
+          "street",
+          "warning",
+          "year"
+        ]
+      },
+      "link_graph": {
+        "inbound_total": 4,
+        "inbound_from_blog_index": true,
+        "inbound_editorial": 2,
+        "outbound_total": 4,
+        "in_sitemap": true,
+        "canonical_self": true
+      },
+      "freshness": {
+        "last_updated": "2026-12-23",
+        "days_stale": 1,
+        "priority": "Low",
+        "effort": "Light"
+      }
+    },
+    {
+      "file": "blog/solar-street-light-wholesale-import-guide-2026.html",
+      "slug": "solar-street-light-wholesale-import-guide-2026.html",
+      "url": "https://minglulighting.com/blog/solar-street-light-wholesale-import-guide-2026.html",
+      "score": 89,
+      "rating": "Good",
+      "categories": {
+        "content": 23,
+        "seo": 25,
+        "eeat": 15,
+        "technical": 14,
+        "ai_citation": 12
+      },
+      "maxima": {
+        "content": 30,
+        "seo": 25,
+        "eeat": 15,
+        "technical": 15,
+        "ai_citation": 15
+      },
+      "issues": [
+        "schema-no-person"
+      ],
+      "facts": {
+        "title": "Wholesale Solar Street Lights: China Import Guide | Minglu",
+        "title_length": 58,
+        "description": "A B2B guide to wholesale solar street lights from China: MOQ tiers, certifications, Incoterms, container loading, landed cost and supplier checks.",
+        "description_length": 146,
+        "h1": [
+          "Wholesale Solar Street Lights: A B2B Import Guide from China for 2026"
+        ],
+        "h2": [
+          "1. What Wholesale Actually Means in This Market",
+          "2. Verify Documents, Not Certificate Logos",
+          "3. Insist on Component Transparency",
+          "4. Incoterms Decide Who Owns the Risk",
+          "5. Container Loading Changes Your Real Cost",
+          "6. A Worked Landed Cost Example",
+          "7. Battery Shipping Documents Cause Real Delays",
+          "8. Payment Structure and Risk Control",
+          "9. Quality Control Before Shipment",
+          "10. Five Mistakes That Cost Buyers Money",
+          "11. A Procurement Checklist You Can Reuse",
+          "Data Sources",
+          "Conclusion"
+        ],
+        "h3_count": 4,
+        "heading_skips": 0,
+        "word_count": 1952,
+        "flesch": 44.5,
+        "avg_paragraph_words": 50.7,
+        "tables": 3,
+        "thead_tables": 3,
+        "quick_answer": false,
+        "faq": false,
+        "cta": true,
+        "source_section": true,
+        "self_mentions": 1,
+        "internal_body_links": 4,
+        "body_link_targets": [
+          "https://minglulighting.com/blog/solar-street-light-price-guide-2026.html",
+          "https://minglulighting.com/blog/top-solar-street-light-manufacturers-china-2026.html",
+          "https://minglulighting.com/category/solar-street-light.html",
+          "https://minglulighting.com/products.html"
+        ],
+        "external_links": [
+          "https://iccwbo.org/incoterms_faq/",
+          "https://mclsolar.com/what-are-the-ce-certification-requirements-for-solar-street-lights",
+          "https://www.inluxsolar.com?p=29029/",
+          "https://www.suntisolar.com/news/suntisolar-ships-100w-all-in-one-solar-street-85631963.html"
+        ],
+        "schema_types": [
+          "Article",
+          "BreadcrumbList",
+          "ImageObject",
+          "ListItem",
+          "Organization"
+        ],
+        "date_published": "2026-12-08",
+        "date_modified": "2026-12-08",
+        "images": 2,
+        "img_no_alt": 0,
+        "img_no_dim": 0,
+        "img_non_webp": 0,
+        "first_image_lazy": false,
+        "tokens": [
+          "b2b",
+          "certifications",
+          "checks",
+          "china",
+          "container",
+          "cost",
+          "import",
+          "incoterms",
+          "landed",
+          "lights",
+          "loading",
+          "minglu",
+          "moq",
+          "solar",
+          "street",
+          "supplier",
+          "tiers",
+          "wholesale"
+        ]
+      },
+      "link_graph": {
+        "inbound_total": 4,
+        "inbound_from_blog_index": true,
+        "inbound_editorial": 2,
+        "outbound_total": 4,
+        "in_sitemap": true,
+        "canonical_self": true
+      },
+      "freshness": {
+        "last_updated": "2026-12-08",
+        "days_stale": 16,
+        "priority": "Low",
+        "effort": "Light"
+      }
+    },
+    {
+      "file": "blog/solar-flood-light-battery-autonomy-guide-2026.html",
+      "slug": "solar-flood-light-battery-autonomy-guide-2026.html",
+      "url": "https://minglulighting.com/blog/solar-flood-light-battery-autonomy-guide-2026.html",
+      "score": 85,
+      "rating": "Good",
+      "categories": {
+        "content": 25,
+        "seo": 23,
+        "eeat": 11,
+        "technical": 14,
+        "ai_citation": 12
+      },
+      "maxima": {
+        "content": 30,
+        "seo": 25,
+        "eeat": 15,
+        "technical": 15,
+        "ai_citation": 15
+      },
+      "issues": [
+        "schema-no-person"
+      ],
+      "facts": {
+        "title": "Solar Flood Light Battery and Autonomy Guide | Minglu",
+        "title_length": 53,
+        "description": "Size solar flood light battery capacity, panel watts and autonomy days with worked formulas, planning tables and a B2B procurement checklist for 2026.",
+        "description_length": 150,
+        "h1": [
+          "Solar Flood Light Battery and Autonomy Guide: Sizing Runtime for Commercial Projects in 2026"
+        ],
+        "h2": [
+          "1. The Three Inputs That Set Runtime",
+          "2. Convert Watts and Hours into Nightly Watt-Hours",
+          "3. Size the Battery from the Night, Not the Panel",
+          "4. Size the Panel Against the Worst Month",
+          "5. Battery Chemistry and Temperature Behaviour",
+          "6. What Cloudy-Day Autonomy Really Costs",
+          "7. How to Read a Supplier Specification Sheet",
+          "8. Five Sizing Mistakes That Cause Midnight Switch-Off",
+          "9. Worked Example: Warehouse Perimeter Upgrade",
+          "10. Procurement Checklist Before You Sign",
+          "Data Sources",
+          "Conclusion"
+        ],
+        "h3_count": 4,
+        "heading_skips": 0,
+        "word_count": 2060,
+        "flesch": 52.0,
+        "avg_paragraph_words": 40.4,
+        "tables": 6,
+        "thead_tables": 6,
+        "quick_answer": false,
+        "faq": false,
+        "cta": true,
+        "source_section": true,
+        "self_mentions": 2,
+        "internal_body_links": 7,
+        "body_link_targets": [
+          "https://minglulighting.com/category/solar-flood-light.html",
+          "https://minglulighting.com/blog/solar-flood-light-buying-guide-2026.html",
+          "https://minglulighting.com/products.html",
+          "https://minglulighting.com/blog/how-to-calculate-solar-street-light-battery-panel-size.html",
+          "https://minglulighting.com/blog/led-flood-light-vs-solar-flood-light.html",
+          "https://minglulighting.com/category/solar-flood-light.html",
+          "https://minglulighting.com/contact.html"
+        ],
+        "external_links": [],
+        "schema_types": [
+          "Article",
+          "BreadcrumbList",
+          "ImageObject",
+          "ListItem",
+          "Organization"
+        ],
+        "date_published": "2026-12-15",
+        "date_modified": "2026-12-15",
+        "images": 2,
+        "img_no_alt": 0,
+        "img_no_dim": 0,
+        "img_non_webp": 0,
+        "first_image_lazy": false,
+        "tokens": [
+          "autonomy",
+          "b2b",
+          "battery",
+          "capacity",
+          "checklist",
+          "commercial",
+          "days",
+          "flood",
+          "formulas",
+          "light",
+          "minglu",
+          "panel",
+          "planning",
+          "procurement",
+          "projects",
+          "runtime",
+          "size",
+          "sizing",
+          "solar",
+          "tables",
+          "watts",
+          "worked"
+        ]
+      },
+      "link_graph": {
+        "inbound_total": 2,
+        "inbound_from_blog_index": true,
+        "inbound_editorial": 1,
+        "outbound_total": 2,
+        "in_sitemap": true,
+        "canonical_self": true
+      },
+      "freshness": {
+        "last_updated": "2026-12-15",
+        "days_stale": 9,
+        "priority": "Low",
+        "effort": "Light"
+      }
+    },
+    {
+      "file": "blog/solar-street-light-pole-foundation-guide-2026.html",
+      "slug": "solar-street-light-pole-foundation-guide-2026.html",
+      "url": "https://minglulighting.com/blog/solar-street-light-pole-foundation-guide-2026.html",
+      "score": 84,
+      "rating": "Good",
+      "categories": {
+        "content": 25,
+        "seo": 23,
+        "eeat": 11,
+        "technical": 14,
+        "ai_citation": 11
+      },
+      "maxima": {
+        "content": 30,
+        "seo": 25,
+        "eeat": 15,
+        "technical": 15,
+        "ai_citation": 15
+      },
+      "issues": [
+        "schema-no-person"
+      ],
+      "facts": {
+        "title": "Solar Street Light Pole & Foundation Guide | Minglu",
+        "title_length": 51,
+        "description": "Choose solar street light pole height, shaft specs, wind load and concrete foundations with planning tables and a B2B installed cost breakdown for 2026.",
+        "description_length": 152,
+        "h1": [
+          "Solar Street Light Pole and Foundation Guide: Mast Height, Wind Load and Installed Cost in 2026"
+        ],
+        "h2": [
+          "1. Why the Pole Drives Both Performance and Budget",
+          "2. Match Pole Height to Road Width and Spacing",
+          "3. Shaft, Base Plate and Galvanising Specifications",
+          "4. Wind Load: The Critical Solar Pole Calculation",
+          "5. Foundation, Anchor Bolts and Battery Placement",
+          "6. What a Solar Street Light With Pole Price Contains",
+          "7. Worked Example: 50-Pole Municipal Road Budget",
+          "8. Five Specification Mistakes That Inflate Lifecycle Cost",
+          "9. Tender Checklist for Pole and Foundation Supply",
+          "Data Sources",
+          "Conclusion"
+        ],
+        "h3_count": 4,
+        "heading_skips": 0,
+        "word_count": 2089,
+        "flesch": 52.8,
+        "avg_paragraph_words": 49.6,
+        "tables": 6,
+        "thead_tables": 6,
+        "quick_answer": false,
+        "faq": false,
+        "cta": true,
+        "source_section": true,
+        "self_mentions": 3,
+        "internal_body_links": 9,
+        "body_link_targets": [
+          "https://minglulighting.com/category/solar-street-light.html",
+          "https://minglulighting.com/category/solar-street-light.html",
+          "https://minglulighting.com/blog/solar-street-light-installation-guide.html",
+          "https://minglulighting.com/blog/all-in-one-vs-split-solar-street-light-2026.html",
+          "https://minglulighting.com/blog/solar-vs-grid-street-light-5-year-tco.html",
+          "https://minglulighting.com/blog/solar-street-light-price-guide-2026.html",
+          "https://minglulighting.com/products.html",
+          "https://minglulighting.com/contact.html",
+          "https://minglulighting.com/blog/solar-street-light-ip-ik-rating-guide-2026.html"
+        ],
+        "external_links": [],
+        "schema_types": [
+          "Article",
+          "BreadcrumbList",
+          "ImageObject",
+          "ListItem",
+          "Organization"
+        ],
+        "date_published": "2026-12-22",
+        "date_modified": "2026-12-22",
+        "images": 2,
+        "img_no_alt": 0,
+        "img_no_dim": 0,
+        "img_non_webp": 0,
+        "first_image_lazy": false,
+        "tokens": [
+          "b2b",
+          "breakdown",
+          "choose",
+          "concrete",
+          "cost",
+          "foundation",
+          "foundations",
+          "height",
+          "installed",
+          "light",
+          "load",
+          "mast",
+          "minglu",
+          "planning",
+          "pole",
+          "shaft",
+          "solar",
+          "specs",
+          "street",
+          "tables",
+          "wind"
+        ]
+      },
+      "link_graph": {
+        "inbound_total": 4,
+        "inbound_from_blog_index": true,
+        "inbound_editorial": 2,
+        "outbound_total": 4,
+        "in_sitemap": true,
+        "canonical_self": true
+      },
+      "freshness": {
+        "last_updated": "2026-12-22",
+        "days_stale": 2,
+        "priority": "Low",
+        "effort": "Light"
+      }
+    },
+    {
+      "file": "blog/led-high-bay-light-spacing-guide-2026.html",
+      "slug": "led-high-bay-light-spacing-guide-2026.html",
+      "url": "https://minglulighting.com/blog/led-high-bay-light-spacing-guide-2026.html",
+      "score": 83,
+      "rating": "Good",
+      "categories": {
+        "content": 27,
+        "seo": 23,
+        "eeat": 8,
+        "technical": 14,
+        "ai_citation": 11
+      },
+      "maxima": {
+        "content": 30,
+        "seo": 25,
+        "eeat": 15,
+        "technical": 15,
+        "ai_citation": 15
+      },
+      "issues": [
+        "no-data-sources",
+        "schema-no-person"
+      ],
+      "facts": {
+        "title": "How Many High Bay Lights Do I Need? | Minglu",
+        "title_length": 44,
+        "description": "Calculate how many high bay lights a warehouse needs with the lumen method, S/MH spacing rules and a worked example for 9 m ceilings.",
+        "description_length": 133,
+        "h1": [
+          "LED High Bay Light Spacing Guide: How Many Fixtures Do You Need?"
+        ],
+        "h2": [
+          "How Many High Bay Lights Do I Need?",
+          "1. Start With the Task, Not the Wattage",
+          "2. Fix Mounting Height and the Work Plane First",
+          "3. Apply the Spacing to Mounting Height Rule",
+          "4. Cross-Check the Count With the Lumen Method",
+          "5. Open Floor and Racked Aisles Need Different Grids",
+          "6. Controls Change the Operating Cost",
+          "7. Six Mistakes That Inflate Cost or Leave Dark Aisles",
+          "8. A Tender Checklist for High Bay Layouts",
+          "Conclusion"
+        ],
+        "h3_count": 4,
+        "heading_skips": 0,
+        "word_count": 1949,
+        "flesch": 59.5,
+        "avg_paragraph_words": 58.3,
+        "tables": 3,
+        "thead_tables": 3,
+        "quick_answer": true,
+        "faq": false,
+        "cta": true,
+        "source_section": false,
+        "self_mentions": 1,
+        "internal_body_links": 5,
+        "body_link_targets": [
+          "https://minglulighting.com/blog/led-high-bay-light-buying-guide-2026.html",
+          "https://minglulighting.com/blog/ufo-vs-linear-led-high-bay-light-2026.html",
+          "https://minglulighting.com/blog/ufo-vs-linear-led-high-bay-light-2026.html",
+          "https://minglulighting.com/products.html",
+          "https://minglulighting.com/contact.html"
+        ],
+        "external_links": [],
+        "schema_types": [
+          "Answer",
+          "Article",
+          "BreadcrumbList",
+          "FAQPage",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "Question"
+        ],
+        "date_published": "2026-11-24",
+        "date_modified": "2026-11-24",
+        "images": 3,
+        "img_no_alt": 0,
+        "img_no_dim": 0,
+        "img_non_webp": 0,
+        "first_image_lazy": false,
+        "tokens": [
+          "bay",
+          "calculate",
+          "ceilings",
+          "example",
+          "fixtures",
+          "high",
+          "led",
+          "light",
+          "lights",
+          "lumen",
+          "many",
+          "method",
+          "minglu",
+          "need",
+          "needs",
+          "rules",
+          "spacing",
+          "warehouse",
+          "worked"
+        ]
+      },
+      "link_graph": {
+        "inbound_total": 2,
+        "inbound_from_blog_index": true,
+        "inbound_editorial": 1,
+        "outbound_total": 2,
+        "in_sitemap": true,
+        "canonical_self": true
+      },
+      "freshness": {
+        "last_updated": "2026-11-24",
+        "days_stale": 30,
+        "priority": "Low",
+        "effort": "Light"
+      }
+    },
+    {
+      "file": "blog/solar-garden-light-spacing-guide-2026.html",
+      "slug": "solar-garden-light-spacing-guide-2026.html",
+      "url": "https://minglulighting.com/blog/solar-garden-light-spacing-guide-2026.html",
+      "score": 83,
+      "rating": "Good",
+      "categories": {
+        "content": 27,
+        "seo": 23,
+        "eeat": 8,
+        "technical": 14,
+        "ai_citation": 11
+      },
+      "maxima": {
+        "content": 30,
+        "seo": 25,
+        "eeat": 15,
+        "technical": 15,
+        "ai_citation": 15
+      },
+      "issues": [
+        "no-data-sources",
+        "schema-no-person"
+      ],
+      "facts": {
+        "title": "Solar Pathway and Garden Light Spacing Guide | Minglu",
+        "title_length": 53,
+        "description": "How far apart should solar pathway lights be? Get spacing by fixture type, a fixture-count formula and a tender checklist for garden paths.",
+        "description_length": 139,
+        "h1": [
+          "Solar Pathway and Garden Light Spacing Guide: Layout and Coverage 2026"
+        ],
+        "h2": [
+          "How Far Apart Should Solar Pathway Lights Be?",
+          "1. Spacing Is a Safety Decision, Not Just a Visual One",
+          "2. The Three Numbers Behind Every Layout",
+          "3. Continuous Illumination vs Pools of Light",
+          "4. Recommended Spacing by Fixture Type",
+          "5. A Spacing Formula You Can Use on Any Path",
+          "6. Matching the Pattern to the Zone",
+          "7. Solar-Specific Constraints That Change the Answer",
+          "8. Five Spacing Mistakes to Avoid",
+          "9. A Spec Checklist for Tender Documents",
+          "Conclusion"
+        ],
+        "h3_count": 4,
+        "heading_skips": 0,
+        "word_count": 1879,
+        "flesch": 57.6,
+        "avg_paragraph_words": 44.0,
+        "tables": 3,
+        "thead_tables": 3,
+        "quick_answer": true,
+        "faq": false,
+        "cta": true,
+        "source_section": false,
+        "self_mentions": 2,
+        "internal_body_links": 5,
+        "body_link_targets": [
+          "https://minglulighting.com/category/solar-yard-light.html",
+          "https://minglulighting.com/blog/commercial-solar-garden-light-buyers-guide.html",
+          "https://minglulighting.com/blog/all-in-one-vs-split-solar-street-light-2026.html",
+          "https://minglulighting.com/blog/solar-garden-lights-vs-low-voltage-landscape-lighting-2026.html",
+          "https://minglulighting.com/products.html"
+        ],
+        "external_links": [],
+        "schema_types": [
+          "Answer",
+          "Article",
+          "BreadcrumbList",
+          "FAQPage",
+          "ImageObject",
+          "ListItem",
+          "Organization",
+          "Question"
+        ],
+        "date_published": "2026-11-17",
+        "date_modified": "2026-11-17",
+        "images": 3,
+        "img_no_alt": 0,
+        "img_no_dim": 0,
+        "img_non_webp": 0,
+        "first_image_lazy": false,
+        "tokens": [
+          "apart",
+          "checklist",
+          "count",
+          "coverage",
+          "far",
+          "fixture",
+          "formula",
+          "garden",
+          "get",
+          "layout",
+          "light",
+          "lights",
+          "minglu",
+          "paths",
+          "pathway",
+          "should",
+          "solar",
+          "spacing",
+          "tender",
+          "type"
+        ]
+      },
+      "link_graph": {
+        "inbound_total": 3,
+        "inbound_from_blog_index": true,
+        "inbound_editorial": 1,
+        "outbound_total": 3,
+        "in_sitemap": true,
+        "canonical_self": true
+      },
+      "freshness": {
+        "last_updated": "2026-11-17",
+        "days_stale": 37,
+        "priority": "Low",
+        "effort": "Light"
+      }
+    },
+    {
+      "file": "blog/led-flood-light-beam-angle-guide.html",
+      "slug": "led-flood-light-beam-angle-guide.html",
+      "url": "https://minglulighting.com/blog/led-flood-light-beam-angle-guide.html",
+      "score": 81,
+      "rating": "Good",
+      "categories": {
+        "content": 26,
+        "seo": 23,
+        "eeat": 8,
+        "technical": 14,
+        "ai_citation": 10
+      },
+      "maxima": {
+        "content": 30,
+        "seo": 25,
+        "eeat": 15,
+        "technical": 15,
+        "ai_citation": 15
+      },
+      "issues": [
+        "no-data-sources",
+        "schema-no-person"
+      ],
+      "facts": {
+        "title": "LED Flood Light Beam Angle Guide | Minglu",
+        "title_length": 41,
+        "description": "How LED flood light beam angle controls spread and throw distance. Coverage tables by mounting height, application matching, and a commercial tender spec",
+        "description_length": 153,
+        "h1": [
+          "LED Flood Light Beam Angle Guide: Choosing the Right Spread and Throw Distance for 2026"
+        ],
+        "h2": [
+          "1. What Beam Angle Actually Means",
+          "2. NEMA Beam Angle Classification",
+          "3. Throw Distance and Coverage Area",
+          "4. Matching Beam Angle to Application",
+          "5. Mounting Height, Spacing, and Overlap",
+          "6. Narrow vs Wide: When Each Wins",
+          "7. Common Specification Mistakes",
+          "8. Procurement and Tender Checklist",
+          "Conclusion"
+        ],
+        "h3_count": 4,
+        "heading_skips": 0,
+        "word_count": 1536,
+        "flesch": 59.3,
+        "avg_paragraph_words": 43.5,
+        "tables": 3,
+        "thead_tables": 3,
+        "quick_answer": false,
+        "faq": false,
+        "cta": true,
+        "source_section": false,
+        "self_mentions": 2,
+        "internal_body_links": 4,
+        "body_link_targets": [
+          "https://minglulighting.com/blog/led-flood-light-buying-guide-2026.html",
+          "https://minglulighting.com/blog/led-flood-light-retrofit-halogen-metal-halide-2026.html",
+          "https://minglulighting.com/category/led-flood-light.html",
+          "https://minglulighting.com/products.html"
+        ],
+        "external_links": [],
+        "schema_types": [
+          "Article",
+          "BreadcrumbList",
+          "ImageObject",
+          "ListItem",
+          "Organization"
+        ],
+        "date_published": "2026-11-03",
+        "date_modified": "2026-11-03",
+        "images": 2,
+        "img_no_alt": 0,
+        "img_no_dim": 0,
+        "img_non_webp": 0,
+        "first_image_lazy": false,
+        "tokens": [
+          "angle",
+          "application",
+          "beam",
+          "choosing",
+          "commercial",
+          "controls",
+          "coverage",
+          "distance",
+          "flood",
+          "height",
+          "led",
+          "light",
+          "matching",
+          "minglu",
+          "mounting",
+          "right",
+          "spec",
+          "spread",
+          "tables",
+          "tender",
+          "throw"
+        ]
+      },
+      "link_graph": {
+        "inbound_total": 2,
+        "inbound_from_blog_index": true,
+        "inbound_editorial": 1,
+        "outbound_total": 2,
+        "in_sitemap": true,
+        "canonical_self": true
+      },
+      "freshness": {
+        "last_updated": "2026-11-03",
+        "days_stale": 51,
+        "priority": "Low",
+        "effort": "Light"
+      }
+    },
+    {
+      "file": "blog/led-street-light-retrofit-hps-metal-halide-2026.html",
+      "slug": "led-street-light-retrofit-hps-metal-halide-2026.html",
+      "url": "https://minglulighting.com/blog/led-street-light-retrofit-hps-metal-halide-2026.html",
+      "score": 80,
+      "rating": "Good",
+      "categories": {
+        "content": 25,
+        "seo": 23,
+        "eeat": 8,
+        "technical": 14,
+        "ai_citation": 10
+      },
+      "maxima": {
+        "content": 30,
+        "seo": 25,
+        "eeat": 15,
+        "technical": 15,
+        "ai_citation": 15
+      },
+      "issues": [
+        "no-data-sources",
+        "schema-no-person"
+      ],
+      "facts": {
+        "title": "LED Street Light Retrofit Guide | Minglu",
+        "title_length": 40,
+        "description": "A data-driven LED street light retrofit guide for municipalities and contractors: HPS vs LED performance, energy savings, payback math, specs, and a phased",
+        "description_length": 155,
+        "h1": [
+          "LED Street Light Retrofit Guide: Replacing HPS & Metal Halide in 2026"
+        ],
+        "h2": [
+          "1. Why Retrofitting Is Accelerating in 2026",
+          "2. HPS / Metal Halide vs LED: The Performance Gap",
+          "3. Energy Savings: The Core Business Case",
+          "4. Calculating Your Retrofit Payback Period",
+          "5. Retrofit Approaches: Relamp the Arm or Replace the Luminaire",
+          "6. Specifications B2B Buyers Should Put in the Tender",
+          "7. Common Retrofit Mistakes to Avoid",
+          "8. A Phased Rollout Plan for Municipalities",
+          "Conclusion"
+        ],
+        "h3_count": 4,
+        "heading_skips": 0,
+        "word_count": 1515,
+        "flesch": 53.2,
+        "avg_paragraph_words": 35.1,
+        "tables": 2,
+        "thead_tables": 2,
+        "quick_answer": false,
+        "faq": false,
+        "cta": true,
+        "source_section": false,
+        "self_mentions": 1,
+        "internal_body_links": 4,
+        "body_link_targets": [
+          "https://minglulighting.com/category/led-street-light.html",
+          "https://minglulighting.com/products.html",
+          "https://minglulighting.com/category/solar-street-light.html",
+          "https://minglulighting.com/blog/led-street-light-wattage-guide.html"
+        ],
+        "external_links": [],
+        "schema_types": [
+          "Article",
+          "BreadcrumbList",
+          "ImageObject",
+          "ListItem",
+          "Organization"
+        ],
+        "date_published": "2026-09-22",
+        "date_modified": "2026-09-22",
+        "images": 2,
+        "img_no_alt": 0,
+        "img_no_dim": 0,
+        "img_non_webp": 0,
+        "first_image_lazy": false,
+        "tokens": [
+          "contractors",
+          "data",
+          "driven",
+          "energy",
+          "halide",
+          "hps",
+          "led",
+          "light",
+          "math",
+          "metal",
+          "minglu",
+          "municipalities",
+          "payback",
+          "performance",
+          "phased",
+          "replacing",
+          "retrofit",
+          "savings",
+          "specs",
+          "street"
+        ]
+      },
+      "link_graph": {
+        "inbound_total": 3,
+        "inbound_from_blog_index": true,
+        "inbound_editorial": 2,
+        "outbound_total": 3,
+        "in_sitemap": true,
+        "canonical_self": true
+      },
+      "freshness": {
+        "last_updated": "2026-09-22",
+        "days_stale": 93,
+        "priority": "Low",
+        "effort": "Light"
+      }
+    },
+    {
+      "file": "blog/ufo-vs-linear-led-high-bay-light-2026.html",
+      "slug": "ufo-vs-linear-led-high-bay-light-2026.html",
+      "url": "https://minglulighting.com/blog/ufo-vs-linear-led-high-bay-light-2026.html",
+      "score": 80,
+      "rating": "Good",
+      "categories": {
+        "content": 25,
+        "seo": 23,
+        "eeat": 8,
+        "technical": 14,
+        "ai_citation": 10
+      },
+      "maxima": {
+        "content": 30,
+        "seo": 25,
+        "eeat": 15,
+        "technical": 15,
+        "ai_citation": 15
+      },
+      "issues": [
+        "no-data-sources",
+        "schema-no-person"
+      ],
+      "facts": {
+        "title": "UFO vs Linear LED High Bay Lights | Minglu",
+        "title_length": 42,
+        "description": "UFO vs linear LED high bay lights: a B2B comparison of light distribution, efficiency, installation, and cost for warehouses, factories, and gyms in 2026.",
+        "description_length": 154,
+        "h1": [
+          "UFO vs Linear LED High Bay Light: Choosing the Right Fixture for Your Warehouse in 2026"
+        ],
+        "h2": [
+          "1. What Is a High Bay Light, and Why Form Factor Matters",
+          "2. UFO LED High Bay Lights — Design and Strengths",
+          "3. Linear LED High Bay Lights — Design and Strengths",
+          "4. Head-to-Head Comparison",
+          "5. Light Distribution and Ceiling Height — the Deciding Factor",
+          "6. Energy Efficiency and Lifetime Costs",
+          "7. Installation, Maintenance, and Smart Controls",
+          "8. How to Specify for Your Project",
+          "9. Common Mistakes to Avoid",
+          "Conclusion"
+        ],
+        "h3_count": 4,
+        "heading_skips": 0,
+        "word_count": 1439,
+        "flesch": 52.3,
+        "avg_paragraph_words": 34.3,
+        "tables": 4,
+        "thead_tables": 4,
+        "quick_answer": false,
+        "faq": false,
+        "cta": true,
+        "source_section": false,
+        "self_mentions": 2,
+        "internal_body_links": 4,
+        "body_link_targets": [
+          "https://minglulighting.com/blog/led-high-bay-light-buying-guide-2026.html",
+          "https://minglulighting.com/category/led-high-bay-light.html",
+          "https://minglulighting.com/contact.html",
+          "https://minglulighting.com/products.html"
+        ],
+        "external_links": [],
+        "schema_types": [
+          "Article",
+          "BreadcrumbList",
+          "ImageObject",
+          "ListItem",
+          "Organization"
+        ],
+        "date_published": "2026-09-27",
+        "date_modified": "2026-09-27",
+        "images": 2,
+        "img_no_alt": 0,
+        "img_no_dim": 0,
+        "img_non_webp": 0,
+        "first_image_lazy": false,
+        "tokens": [
+          "b2b",
+          "bay",
+          "choosing",
+          "comparison",
+          "cost",
+          "distribution",
+          "efficiency",
+          "factories",
+          "fixture",
+          "gyms",
+          "high",
+          "installation",
+          "led",
+          "light",
+          "lights",
+          "linear",
+          "minglu",
+          "right",
+          "ufo",
+          "warehouse",
+          "warehouses"
+        ]
+      },
+      "link_graph": {
+        "inbound_total": 3,
+        "inbound_from_blog_index": true,
+        "inbound_editorial": 2,
+        "outbound_total": 3,
+        "in_sitemap": true,
+        "canonical_self": true
+      },
+      "freshness": {
+        "last_updated": "2026-09-27",
+        "days_stale": 88,
+        "priority": "Low",
+        "effort": "Light"
+      }
+    },
+    {
+      "file": "blog/led-flood-light-buying-guide-2026.html",
+      "slug": "led-flood-light-buying-guide-2026.html",
+      "url": "https://minglulighting.com/blog/led-flood-light-buying-guide-2026.html",
+      "score": 79,
+      "rating": "Good",
+      "categories": {
+        "content": 25,
+        "seo": 22,
+        "eeat": 8,
+        "technical": 14,
+        "ai_citation": 10
+      },
+      "maxima": {
+        "content": 30,
+        "seo": 25,
+        "eeat": 15,
+        "technical": 15,
+        "ai_citation": 15
+      },
+      "issues": [
+        "title-length",
+        "no-data-sources",
+        "schema-no-person"
+      ],
+      "facts": {
+        "title": "LED Flood Light Buying Guide | Minglu",
+        "title_length": 37,
+        "description": "LED flood light buying guide 2026: lumen and wattage sizing, beam angle, CCT, IP rating, driver quality, and a commercial tender spec checklist.",
+        "description_length": 144,
+        "h1": [
+          "LED Flood Light Buying Guide 2026: Wattage, Lumens & Commercial Specs"
+        ],
+        "h2": [
+          "1. Lumens and Efficacy: What You Are Really Paying For",
+          "2. How Many Watts Do You Need?",
+          "3. Beam Angle and Light Spread",
+          "4. Color Temperature (CCT) and CRI",
+          "5. IP Rating and Build Quality",
+          "6. Driver and Thermal Management",
+          "7. LED Flood Light vs HPS / Metal Halide",
+          "8. Common Commercial Applications",
+          "9. Mounting and Installation",
+          "10. Smart Controls: Dimming, Sensors, and Energy Savings",
+          "11. Supplier Selection & Tender Spec Checklist",
+          "Conclusion"
+        ],
+        "h3_count": 4,
+        "heading_skips": 0,
+        "word_count": 1721,
+        "flesch": 52.4,
+        "avg_paragraph_words": 32.4,
+        "tables": 3,
+        "thead_tables": 3,
+        "quick_answer": false,
+        "faq": false,
+        "cta": true,
+        "source_section": false,
+        "self_mentions": 2,
+        "internal_body_links": 5,
+        "body_link_targets": [
+          "https://minglulighting.com/category/led-flood-light.html",
+          "https://minglulighting.com/blog/solar-flood-light-buying-guide-2026.html",
+          "https://minglulighting.com/blog/solar-flood-light-buying-guide-2026.html",
+          "https://minglulighting.com/products.html",
+          "https://minglulighting.com/blog/led-flood-light-vs-solar-flood-light.html"
+        ],
+        "external_links": [],
+        "schema_types": [
+          "Article",
+          "BreadcrumbList",
+          "ImageObject",
+          "ListItem",
+          "Organization"
+        ],
+        "date_published": "2026-09-08",
+        "date_modified": "2026-09-08",
+        "images": 2,
+        "img_no_alt": 0,
+        "img_no_dim": 0,
+        "img_non_webp": 0,
+        "first_image_lazy": false,
+        "tokens": [
+          "angle",
+          "beam",
+          "buying",
+          "cct",
+          "checklist",
+          "commercial",
+          "driver",
+          "flood",
+          "led",
+          "light",
+          "lumen",
+          "lumens",
+          "minglu",
+          "quality",
+          "rating",
+          "sizing",
+          "spec",
+          "specs",
+          "tender",
+          "wattage"
+        ]
+      },
+      "link_graph": {
+        "inbound_total": 3,
+        "inbound_from_blog_index": true,
+        "inbound_editorial": 2,
+        "outbound_total": 3,
+        "in_sitemap": true,
+        "canonical_self": true
+      },
+      "freshness": {
+        "last_updated": "2026-09-08",
+        "days_stale": 107,
+        "priority": "Low",
+        "effort": "Moderate"
+      }
+    },
+    {
+      "file": "blog/all-in-one-vs-split-solar-street-light-2026.html",
+      "slug": "all-in-one-vs-split-solar-street-light-2026.html",
+      "url": "https://minglulighting.com/blog/all-in-one-vs-split-solar-street-light-2026.html",
+      "score": 78,
+      "rating": "Good",
+      "categories": {
+        "content": 25,
+        "seo": 21,
+        "eeat": 8,
+        "technical": 14,
+        "ai_citation": 10
+      },
+      "maxima": {
+        "content": 30,
+        "seo": 25,
+        "eeat": 15,
+        "technical": 15,
+        "ai_citation": 15
+      },
+      "issues": [
+        "no-data-sources",
+        "schema-no-person"
+      ],
+      "facts": {
+        "title": "All-in-One vs Split Solar Street Light | Minglu",
+        "title_length": 47,
+        "description": "All-in-one vs split-type solar street lights compared on cost, battery life, installation and maintenance. B2B selection guide with a project checklist.",
+        "description_length": 152,
+        "h1": [
+          "All-in-One vs Split-Type Solar Street Light: Which Design Fits Your Project in 2026"
+        ],
+        "h2": [
+          "1. What Is an All-in-One Solar Street Light",
+          "2. What Is a Split-Type Solar Street Light",
+          "3. Side-by-Side Comparison",
+          "4. Cost Comparison: Equipment and Lifetime",
+          "5. Performance and Reliability Factors",
+          "6. Installation and Deployment Speed",
+          "7. Best-Fit Scenarios",
+          "8. Sizing and Specifying in a Tender",
+          "9. Common Mistakes Buyers Make",
+          "Conclusion"
+        ],
+        "h3_count": 4,
+        "heading_skips": 0,
+        "word_count": 1642,
+        "flesch": 50.3,
+        "avg_paragraph_words": 43.2,
+        "tables": 3,
+        "thead_tables": 3,
+        "quick_answer": false,
+        "faq": false,
+        "cta": true,
+        "source_section": false,
+        "self_mentions": 1,
+        "internal_body_links": 2,
+        "body_link_targets": [
+          "https://minglulighting.com/category/solar-street-light.html",
+          "https://minglulighting.com/blog/how-to-calculate-solar-street-light-battery-panel-size.html"
+        ],
+        "external_links": [],
+        "schema_types": [
+          "Article",
+          "BreadcrumbList",
+          "ImageObject",
+          "ListItem",
+          "Organization"
+        ],
+        "date_published": "2026-10-13",
+        "date_modified": "2026-10-13",
+        "images": 2,
+        "img_no_alt": 0,
+        "img_no_dim": 0,
+        "img_non_webp": 0,
+        "first_image_lazy": false,
+        "tokens": [
+          "all",
+          "b2b",
+          "battery",
+          "checklist",
+          "compared",
+          "cost",
+          "design",
+          "fits",
+          "installation",
+          "life",
+          "light",
+          "lights",
+          "maintenance",
+          "minglu",
+          "one",
+          "project",
+          "selection",
+          "solar",
+          "split",
+          "street",
+          "type"
+        ]
+      },
+      "link_graph": {
+        "inbound_total": 8,
+        "inbound_from_blog_index": true,
+        "inbound_editorial": 6,
+        "outbound_total": 8,
+        "in_sitemap": true,
+        "canonical_self": true
+      },
+      "freshness": {
+        "last_updated": "2026-10-13",
+        "days_stale": 72,
+        "priority": "Low",
+        "effort": "Moderate"
+      }
+    },
+    {
+      "file": "blog/led-flood-light-retrofit-halogen-metal-halide-2026.html",
+      "slug": "led-flood-light-retrofit-halogen-metal-halide-2026.html",
+      "url": "https://minglulighting.com/blog/led-flood-light-retrofit-halogen-metal-halide-2026.html",
+      "score": 78,
+      "rating": "Good",
+      "categories": {
+        "content": 25,
+        "seo": 22,
+        "eeat": 8,
+        "technical": 14,
+        "ai_citation": 9
+      },
+      "maxima": {
+        "content": 30,
+        "seo": 25,
+        "eeat": 15,
+        "technical": 15,
+        "ai_citation": 15
+      },
+      "issues": [
+        "title-length",
+        "no-data-sources",
+        "schema-no-person"
+      ],
+      "facts": {
+        "title": "LED Flood Light Retrofit Guide | Minglu",
+        "title_length": 39,
+        "description": "LED flood light retrofit guide for 2026: halogen and metal halide vs LED performance, energy savings, payback math, retrofit approaches, and a B2B tender",
+        "description_length": 153,
+        "h1": [
+          "LED Flood Light Retrofit Guide: Replacing Halogen & Metal Halide in 2026"
+        ],
+        "h2": [
+          "1. Why Retrofit Flood Lighting in 2026",
+          "2. Halogen & Metal Halide vs LED: Performance",
+          "3. Energy Savings by Application",
+          "4. Payback Math: A 50-Fixture Parking Lot",
+          "5. Where an LED Flood Retrofit Pays Back Fastest",
+          "6. Retrofit Approaches: Lamp-Only vs Full Fixture",
+          "7. Specifying LED Flood Lights for a Retrofit",
+          "8. Tender / Procurement Spec Checklist",
+          "9. Common Retrofit Mistakes",
+          "Conclusion"
+        ],
+        "h3_count": 4,
+        "heading_skips": 0,
+        "word_count": 1492,
+        "flesch": 51.1,
+        "avg_paragraph_words": 32.7,
+        "tables": 3,
+        "thead_tables": 3,
+        "quick_answer": false,
+        "faq": false,
+        "cta": true,
+        "source_section": false,
+        "self_mentions": 3,
+        "internal_body_links": 3,
+        "body_link_targets": [
+          "https://minglulighting.com/category/led-flood-light.html",
+          "https://minglulighting.com/products.html",
+          "https://minglulighting.com/category/led-flood-light.html"
+        ],
+        "external_links": [],
+        "schema_types": [
+          "Article",
+          "BreadcrumbList",
+          "ImageObject",
+          "ListItem",
+          "Organization"
+        ],
+        "date_published": "2026-10-06",
+        "date_modified": "2026-10-06",
+        "images": 2,
+        "img_no_alt": 0,
+        "img_no_dim": 0,
+        "img_non_webp": 0,
+        "first_image_lazy": false,
+        "tokens": [
+          "approaches",
+          "b2b",
+          "energy",
+          "flood",
+          "halide",
+          "halogen",
+          "led",
+          "light",
+          "math",
+          "metal",
+          "minglu",
+          "payback",
+          "performance",
+          "replacing",
+          "retrofit",
+          "savings",
+          "tender"
+        ]
+      },
+      "link_graph": {
+        "inbound_total": 3,
+        "inbound_from_blog_index": true,
+        "inbound_editorial": 2,
+        "outbound_total": 3,
+        "in_sitemap": true,
+        "canonical_self": true
+      },
+      "freshness": {
+        "last_updated": "2026-10-06",
+        "days_stale": 79,
+        "priority": "Low",
+        "effort": "Moderate"
+      }
+    },
+    {
+      "file": "blog/led-street-light-buying-guide-2026.html",
+      "slug": "led-street-light-buying-guide-2026.html",
+      "url": "https://minglulighting.com/blog/led-street-light-buying-guide-2026.html",
+      "score": 78,
+      "rating": "Good",
+      "categories": {
+        "content": 23,
+        "seo": 23,
+        "eeat": 8,
+        "technical": 14,
+        "ai_citation": 10
+      },
+      "maxima": {
+        "content": 30,
+        "seo": 25,
+        "eeat": 15,
+        "technical": 15,
+        "ai_citation": 15
+      },
+      "issues": [
+        "no-data-sources",
+        "schema-no-person"
+      ],
+      "facts": {
+        "title": "Commercial LED Street Light Buying Guide 2026",
+        "title_length": 45,
+        "description": "Spec commercial LED street lights by lumens, wattage, CCT, IP/IK rating, drivers and smart controls. Includes a B2B specification checklist.",
+        "description_length": 140,
+        "h1": [
+          "LED Street Light Buying Guide 2026"
+        ],
+        "h2": [
+          "1. Stop Specifying by Watts, Specify by Lumens and Efficacy",
+          "2. Color Temperature and CRI",
+          "3. Beam Distribution and Cutoff (Type I to V)",
+          "4. Ingress and Impact Protection: IP and IK",
+          "5. The Driver Is the Real Reliability Gate",
+          "6. Dimming and Smart Controls Pay Back Fast",
+          "7. Pole Height, Spacing, and Road Geometry",
+          "8. Commercial Tender Specification Checklist",
+          "9. Five Mistakes That Inflate Lifetime Cost",
+          "Conclusion"
+        ],
+        "h3_count": 5,
+        "heading_skips": 0,
+        "word_count": 1671,
+        "flesch": 48.8,
+        "avg_paragraph_words": 41.5,
+        "tables": 3,
+        "thead_tables": 3,
+        "quick_answer": false,
+        "faq": false,
+        "cta": true,
+        "source_section": false,
+        "self_mentions": 2,
+        "internal_body_links": 5,
+        "body_link_targets": [
+          "https://minglulighting.com/blog/led-street-light-retrofit-hps-metal-halide-2026.html",
+          "https://minglulighting.com/blog/led-street-light-wattage-guide.html",
+          "https://minglulighting.com/category/led-street-light.html",
+          "https://minglulighting.com/product/p105.html",
+          "https://minglulighting.com/contact.html?product=LED%20Street%20Light%20Specification"
+        ],
+        "external_links": [],
+        "schema_types": [
+          "Article",
+          "BreadcrumbList",
+          "ImageObject",
+          "ListItem",
+          "Organization"
+        ],
+        "date_published": "2026-10-20",
+        "date_modified": "2026-10-20",
+        "images": 2,
+        "img_no_alt": 0,
+        "img_no_dim": 0,
+        "img_non_webp": 0,
+        "first_image_lazy": false,
+        "tokens": [
+          "b2b",
+          "buying",
+          "cct",
+          "checklist",
+          "commercial",
+          "controls",
+          "drivers",
+          "includes",
+          "led",
+          "light",
+          "lights",
+          "lumens",
+          "rating",
+          "smart",
+          "spec",
+          "specification",
+          "street",
+          "wattage"
+        ]
+      },
+      "link_graph": {
+        "inbound_total": 2,
+        "inbound_from_blog_index": true,
+        "inbound_editorial": 1,
+        "outbound_total": 2,
+        "in_sitemap": true,
+        "canonical_self": true
+      },
+      "freshness": {
+        "last_updated": "2026-10-20",
+        "days_stale": 65,
+        "priority": "Low",
+        "effort": "Moderate"
+      }
+    },
+    {
+      "file": "blog/solar-street-light-installation-guide.html",
+      "slug": "solar-street-light-installation-guide.html",
+      "url": "https://minglulighting.com/blog/solar-street-light-installation-guide.html",
+      "score": 78,
+      "rating": "Good",
+      "categories": {
+        "content": 22,
+        "seo": 23,
+        "eeat": 8,
+        "technical": 14,
+        "ai_citation": 11
+      },
+      "maxima": {
+        "content": 30,
+        "seo": 25,
+        "eeat": 15,
+        "technical": 15,
+        "ai_citation": 15
+      },
+      "issues": [
+        "no-data-sources",
+        "schema-no-person"
+      ],
+      "facts": {
+        "title": "How to Install Solar Street Lights: Steps | Minglu",
+        "title_length": 50,
+        "description": "Commercial solar street light installation guide: permits, foundations, pole spacing, wiring, commissioning and handover checklist. Avoid common site mistakes.",
+        "description_length": 159,
+        "h1": [
+          "Solar Street Light Installation Guide: Step-by-Step for Commercial Projects"
+        ],
+        "h2": [
+          "Quick Answer: How to Install Commercial Solar Street Lights",
+          "Pre-Installation: Site Survey",
+          "Permits, Codes and Engineering Sign-Off",
+          "Tools, Lifting Equipment and Crew",
+          "Pole Height and Spacing Reference",
+          "Step 1: Foundation Preparation",
+          "Step 2: Grounding and Lightning Protection",
+          "Step 3: Light Assembly",
+          "Step 4: Battery Installation",
+          "Step 5: Controller Configuration",
+          "Step 6: Testing Checklist",
+          "Commissioning, Documentation and Handover",
+          "Common Installation Mistakes"
+        ],
+        "h3_count": 5,
+        "heading_skips": 0,
+        "word_count": 1450,
+        "flesch": 29.6,
+        "avg_paragraph_words": 23.5,
+        "tables": 4,
+        "thead_tables": 4,
+        "quick_answer": true,
+        "faq": false,
+        "cta": true,
+        "source_section": false,
+        "self_mentions": 2,
+        "internal_body_links": 3,
+        "body_link_targets": [
+          "https://minglulighting.com/category/solar-street-light.html",
+          "https://minglulighting.com/product/p2.html",
+          "https://minglulighting.com/contact.html?product=TR248%20All%20in%20one%20solar%20street%20light"
+        ],
+        "external_links": [],
+        "schema_types": [
+          "Article",
+          "BreadcrumbList",
+          "ImageObject",
+          "ListItem",
+          "Organization"
+        ],
+        "date_published": "2026-06-24",
+        "date_modified": "2026-06-24",
+        "images": 2,
+        "img_no_alt": 0,
+        "img_no_dim": 0,
+        "img_non_webp": 0,
+        "first_image_lazy": false,
+        "tokens": [
+          "avoid",
+          "checklist",
+          "commercial",
+          "commissioning",
+          "common",
+          "foundations",
+          "handover",
+          "install",
+          "installation",
+          "light",
+          "lights",
+          "minglu",
+          "mistakes",
+          "permits",
+          "pole",
+          "projects",
+          "site",
+          "solar",
+          "spacing",
+          "street",
+          "wiring"
+        ]
+      },
+      "link_graph": {
+        "inbound_total": 8,
+        "inbound_from_blog_index": true,
+        "inbound_editorial": 5,
+        "outbound_total": 8,
+        "in_sitemap": true,
+        "canonical_self": true
+      },
+      "freshness": {
+        "last_updated": "2026-06-24",
+        "days_stale": 183,
+        "priority": "High",
+        "effort": "Moderate"
+      }
+    },
+    {
+      "file": "blog/solar-street-light-ip-ik-rating-guide-2026.html",
+      "slug": "solar-street-light-ip-ik-rating-guide-2026.html",
+      "url": "https://minglulighting.com/blog/solar-street-light-ip-ik-rating-guide-2026.html",
+      "score": 78,
+      "rating": "Good",
+      "categories": {
+        "content": 24,
+        "seo": 23,
+        "eeat": 8,
+        "technical": 14,
+        "ai_citation": 9
+      },
+      "maxima": {
+        "content": 30,
+        "seo": 25,
+        "eeat": 15,
+        "technical": 15,
+        "ai_citation": 15
+      },
+      "issues": [
+        "no-data-sources",
+        "schema-no-person"
+      ],
+      "facts": {
+        "title": "Solar Light IP & IK Ratings Guide | Minglu",
+        "title_length": 42,
+        "description": "Understand solar street light IP and IK ratings. Learn what IP65, IP66, IP67 and IK08, IK10 mean for waterproofing, dustproofing and impact resistance in",
+        "description_length": 153,
+        "h1": [
+          "Solar Street Light IP & IK Ratings: What IP65, IP66 and IK08 Mean for Outdoor Durability in 2026"
+        ],
+        "h2": [
+          "1. What the IP Code Actually Measures",
+          "2. IP Ratings for Outdoor Luminaires",
+          "3. Why the Second Digit Matters Most for Solar",
+          "4. Understanding the IK Rating (Impact Protection)",
+          "5. Common IK Ratings for Street Lighting",
+          "6. Matching Ratings to Your Environment",
+          "7. How to Verify a Supplier's Rating Claims",
+          "8. Ratings Are Not the Whole Story",
+          "9. Common Mistakes Buyers Make",
+          "10. How the Ratings Are Tested, and Why Cheap Units Fail",
+          "11. Does a Higher Rating Cost More?",
+          "12. Solar Panel Rating Versus Luminaire Rating",
+          "Conclusion"
+        ],
+        "h3_count": 4,
+        "heading_skips": 0,
+        "word_count": 1635,
+        "flesch": 52.3,
+        "avg_paragraph_words": 57.9,
+        "tables": 4,
+        "thead_tables": 4,
+        "quick_answer": false,
+        "faq": false,
+        "cta": true,
+        "source_section": false,
+        "self_mentions": 4,
+        "internal_body_links": 5,
+        "body_link_targets": [
+          "https://minglulighting.com/category/solar-street-light.html",
+          "https://minglulighting.com/contact.html",
+          "https://minglulighting.com/blog/all-in-one-vs-split-solar-street-light-2026.html",
+          "https://minglulighting.com/blog/solar-street-light-installation-guide.html",
+          "https://minglulighting.com/products.html"
+        ],
+        "external_links": [],
+        "schema_types": [
+          "Article",
+          "BreadcrumbList",
+          "ImageObject",
+          "ListItem",
+          "Organization"
+        ],
+        "date_published": "2026-11-10",
+        "date_modified": "2026-11-10",
+        "images": 2,
+        "img_no_alt": 0,
+        "img_no_dim": 0,
+        "img_non_webp": 0,
+        "first_image_lazy": false,
+        "tokens": [
+          "durability",
+          "dustproofing",
+          "ik08",
+          "ik10",
+          "impact",
+          "ip65",
+          "ip66",
+          "ip67",
+          "learn",
+          "light",
+          "mean",
+          "minglu",
+          "outdoor",
+          "ratings",
+          "resistance",
+          "solar",
+          "street",
+          "understand",
+          "waterproofing"
+        ]
+      },
+      "link_graph": {
+        "inbound_total": 7,
+        "inbound_from_blog_index": true,
+        "inbound_editorial": 4,
+        "outbound_total": 7,
+        "in_sitemap": true,
+        "canonical_self": true
+      },
+      "freshness": {
+        "last_updated": "2026-11-10",
+        "days_stale": 44,
+        "priority": "Low",
+        "effort": "Moderate"
+      }
+    },
+    {
+      "file": "blog/solar-street-light-parking-lot-guide-2026.html",
+      "slug": "solar-street-light-parking-lot-guide-2026.html",
+      "url": "https://minglulighting.com/blog/solar-street-light-parking-lot-guide-2026.html",
+      "score": 77,
+      "rating": "Good",
+      "categories": {
+        "content": 23,
+        "seo": 22,
+        "eeat": 8,
+        "technical": 14,
+        "ai_citation": 10
+      },
+      "maxima": {
+        "content": 30,
+        "seo": 25,
+        "eeat": 15,
+        "technical": 15,
+        "ai_citation": 15
+      },
+      "issues": [
+        "title-length",
+        "no-data-sources",
+        "schema-no-person"
+      ],
+      "facts": {
+        "title": "Solar Lights for Parking Lots | Minglu",
+        "title_length": 38,
+        "description": "Specify solar street lights for parking lots: light levels, lumen calculations, pole spacing, solar sizing and a commercial tender checklist.",
+        "description_length": 141,
+        "h1": [
+          "Solar Street Light for Parking Lots: Layout, Lumens and Pole Specs in 2026"
+        ],
+        "h2": [
+          "1. Why Solar Fits Parking Lot Projects",
+          "2. Set the Light Level Before Choosing a Wattage",
+          "3. Convert Lux Into Lumens",
+          "4. Choose the Layout Geometry",
+          "5. Size the Solar Engine and Battery",
+          "6. Do Not Treat the Pole as an Accessory",
+          "7. Control Glare, Spill and Colour",
+          "8. Add Controls That Buy Back Energy",
+          "9. Procurement Checklist Before You Place an Order",
+          "10. Five Mistakes That Undermine Solar Parking Projects",
+          "Conclusion"
+        ],
+        "h3_count": 4,
+        "heading_skips": 0,
+        "word_count": 1998,
+        "flesch": 47.9,
+        "avg_paragraph_words": 36.8,
+        "tables": 5,
+        "thead_tables": 5,
+        "quick_answer": false,
+        "faq": false,
+        "cta": true,
+        "source_section": false,
+        "self_mentions": 1,
+        "internal_body_links": 5,
+        "body_link_targets": [
+          "https://minglulighting.com/category/solar-street-light.html",
+          "https://minglulighting.com/blog/solar-vs-grid-street-light-5-year-tco.html",
+          "https://minglulighting.com/blog/how-to-calculate-solar-street-light-battery-panel-size.html",
+          "https://minglulighting.com/blog/solar-street-light-installation-guide.html",
+          "https://minglulighting.com/products.html"
+        ],
+        "external_links": [],
+        "schema_types": [
+          "Article",
+          "BreadcrumbList",
+          "ImageObject",
+          "ListItem",
+          "Organization"
+        ],
+        "date_published": "2026-12-01",
+        "date_modified": "2026-12-01",
+        "images": 2,
+        "img_no_alt": 0,
+        "img_no_dim": 0,
+        "img_non_webp": 0,
+        "first_image_lazy": false,
+        "tokens": [
+          "calculations",
+          "checklist",
+          "commercial",
+          "layout",
+          "levels",
+          "light",
+          "lights",
+          "lots",
+          "lumen",
+          "lumens",
+          "minglu",
+          "parking",
+          "pole",
+          "sizing",
+          "solar",
+          "spacing",
+          "specify",
+          "specs",
+          "street",
+          "tender"
+        ]
+      },
+      "link_graph": {
+        "inbound_total": 2,
+        "inbound_from_blog_index": true,
+        "inbound_editorial": 1,
+        "outbound_total": 2,
+        "in_sitemap": true,
+        "canonical_self": true
+      },
+      "freshness": {
+        "last_updated": "2026-12-01",
+        "days_stale": 23,
+        "priority": "Low",
+        "effort": "Moderate"
+      }
+    },
+    {
+      "file": "blog/led-high-bay-light-buying-guide-2026.html",
+      "slug": "led-high-bay-light-buying-guide-2026.html",
+      "url": "https://minglulighting.com/blog/led-high-bay-light-buying-guide-2026.html",
+      "score": 75,
+      "rating": "Good",
+      "categories": {
+        "content": 22,
+        "seo": 21,
+        "eeat": 8,
+        "technical": 14,
+        "ai_citation": 10
+      },
+      "maxima": {
+        "content": 30,
+        "seo": 25,
+        "eeat": 15,
+        "technical": 15,
+        "ai_citation": 15
+      },
+      "issues": [
+        "no-data-sources",
+        "schema-no-person"
+      ],
+      "facts": {
+        "title": "LED High Bay Light Buying Guide | Minglu",
+        "title_length": 40,
+        "description": "2026 LED high bay light buying guide for warehouses and factories: lumens, CCT, beam angle, IP rating, drivers, TCO and fixture selection.",
+        "description_length": 138,
+        "h1": [
+          "LED High Bay Light Buying Guide 2026: How to Choose Warehouse & Industrial Lighting"
+        ],
+        "h2": [
+          "1. What Makes a Light a \"High Bay\"?",
+          "2. Judge Lumens and Efficacy — Never Watts Alone",
+          "3. Match Lumens to Ceiling Height",
+          "4. Color Temperature (CCT) and CRI",
+          "5. Beam Angle and Mounting",
+          "6. IP and IK Ratings: Build for the Environment",
+          "7. Drivers, Dimming, and Smart Controls",
+          "8. Fixture Types: UFO vs Linear vs Modular",
+          "9. Total Cost of Ownership: LED vs Metal Halide",
+          "10. Five Costly Mistakes to Avoid",
+          "Conclusion"
+        ],
+        "h3_count": 4,
+        "heading_skips": 0,
+        "word_count": 1612,
+        "flesch": 48.4,
+        "avg_paragraph_words": 43.1,
+        "tables": 2,
+        "thead_tables": 2,
+        "quick_answer": false,
+        "faq": false,
+        "cta": true,
+        "source_section": false,
+        "self_mentions": 1,
+        "internal_body_links": 1,
+        "body_link_targets": [
+          "https://minglulighting.com/category/led-high-bay-light.html"
+        ],
+        "external_links": [],
+        "schema_types": [
+          "Article",
+          "BreadcrumbList",
+          "ImageObject",
+          "ListItem",
+          "Organization"
+        ],
+        "date_published": "2026-07-20",
+        "date_modified": "2026-07-20",
+        "images": 2,
+        "img_no_alt": 0,
+        "img_no_dim": 0,
+        "img_non_webp": 0,
+        "first_image_lazy": false,
+        "tokens": [
+          "angle",
+          "bay",
+          "beam",
+          "buying",
+          "cct",
+          "choose",
+          "drivers",
+          "factories",
+          "fixture",
+          "high",
+          "industrial",
+          "led",
+          "light",
+          "lighting",
+          "lumens",
+          "minglu",
+          "rating",
+          "selection",
+          "tco",
+          "warehouse",
+          "warehouses"
+        ]
+      },
+      "link_graph": {
+        "inbound_total": 4,
+        "inbound_from_blog_index": true,
+        "inbound_editorial": 3,
+        "outbound_total": 4,
+        "in_sitemap": true,
+        "canonical_self": true
+      },
+      "freshness": {
+        "last_updated": "2026-07-20",
+        "days_stale": 157,
+        "priority": "Low",
+        "effort": "Moderate"
+      }
+    },
+    {
+      "file": "blog/led-street-light-wattage-guide.html",
+      "slug": "led-street-light-wattage-guide.html",
+      "url": "https://minglulighting.com/blog/led-street-light-wattage-guide.html",
+      "score": 75,
+      "rating": "Good",
+      "categories": {
+        "content": 21,
+        "seo": 23,
+        "eeat": 8,
+        "technical": 14,
+        "ai_citation": 9
+      },
+      "maxima": {
+        "content": 30,
+        "seo": 25,
+        "eeat": 15,
+        "technical": 15,
+        "ai_citation": 15
+      },
+      "issues": [
+        "no-data-sources",
+        "schema-no-person"
+      ],
+      "facts": {
+        "title": "How Many Watts Does a Street Light Need? | Minglu",
+        "title_length": 49,
+        "description": "Choose LED street light watts by road type, pole height and lumens. Includes HPS replacement chart and spacing rules for B2B projects.",
+        "description_length": 134,
+        "h1": [
+          "LED Street Light Wattage Guide: How Many Watts Do You Need?"
+        ],
+        "h2": [
+          "1. Watts Measure Consumption, Lumens Measure Light",
+          "2. Recommended Wattage by Application",
+          "3. Road Classification Standards: What Inspectors Check",
+          "4. HPS to LED Replacement Chart",
+          "5. Pole Height, Spacing, and the One-Third Rule",
+          "6. Specification Checklist Beyond Wattage",
+          "7. Worked Example: 2km Collector Road",
+          "8. Common Wattage Mistakes B2B Buyers Make",
+          "Conclusion"
+        ],
+        "h3_count": 5,
+        "heading_skips": 0,
+        "word_count": 1711,
+        "flesch": 43.3,
+        "avg_paragraph_words": 40.8,
+        "tables": 2,
+        "thead_tables": 2,
+        "quick_answer": false,
+        "faq": false,
+        "cta": true,
+        "source_section": false,
+        "self_mentions": 4,
+        "internal_body_links": 8,
+        "body_link_targets": [
+          "https://minglulighting.com/category/solar-street-light.html",
+          "https://minglulighting.com/blog/led-vs-solar-street-light-comparison.html",
+          "https://minglulighting.com/category/led-street-light.html",
+          "https://minglulighting.com/products.html",
+          "https://minglulighting.com/contact.html",
+          "https://minglulighting.com/category/led-street-light.html",
+          "https://minglulighting.com/product/p105.html",
+          "https://minglulighting.com/contact.html?product=LED%20Street%20Light%20Wattage%20Review"
+        ],
+        "external_links": [],
+        "schema_types": [
+          "Article",
+          "BreadcrumbList",
+          "ImageObject",
+          "ListItem",
+          "Organization"
+        ],
+        "date_published": "2026-07-27",
+        "date_modified": "2026-07-27",
+        "images": 2,
+        "img_no_alt": 0,
+        "img_no_dim": 0,
+        "img_non_webp": 0,
+        "first_image_lazy": false,
+        "tokens": [
+          "b2b",
+          "chart",
+          "choose",
+          "height",
+          "hps",
+          "includes",
+          "led",
+          "light",
+          "lumens",
+          "many",
+          "minglu",
+          "need",
+          "pole",
+          "projects",
+          "replacement",
+          "road",
+          "rules",
+          "spacing",
+          "street",
+          "type",
+          "wattage",
+          "watts"
+        ]
+      },
+      "link_graph": {
+        "inbound_total": 5,
+        "inbound_from_blog_index": true,
+        "inbound_editorial": 3,
+        "outbound_total": 5,
+        "in_sitemap": true,
+        "canonical_self": true
+      },
+      "freshness": {
+        "last_updated": "2026-07-27",
+        "days_stale": 150,
+        "priority": "Low",
+        "effort": "Moderate"
+      }
+    },
+    {
+      "file": "blog/solar-flood-light-buying-guide-2026.html",
+      "slug": "solar-flood-light-buying-guide-2026.html",
+      "url": "https://minglulighting.com/blog/solar-flood-light-buying-guide-2026.html",
+      "score": 75,
+      "rating": "Good",
+      "categories": {
+        "content": 21,
+        "seo": 22,
+        "eeat": 8,
+        "technical": 14,
+        "ai_citation": 10
+      },
+      "maxima": {
+        "content": 30,
+        "seo": 25,
+        "eeat": 15,
+        "technical": 15,
+        "ai_citation": 15
+      },
+      "issues": [
+        "title-length",
+        "no-data-sources",
+        "schema-no-person"
+      ],
+      "facts": {
+        "title": "Solar Flood Light Buying Guide | Minglu",
+        "title_length": 39,
+        "description": "Solar flood light buying guide for B2B buyers: lumen and coverage sizing tables, battery autonomy math, panel sizing by sun hours, plus a tender spec checklist.",
+        "description_length": 160,
+        "h1": [
+          "Solar Flood Light Buying Guide 2026: Lumens, Coverage & Commercial Specs"
+        ],
+        "h2": [
+          "1. What \"Commercial Grade\" Actually Means",
+          "2. Lumens and Coverage: Sizing by Application",
+          "3. Battery Autonomy: The Number That Decides Reliability",
+          "4. Panel Sizing and Peak Sun Hours",
+          "5. All-in-One or Split-Type: Choosing the Architecture",
+          "6. Mounting, Beam Angle, and Glare Control",
+          "7. Tender Specification Checklist",
+          "8. Cost Expectations and Common Buyer Mistakes",
+          "Conclusion"
+        ],
+        "h3_count": 4,
+        "heading_skips": 0,
+        "word_count": 2173,
+        "flesch": 42.3,
+        "avg_paragraph_words": 51.2,
+        "tables": 3,
+        "thead_tables": 3,
+        "quick_answer": false,
+        "faq": false,
+        "cta": true,
+        "source_section": false,
+        "self_mentions": 2,
+        "internal_body_links": 7,
+        "body_link_targets": [
+          "https://minglulighting.com/category/solar-flood-light.html",
+          "https://minglulighting.com/blog/how-to-calculate-solar-street-light-battery-panel-size.html",
+          "https://minglulighting.com/blog/led-flood-light-vs-solar-flood-light.html",
+          "https://minglulighting.com/category/led-flood-light.html",
+          "https://minglulighting.com/category/solar-street-light.html",
+          "https://minglulighting.com/products.html",
+          "https://minglulighting.com/contact.html"
+        ],
+        "external_links": [],
+        "schema_types": [
+          "Article",
+          "BreadcrumbList",
+          "ImageObject",
+          "ListItem",
+          "Organization"
+        ],
+        "date_published": "2026-08-03",
+        "date_modified": "2026-08-03",
+        "images": 2,
+        "img_no_alt": 0,
+        "img_no_dim": 0,
+        "img_non_webp": 0,
+        "first_image_lazy": false,
+        "tokens": [
+          "autonomy",
+          "b2b",
+          "battery",
+          "buyers",
+          "buying",
+          "checklist",
+          "commercial",
+          "coverage",
+          "flood",
+          "hours",
+          "light",
+          "lumen",
+          "lumens",
+          "math",
+          "minglu",
+          "panel",
+          "plus",
+          "sizing",
+          "solar",
+          "spec",
+          "specs",
+          "sun",
+          "tables",
+          "tender"
+        ]
+      },
+      "link_graph": {
+        "inbound_total": 4,
+        "inbound_from_blog_index": true,
+        "inbound_editorial": 3,
+        "outbound_total": 4,
+        "in_sitemap": true,
+        "canonical_self": true
+      },
+      "freshness": {
+        "last_updated": "2026-08-03",
+        "days_stale": 143,
+        "priority": "Low",
+        "effort": "Moderate"
+      }
+    },
+    {
+      "file": "blog/led-vs-solar-street-light-comparison.html",
+      "slug": "led-vs-solar-street-light-comparison.html",
+      "url": "https://minglulighting.com/blog/led-vs-solar-street-light-comparison.html",
+      "score": 74,
+      "rating": "Good",
+      "categories": {
+        "content": 19,
+        "seo": 23,
+        "eeat": 8,
+        "technical": 14,
+        "ai_citation": 10
+      },
+      "maxima": {
+        "content": 30,
+        "seo": 25,
+        "eeat": 15,
+        "technical": 15,
+        "ai_citation": 15
+      },
+      "issues": [
+        "no-data-sources",
+        "schema-no-person",
+        "thin-content"
+      ],
+      "facts": {
+        "title": "LED vs Solar Street Lights: Cost and Power | Minglu",
+        "title_length": 51,
+        "description": "Compare LED and solar street lights for municipal projects, including upfront cost, installation, energy use, maintenance and lifespan.",
+        "description_length": 135,
+        "h1": [
+          "LED vs Solar Street Light: Which is Right for Your Project?"
+        ],
+        "h2": [
+          "Quick Comparison Table",
+          "5-Year Total Cost of Ownership (100 Units, 60W)",
+          "When to Choose LED (Grid-Powered)",
+          "When to Choose Solar",
+          "Hybrid Solutions: The Best of Both?",
+          "Decision Checklist"
+        ],
+        "h3_count": 10,
+        "heading_skips": 0,
+        "word_count": 746,
+        "flesch": 34.8,
+        "avg_paragraph_words": 25.5,
+        "tables": 3,
+        "thead_tables": 3,
+        "quick_answer": false,
+        "faq": false,
+        "cta": true,
+        "source_section": false,
+        "self_mentions": 1,
+        "internal_body_links": 7,
+        "body_link_targets": [
+          "https://minglulighting.com/products.html?led-street-light",
+          "https://minglulighting.com/products.html?led-flood-light",
+          "https://minglulighting.com/products.html?solar-street-light",
+          "https://minglulighting.com/product/p134.html",
+          "https://minglulighting.com/category/solar-street-light.html",
+          "https://minglulighting.com/category/led-street-light.html",
+          "https://minglulighting.com/contact.html?product=Street%20Light%20Selection"
+        ],
+        "external_links": [],
+        "schema_types": [
+          "Article",
+          "BreadcrumbList",
+          "ImageObject",
+          "ListItem",
+          "Organization"
+        ],
+        "date_published": "2026-06-24",
+        "date_modified": "2026-06-24",
+        "images": 2,
+        "img_no_alt": 0,
+        "img_no_dim": 0,
+        "img_non_webp": 0,
+        "first_image_lazy": false,
+        "tokens": [
+          "compare",
+          "cost",
+          "energy",
+          "including",
+          "installation",
+          "led",
+          "lifespan",
+          "light",
+          "lights",
+          "maintenance",
+          "minglu",
+          "municipal",
+          "power",
+          "project",
+          "projects",
+          "right",
+          "solar",
+          "street",
+          "upfront"
+        ]
+      },
+      "link_graph": {
+        "inbound_total": 3,
+        "inbound_from_blog_index": true,
+        "inbound_editorial": 1,
+        "outbound_total": 3,
+        "in_sitemap": true,
+        "canonical_self": true
+      },
+      "freshness": {
+        "last_updated": "2026-06-24",
+        "days_stale": 183,
+        "priority": "Low",
+        "effort": "Moderate"
+      }
+    },
+    {
+      "file": "blog/commercial-solar-garden-light-buyers-guide.html",
+      "slug": "commercial-solar-garden-light-buyers-guide.html",
+      "url": "https://minglulighting.com/blog/commercial-solar-garden-light-buyers-guide.html",
+      "score": 73,
+      "rating": "Good",
+      "categories": {
+        "content": 18,
+        "seo": 23,
+        "eeat": 8,
+        "technical": 14,
+        "ai_citation": 10
+      },
+      "maxima": {
+        "content": 30,
+        "seo": 25,
+        "eeat": 15,
+        "technical": 15,
+        "ai_citation": 15
+      },
+      "issues": [
+        "no-data-sources",
+        "schema-no-person",
+        "thin-content"
+      ],
+      "facts": {
+        "title": "Solar Garden Lights Buyer's Guide | Minglu",
+        "title_length": 42,
+        "description": "Commercial solar garden lights buyers guide: types, brightness, battery life, IP ratings and installation tips for parks, resorts and public spaces.",
+        "description_length": 148,
+        "h1": [
+          "Commercial Solar Garden Lights: Complete Buyer's Guide 2026"
+        ],
+        "h2": [
+          "Types of Commercial Solar Garden Lights",
+          "Key Specifications to Compare",
+          "Installation Considerations",
+          "Cost Breakdown",
+          "Smart Features Worth Considering"
+        ],
+        "h3_count": 9,
+        "heading_skips": 0,
+        "word_count": 603,
+        "flesch": 38.8,
+        "avg_paragraph_words": 25.4,
+        "tables": 2,
+        "thead_tables": 2,
+        "quick_answer": false,
+        "faq": false,
+        "cta": true,
+        "source_section": false,
+        "self_mentions": 1,
+        "internal_body_links": 3,
+        "body_link_targets": [
+          "https://minglulighting.com/blog/solar-street-light-price-guide-2026.html",
+          "https://minglulighting.com/products.html?solar-yard-light",
+          "https://minglulighting.com/product/p9.html"
+        ],
+        "external_links": [],
+        "schema_types": [
+          "Article",
+          "BreadcrumbList",
+          "ImageObject",
+          "ListItem",
+          "Organization"
+        ],
+        "date_published": "2026-06-24",
+        "date_modified": "2026-06-24",
+        "images": 2,
+        "img_no_alt": 0,
+        "img_no_dim": 0,
+        "img_non_webp": 0,
+        "first_image_lazy": false,
+        "tokens": [
+          "battery",
+          "brightness",
+          "buyer",
+          "buyers",
+          "commercial",
+          "garden",
+          "installation",
+          "life",
+          "lights",
+          "minglu",
+          "parks",
+          "public",
+          "ratings",
+          "resorts",
+          "solar",
+          "spaces",
+          "tips",
+          "types"
+        ]
+      },
+      "link_graph": {
+        "inbound_total": 2,
+        "inbound_from_blog_index": true,
+        "inbound_editorial": 1,
+        "outbound_total": 2,
+        "in_sitemap": true,
+        "canonical_self": true
+      },
+      "freshness": {
+        "last_updated": "2026-06-24",
+        "days_stale": 183,
+        "priority": "High",
+        "effort": "Moderate"
+      }
+    },
+    {
+      "file": "blog/smart-solar-street-light-2026.html",
+      "slug": "smart-solar-street-light-2026.html",
+      "url": "https://minglulighting.com/blog/smart-solar-street-light-2026.html",
+      "score": 73,
+      "rating": "Good",
+      "categories": {
+        "content": 19,
+        "seo": 22,
+        "eeat": 8,
+        "technical": 14,
+        "ai_citation": 10
+      },
+      "maxima": {
+        "content": 30,
+        "seo": 25,
+        "eeat": 15,
+        "technical": 15,
+        "ai_citation": 15
+      },
+      "issues": [
+        "title-length",
+        "no-data-sources",
+        "schema-no-person"
+      ],
+      "facts": {
+        "title": "Smart Solar Street Lights | Minglu",
+        "title_length": 34,
+        "description": "A buyer's guide to smart solar street lights: adaptive dimming, PIR vs radar motion sensors, IoT remote monitoring, connectivity options, and measured ROI",
+        "description_length": 154,
+        "h1": [
+          "Smart Solar Street Light: IoT Controls, Motion Sensors and Adaptive Dimming for 2026"
+        ],
+        "h2": [
+          "1. What Turns a Solar Street Light Into a \"Smart\" Light",
+          "2. Adaptive Dimming Is Where the Savings Happen",
+          "3. Motion Sensors: PIR vs Radar",
+          "4. IoT Monitoring and Predictive Maintenance",
+          "5. Connectivity: How the Lights Talk",
+          "6. Smaller Battery, Smaller Panel, Same Reliability",
+          "7. What the Upgrade Costs and When It Pays Back",
+          "8. Specifying Smart Solar Street Lights: A Procurement Checklist",
+          "9. Mistakes to Avoid",
+          "Conclusion"
+        ],
+        "h3_count": 4,
+        "heading_skips": 0,
+        "word_count": 1698,
+        "flesch": 41.7,
+        "avg_paragraph_words": 51.5,
+        "tables": 4,
+        "thead_tables": 4,
+        "quick_answer": false,
+        "faq": false,
+        "cta": true,
+        "source_section": false,
+        "self_mentions": 2,
+        "internal_body_links": 4,
+        "body_link_targets": [
+          "https://minglulighting.com/blog/all-in-one-vs-split-solar-street-light-2026.html",
+          "https://minglulighting.com/blog/solar-vs-grid-street-light-5-year-tco.html",
+          "https://minglulighting.com/category/solar-street-light.html",
+          "https://minglulighting.com/products.html"
+        ],
+        "external_links": [],
+        "schema_types": [
+          "Article",
+          "BreadcrumbList",
+          "ImageObject",
+          "ListItem",
+          "Organization"
+        ],
+        "date_published": "2026-10-27",
+        "date_modified": "2026-10-27",
+        "images": 2,
+        "img_no_alt": 0,
+        "img_no_dim": 0,
+        "img_non_webp": 0,
+        "first_image_lazy": false,
+        "tokens": [
+          "adaptive",
+          "buyer",
+          "connectivity",
+          "controls",
+          "dimming",
+          "iot",
+          "light",
+          "lights",
+          "measured",
+          "minglu",
+          "monitoring",
+          "motion",
+          "options",
+          "pir",
+          "radar",
+          "remote",
+          "roi",
+          "sensors",
+          "smart",
+          "solar",
+          "street"
+        ]
+      },
+      "link_graph": {
+        "inbound_total": 2,
+        "inbound_from_blog_index": true,
+        "inbound_editorial": 1,
+        "outbound_total": 2,
+        "in_sitemap": true,
+        "canonical_self": true
+      },
+      "freshness": {
+        "last_updated": "2026-10-27",
+        "days_stale": 58,
+        "priority": "Low",
+        "effort": "Moderate"
+      }
+    },
+    {
+      "file": "blog/solar-vs-grid-street-light-5-year-tco.html",
+      "slug": "solar-vs-grid-street-light-5-year-tco.html",
+      "url": "https://minglulighting.com/blog/solar-vs-grid-street-light-5-year-tco.html",
+      "score": 73,
+      "rating": "Good",
+      "categories": {
+        "content": 19,
+        "seo": 23,
+        "eeat": 8,
+        "technical": 14,
+        "ai_citation": 9
+      },
+      "maxima": {
+        "content": 30,
+        "seo": 25,
+        "eeat": 15,
+        "technical": 15,
+        "ai_citation": 15
+      },
+      "issues": [
+        "no-data-sources",
+        "schema-no-person"
+      ],
+      "facts": {
+        "title": "Solar vs Grid Street Lights: 5-Year Cost | Minglu",
+        "title_length": 49,
+        "description": "Compare 5-year costs for solar and grid street lights, including equipment, installation, energy, maintenance and project payback.",
+        "description_length": 130,
+        "h1": [
+          "Solar vs Grid Street Light: 5-Year Total Cost of Ownership Comparison"
+        ],
+        "h2": [
+          "1. Upfront Equipment Costs",
+          "2. Installation and Infrastructure",
+          "3. Energy Costs Over 5 Years",
+          "4. Maintenance and Replacement Costs",
+          "5. 5-Year TCO Summary: 25-Light Project",
+          "6. When Grid Street Lights Still Make Sense",
+          "7. Making the Right Procurement Decision",
+          "Conclusion"
+        ],
+        "h3_count": 5,
+        "heading_skips": 0,
+        "word_count": 1186,
+        "flesch": 36.9,
+        "avg_paragraph_words": 23.2,
+        "tables": 1,
+        "thead_tables": 1,
+        "quick_answer": false,
+        "faq": false,
+        "cta": true,
+        "source_section": false,
+        "self_mentions": 2,
+        "internal_body_links": 3,
+        "body_link_targets": [
+          "https://minglulighting.com/category/solar-street-light.html",
+          "https://minglulighting.com/category/led-street-light.html",
+          "https://minglulighting.com/contact.html?product=Street%20Light%20TCO%20Review"
+        ],
+        "external_links": [],
+        "schema_types": [
+          "Article",
+          "BreadcrumbList",
+          "ImageObject",
+          "ListItem",
+          "Organization"
+        ],
+        "date_published": "2026-07-14",
+        "date_modified": "2026-07-14",
+        "images": 4,
+        "img_no_alt": 0,
+        "img_no_dim": 0,
+        "img_non_webp": 0,
+        "first_image_lazy": false,
+        "tokens": [
+          "compare",
+          "comparison",
+          "cost",
+          "costs",
+          "energy",
+          "equipment",
+          "grid",
+          "including",
+          "installation",
+          "light",
+          "lights",
+          "maintenance",
+          "minglu",
+          "ownership",
+          "payback",
+          "project",
+          "solar",
+          "street",
+          "total",
+          "year"
+        ]
+      },
+      "link_graph": {
+        "inbound_total": 8,
+        "inbound_from_blog_index": true,
+        "inbound_editorial": 5,
+        "outbound_total": 8,
+        "in_sitemap": true,
+        "canonical_self": true
+      },
+      "freshness": {
+        "last_updated": "2026-07-14",
+        "days_stale": 163,
+        "priority": "Low",
+        "effort": "Moderate"
+      }
+    },
+    {
+      "file": "blog/how-to-choose-solar-street-lights.html",
+      "slug": "how-to-choose-solar-street-lights.html",
+      "url": "https://minglulighting.com/blog/how-to-choose-solar-street-lights.html",
+      "score": 72,
+      "rating": "Good",
+      "categories": {
+        "content": 21,
+        "seo": 21,
+        "eeat": 8,
+        "technical": 14,
+        "ai_citation": 8
+      },
+      "maxima": {
+        "content": 30,
+        "seo": 25,
+        "eeat": 15,
+        "technical": 15,
+        "ai_citation": 15
+      },
+      "issues": [
+        "no-data-sources",
+        "schema-no-person"
+      ],
+      "facts": {
+        "title": "How to Choose Solar Street Lights | Minglu",
+        "title_length": 42,
+        "description": "How to choose solar street lights: wattage, battery capacity, lumens, IP ratings and key factors for commercial and municipal projects.",
+        "description_length": 135,
+        "h1": [
+          "How to Choose Solar Street Lights for Your Project"
+        ],
+        "h2": [
+          "1. Determine Your Lighting Requirements",
+          "2. Understand Solar Panel Wattage vs. LED Wattage",
+          "3. Battery Capacity: The Most Critical Spec",
+          "4. LED Lumens and Light Distribution",
+          "5. IP Rating and Durability",
+          "6. Smart Controllers and Motion Sensors",
+          "7. Pole Height and Spacing",
+          "8. Certifications to Look For",
+          "Conclusion"
+        ],
+        "h3_count": 5,
+        "heading_skips": 0,
+        "word_count": 929,
+        "flesch": 45.2,
+        "avg_paragraph_words": 19.8,
+        "tables": 1,
+        "thead_tables": 1,
+        "quick_answer": false,
+        "faq": false,
+        "cta": true,
+        "source_section": false,
+        "self_mentions": 7,
+        "internal_body_links": 25,
+        "body_link_targets": [
+          "https://minglulighting.com/index.html",
+          "https://minglulighting.com/index.html",
+          "https://minglulighting.com/products.html",
+          "https://minglulighting.com/projects.html",
+          "https://minglulighting.com/blog.html",
+          "https://minglulighting.com/about.html",
+          "https://minglulighting.com/contact.html",
+          "https://minglulighting.com/contact.html",
+          "https://minglulighting.com/products.html?category=solar-street-light",
+          "https://minglulighting.com/blog.html",
+          "https://minglulighting.com/products.html?category=solar-street-light",
+          "https://minglulighting.com/products.html?category=solar-yard-light",
+          "https://minglulighting.com/products.html?category=led-flood-light",
+          "https://minglulighting.com/products.html",
+          "https://minglulighting.com/about.html",
+          "https://minglulighting.com/projects.html",
+          "https://minglulighting.com/blog.html",
+          "https://minglulighting.com/contact.html",
+          "https://minglulighting.com/faq.html",
+          "https://minglulighting.com/privacy.html",
+          "https://minglulighting.com/terms.html",
+          "https://minglulighting.com/refund-policy.html",
+          "tel:+8618098910947",
+          "mailto:minglulighting@gmail.com",
+          "https://minglulighting.com/privacy.html"
+        ],
+        "external_links": [],
+        "schema_types": [
+          "Article",
+          "BreadcrumbList",
+          "ImageObject",
+          "ListItem",
+          "Organization"
+        ],
+        "date_published": "2026-06-22",
+        "date_modified": "2026-06-22",
+        "images": 2,
+        "img_no_alt": 0,
+        "img_no_dim": 0,
+        "img_non_webp": 0,
+        "first_image_lazy": false,
+        "tokens": [
+          "battery",
+          "capacity",
+          "choose",
+          "commercial",
+          "factors",
+          "key",
+          "lights",
+          "lumens",
+          "minglu",
+          "municipal",
+          "project",
+          "projects",
+          "ratings",
+          "solar",
+          "street",
+          "wattage"
+        ]
+      },
+      "link_graph": {
+        "inbound_total": 5,
+        "inbound_from_blog_index": true,
+        "inbound_editorial": 4,
+        "outbound_total": 5,
+        "in_sitemap": true,
+        "canonical_self": true
+      },
+      "freshness": {
+        "last_updated": "2026-06-22",
+        "days_stale": 185,
+        "priority": "Low",
+        "effort": "Moderate"
+      }
+    },
+    {
+      "file": "blog/led-flood-light-vs-solar-flood-light.html",
+      "slug": "led-flood-light-vs-solar-flood-light.html",
+      "url": "https://minglulighting.com/blog/led-flood-light-vs-solar-flood-light.html",
+      "score": 72,
+      "rating": "Good",
+      "categories": {
+        "content": 22,
+        "seo": 20,
+        "eeat": 8,
+        "technical": 14,
+        "ai_citation": 8
+      },
+      "maxima": {
+        "content": 30,
+        "seo": 25,
+        "eeat": 15,
+        "technical": 15,
+        "ai_citation": 15
+      },
+      "issues": [
+        "title-length",
+        "no-data-sources",
+        "schema-no-person"
+      ],
+      "facts": {
+        "title": "LED vs Solar Flood Light | Minglu",
+        "title_length": 33,
+        "description": "LED flood light vs solar flood light: power, cost, installation, maintenance, brightness and best use cases. Which is right for you?",
+        "description_length": 132,
+        "h1": [
+          "LED Flood Light vs Solar Flood Light"
+        ],
+        "h2": [
+          "Quick Comparison Table",
+          "1. Power and Brightness",
+          "2. Installation Cost",
+          "3. Operating Cost",
+          "4. Reliability and Weather",
+          "5. Maintenance",
+          "6. Best Use Cases",
+          "7. Hybrid Solution: Best of Both Worlds",
+          "Conclusion"
+        ],
+        "h3_count": 6,
+        "heading_skips": 0,
+        "word_count": 943,
+        "flesch": 51.9,
+        "avg_paragraph_words": 27.2,
+        "tables": 1,
+        "thead_tables": 1,
+        "quick_answer": false,
+        "faq": false,
+        "cta": true,
+        "source_section": false,
+        "self_mentions": 6,
+        "internal_body_links": 26,
+        "body_link_targets": [
+          "https://minglulighting.com/index.html",
+          "https://minglulighting.com/index.html",
+          "https://minglulighting.com/products.html",
+          "https://minglulighting.com/projects.html",
+          "https://minglulighting.com/blog.html",
+          "https://minglulighting.com/about.html",
+          "https://minglulighting.com/contact.html",
+          "https://minglulighting.com/contact.html",
+          "https://minglulighting.com/products.html?category=led-flood-light",
+          "https://minglulighting.com/products.html?category=solar-flood-light",
+          "https://minglulighting.com/blog.html",
+          "https://minglulighting.com/products.html?category=solar-street-light",
+          "https://minglulighting.com/products.html?category=solar-yard-light",
+          "https://minglulighting.com/products.html?category=led-flood-light",
+          "https://minglulighting.com/products.html",
+          "https://minglulighting.com/about.html",
+          "https://minglulighting.com/projects.html",
+          "https://minglulighting.com/blog.html",
+          "https://minglulighting.com/contact.html",
+          "https://minglulighting.com/faq.html",
+          "https://minglulighting.com/privacy.html",
+          "https://minglulighting.com/terms.html",
+          "https://minglulighting.com/refund-policy.html",
+          "tel:+8618098910947",
+          "mailto:minglulighting@gmail.com",
+          "https://minglulighting.com/privacy.html"
+        ],
+        "external_links": [],
+        "schema_types": [
+          "Article",
+          "BreadcrumbList",
+          "ImageObject",
+          "ListItem",
+          "Organization"
+        ],
+        "date_published": "2026-06-22",
+        "date_modified": "2026-06-22",
+        "images": 2,
+        "img_no_alt": 0,
+        "img_no_dim": 0,
+        "img_non_webp": 0,
+        "first_image_lazy": false,
+        "tokens": [
+          "brightness",
+          "cases",
+          "cost",
+          "flood",
+          "installation",
+          "led",
+          "light",
+          "maintenance",
+          "minglu",
+          "power",
+          "right",
+          "solar"
+        ]
+      },
+      "link_graph": {
+        "inbound_total": 8,
+        "inbound_from_blog_index": true,
+        "inbound_editorial": 7,
+        "outbound_total": 8,
+        "in_sitemap": true,
+        "canonical_self": true
+      },
+      "freshness": {
+        "last_updated": "2026-06-22",
+        "days_stale": 185,
+        "priority": "Low",
+        "effort": "Moderate"
+      }
+    },
+    {
+      "file": "blog/top-solar-street-light-manufacturers-china-2026.html",
+      "slug": "top-solar-street-light-manufacturers-china-2026.html",
+      "url": "https://minglulighting.com/blog/top-solar-street-light-manufacturers-china-2026.html",
+      "score": 72,
+      "rating": "Good",
+      "categories": {
+        "content": 18,
+        "seo": 23,
+        "eeat": 8,
+        "technical": 14,
+        "ai_citation": 9
+      },
+      "maxima": {
+        "content": 30,
+        "seo": 25,
+        "eeat": 15,
+        "technical": 15,
+        "ai_citation": 15
+      },
+      "issues": [
+        "no-data-sources",
+        "schema-no-person",
+        "thin-content"
+      ],
+      "facts": {
+        "title": "Top Solar Street Light Manufacturers China 2026",
+        "title_length": 47,
+        "description": "Compare Chinese solar street light manufacturers by certifications, export experience, product range, customization and project support.",
+        "description_length": 136,
+        "h1": [
+          "Top Solar Street Light Manufacturers in China 2026"
+        ],
+        "h2": [
+          "Why Source Solar Street Lights from China?",
+          "Key Manufacturing Regions in China",
+          "How to Evaluate a Solar Street Light Manufacturer",
+          "Red Flags When Sourcing",
+          "Sample Pricing Benchmarks (FOB China, 2026)",
+          "Why Choose Minglu Lighting?"
+        ],
+        "h3_count": 8,
+        "heading_skips": 0,
+        "word_count": 715,
+        "flesch": 35.0,
+        "avg_paragraph_words": 23.1,
+        "tables": 2,
+        "thead_tables": 2,
+        "quick_answer": false,
+        "faq": false,
+        "cta": true,
+        "source_section": false,
+        "self_mentions": 6,
+        "internal_body_links": 7,
+        "body_link_targets": [
+          "https://minglulighting.com/blog/solar-street-light-price-guide-2026.html",
+          "https://minglulighting.com/contact.html",
+          "https://minglulighting.com/product/p134.html",
+          "https://minglulighting.com/products.html",
+          "https://minglulighting.com/category/solar-street-light.html",
+          "https://minglulighting.com/product/p2.html",
+          "https://minglulighting.com/about.html"
+        ],
+        "external_links": [],
+        "schema_types": [
+          "Article",
+          "BreadcrumbList",
+          "ImageObject",
+          "ListItem",
+          "Organization"
+        ],
+        "date_published": "2026-06-24",
+        "date_modified": "2026-06-24",
+        "images": 2,
+        "img_no_alt": 0,
+        "img_no_dim": 0,
+        "img_non_webp": 0,
+        "first_image_lazy": false,
+        "tokens": [
+          "certifications",
+          "china",
+          "chinese",
+          "compare",
+          "customization",
+          "experience",
+          "export",
+          "light",
+          "manufacturers",
+          "product",
+          "project",
+          "range",
+          "solar",
+          "street",
+          "support",
+          "top"
+        ]
+      },
+      "link_graph": {
+        "inbound_total": 5,
+        "inbound_from_blog_index": true,
+        "inbound_editorial": 4,
+        "outbound_total": 5,
+        "in_sitemap": true,
+        "canonical_self": true
+      },
+      "freshness": {
+        "last_updated": "2026-06-24",
+        "days_stale": 183,
+        "priority": "High",
+        "effort": "Moderate"
+      }
+    },
+    {
+      "file": "blog/future-of-solar-municipal-lighting-2026.html",
+      "slug": "future-of-solar-municipal-lighting-2026.html",
+      "url": "https://minglulighting.com/blog/future-of-solar-municipal-lighting-2026.html",
+      "score": 71,
+      "rating": "Good",
+      "categories": {
+        "content": 18,
+        "seo": 21,
+        "eeat": 8,
+        "technical": 14,
+        "ai_citation": 10
+      },
+      "maxima": {
+        "content": 30,
+        "seo": 25,
+        "eeat": 15,
+        "technical": 15,
+        "ai_citation": 15
+      },
+      "issues": [
+        "no-data-sources",
+        "schema-no-person",
+        "thin-content"
+      ],
+      "facts": {
+        "title": "Municipal Solar Lighting Trends | Minglu",
+        "title_length": 40,
+        "description": "IoT, AI energy management, hybrid systems and smart-city trends transforming municipal solar lighting. What cities need for 2026 planning.",
+        "description_length": 138,
+        "h1": [
+          "The Future of Municipal Solar Lighting: Trends Shaping 2026 and Beyond"
+        ],
+        "h2": [
+          "1. IoT-Connected Smart Lighting Networks",
+          "2. AI-Powered Energy Management",
+          "3. Hybrid Solar-Grid Systems",
+          "4. Advanced Battery Technology",
+          "5. Modular & Upgradeable Design",
+          "6. Recycling & Circular Economy",
+          "7. Municipal Adoption Trends",
+          "What This Means for Your Next Project"
+        ],
+        "h3_count": 2,
+        "heading_skips": 0,
+        "word_count": 765,
+        "flesch": -0.4,
+        "avg_paragraph_words": 18.1,
+        "tables": 2,
+        "thead_tables": 2,
+        "quick_answer": false,
+        "faq": false,
+        "cta": true,
+        "source_section": false,
+        "self_mentions": 2,
+        "internal_body_links": 1,
+        "body_link_targets": [
+          "https://minglulighting.com/products.html"
+        ],
+        "external_links": [],
+        "schema_types": [
+          "Article",
+          "BreadcrumbList",
+          "ImageObject",
+          "ListItem",
+          "Organization"
+        ],
+        "date_published": "2026-06-24",
+        "date_modified": "2026-06-24",
+        "images": 2,
+        "img_no_alt": 0,
+        "img_no_dim": 0,
+        "img_non_webp": 0,
+        "first_image_lazy": false,
+        "tokens": [
+          "beyond",
+          "cities",
+          "city",
+          "energy",
+          "future",
+          "hybrid",
+          "iot",
+          "lighting",
+          "management",
+          "minglu",
+          "municipal",
+          "need",
+          "planning",
+          "shaping",
+          "smart",
+          "solar",
+          "systems",
+          "transforming",
+          "trends"
+        ]
+      },
+      "link_graph": {
+        "inbound_total": 2,
+        "inbound_from_blog_index": true,
+        "inbound_editorial": 1,
+        "outbound_total": 2,
+        "in_sitemap": true,
+        "canonical_self": true
+      },
+      "freshness": {
+        "last_updated": "2026-06-24",
+        "days_stale": 183,
+        "priority": "High",
+        "effort": "Moderate"
+      }
+    },
+    {
+      "file": "blog/how-to-calculate-solar-street-light-battery-panel-size.html",
+      "slug": "how-to-calculate-solar-street-light-battery-panel-size.html",
+      "url": "https://minglulighting.com/blog/how-to-calculate-solar-street-light-battery-panel-size.html",
+      "score": 70,
+      "rating": "Good",
+      "categories": {
+        "content": 19,
+        "seo": 19,
+        "eeat": 8,
+        "technical": 14,
+        "ai_citation": 10
+      },
+      "maxima": {
+        "content": 30,
+        "seo": 25,
+        "eeat": 15,
+        "technical": 15,
+        "ai_citation": 15
+      },
+      "issues": [
+        "no-body-internal-links",
+        "no-data-sources",
+        "schema-no-person",
+        "thin-content"
+      ],
+      "facts": {
+        "title": "Solar Light Battery & Panel Sizing | Minglu",
+        "title_length": 43,
+        "description": "Step-by-step guide to sizing solar panels and batteries for street lights. Formulas, real examples and a calculator concept included.",
+        "description_length": 133,
+        "h1": [
+          "How to Calculate Solar Street Light Battery & Panel Size (With Formula)"
+        ],
+        "h2": [
+          "The Fundamental Formula",
+          "Real-World Example: 60W Solar Street Light",
+          "Solar Panel Sizing",
+          "Quick Reference Table",
+          "Dimming: The Free Upgrade"
+        ],
+        "h3_count": 5,
+        "heading_skips": 0,
+        "word_count": 523,
+        "flesch": 49.2,
+        "avg_paragraph_words": 14.3,
+        "tables": 3,
+        "thead_tables": 3,
+        "quick_answer": false,
+        "faq": false,
+        "cta": true,
+        "source_section": false,
+        "self_mentions": 2,
+        "internal_body_links": 0,
+        "body_link_targets": [],
+        "external_links": [],
+        "schema_types": [
+          "Article",
+          "BreadcrumbList",
+          "ImageObject",
+          "ListItem",
+          "Organization"
+        ],
+        "date_published": "2026-06-24",
+        "date_modified": "2026-06-24",
+        "images": 2,
+        "img_no_alt": 0,
+        "img_no_dim": 0,
+        "img_non_webp": 0,
+        "first_image_lazy": false,
+        "tokens": [
+          "batteries",
+          "battery",
+          "calculate",
+          "calculator",
+          "concept",
+          "examples",
+          "formula",
+          "formulas",
+          "included",
+          "light",
+          "lights",
+          "minglu",
+          "panel",
+          "panels",
+          "real",
+          "size",
+          "sizing",
+          "solar",
+          "street"
+        ]
+      },
+      "link_graph": {
+        "inbound_total": 8,
+        "inbound_from_blog_index": true,
+        "inbound_editorial": 6,
+        "outbound_total": 8,
+        "in_sitemap": true,
+        "canonical_self": true
+      },
+      "freshness": {
+        "last_updated": "2026-06-24",
+        "days_stale": 183,
+        "priority": "High",
+        "effort": "Moderate"
+      }
+    },
+    {
+      "file": "blog/solar-garden-lights-vs-low-voltage-landscape-lighting-2026.html",
+      "slug": "solar-garden-lights-vs-low-voltage-landscape-lighting-2026.html",
+      "url": "https://minglulighting.com/blog/solar-garden-lights-vs-low-voltage-landscape-lighting-2026.html",
+      "score": 70,
+      "rating": "Good",
+      "categories": {
+        "content": 20,
+        "seo": 19,
+        "eeat": 8,
+        "technical": 14,
+        "ai_citation": 9
+      },
+      "maxima": {
+        "content": 30,
+        "seo": 25,
+        "eeat": 15,
+        "technical": 15,
+        "ai_citation": 15
+      },
+      "issues": [
+        "no-body-internal-links",
+        "no-data-sources",
+        "schema-no-person"
+      ],
+      "facts": {
+        "title": "Solar vs Low Voltage Landscape Lights | Minglu",
+        "title_length": 46,
+        "description": "Solar garden lights vs low voltage (12V) landscape lighting: a data-driven cost, installation, brightness and maintenance comparison for commercial",
+        "description_length": 147,
+        "h1": [
+          "Solar Garden Lights vs Low Voltage Landscape Lighting: Which is Right for Your Commercial Property in 2026"
+        ],
+        "h2": [
+          "1. How the Two Systems Work",
+          "2. Upfront Equipment Cost",
+          "3. Installation and Labor",
+          "4. Energy and Operating Cost Over 5 Years",
+          "5. Brightness and Light Quality",
+          "6. Maintenance and Lifespan",
+          "7. Decision Matrix: Which Should You Specify?",
+          "8. Common Specification Mistakes",
+          "Conclusion"
+        ],
+        "h3_count": 4,
+        "heading_skips": 0,
+        "word_count": 1527,
+        "flesch": 43.6,
+        "avg_paragraph_words": 49.5,
+        "tables": 3,
+        "thead_tables": 3,
+        "quick_answer": false,
+        "faq": false,
+        "cta": true,
+        "source_section": false,
+        "self_mentions": 3,
+        "internal_body_links": 0,
+        "body_link_targets": [],
+        "external_links": [],
+        "schema_types": [
+          "Article",
+          "BreadcrumbList",
+          "ImageObject",
+          "ListItem",
+          "Organization"
+        ],
+        "date_published": "2026-09-29",
+        "date_modified": "2026-09-29",
+        "images": 2,
+        "img_no_alt": 0,
+        "img_no_dim": 0,
+        "img_non_webp": 0,
+        "first_image_lazy": false,
+        "tokens": [
+          "12v",
+          "brightness",
+          "commercial",
+          "comparison",
+          "cost",
+          "data",
+          "driven",
+          "garden",
+          "installation",
+          "landscape",
+          "lighting",
+          "lights",
+          "low",
+          "maintenance",
+          "minglu",
+          "property",
+          "right",
+          "solar",
+          "voltage"
+        ]
+      },
+      "link_graph": {
+        "inbound_total": 3,
+        "inbound_from_blog_index": true,
+        "inbound_editorial": 2,
+        "outbound_total": 3,
+        "in_sitemap": true,
+        "canonical_self": true
+      },
+      "freshness": {
+        "last_updated": "2026-09-29",
+        "days_stale": 86,
+        "priority": "Low",
+        "effort": "Moderate"
+      }
+    },
+    {
+      "file": "blog/solar-street-light-price-guide-2026.html",
+      "slug": "solar-street-light-price-guide-2026.html",
+      "url": "https://minglulighting.com/blog/solar-street-light-price-guide-2026.html",
+      "score": 70,
+      "rating": "Good",
+      "categories": {
+        "content": 19,
+        "seo": 21,
+        "eeat": 8,
+        "technical": 14,
+        "ai_citation": 8
+      },
+      "maxima": {
+        "content": 30,
+        "seo": 25,
+        "eeat": 15,
+        "technical": 15,
+        "ai_citation": 15
+      },
+      "issues": [
+        "no-data-sources",
+        "schema-no-person",
+        "thin-content"
+      ],
+      "facts": {
+        "title": "Solar Street Light Price Guide 2026 - Minglu Lighting",
+        "title_length": 53,
+        "description": "Solar street light prices in 2026. Compare costs for 30W to 300W models. Understand what affects pricing and get wholesale factory-direct prices from China.",
+        "description_length": 156,
+        "h1": [
+          "Solar Street Light Price Guide 2026"
+        ],
+        "h2": [
+          "Price Ranges by Wattage (FOB China, USD)",
+          "What Affects Solar Street Light Price?",
+          "Hidden Costs to Consider",
+          "All-in-One vs All-in-Two: Price Difference",
+          "Conclusion"
+        ],
+        "h3_count": 10,
+        "heading_skips": 0,
+        "word_count": 730,
+        "flesch": 47.6,
+        "avg_paragraph_words": 24.5,
+        "tables": 1,
+        "thead_tables": 1,
+        "quick_answer": false,
+        "faq": false,
+        "cta": true,
+        "source_section": false,
+        "self_mentions": 6,
+        "internal_body_links": 25,
+        "body_link_targets": [
+          "https://minglulighting.com/index.html",
+          "https://minglulighting.com/index.html",
+          "https://minglulighting.com/products.html",
+          "https://minglulighting.com/projects.html",
+          "https://minglulighting.com/blog.html",
+          "https://minglulighting.com/about.html",
+          "https://minglulighting.com/contact.html",
+          "https://minglulighting.com/contact.html",
+          "https://minglulighting.com/products.html?category=solar-street-light",
+          "https://minglulighting.com/blog.html",
+          "https://minglulighting.com/products.html?category=solar-street-light",
+          "https://minglulighting.com/products.html?category=solar-yard-light",
+          "https://minglulighting.com/products.html?category=led-flood-light",
+          "https://minglulighting.com/products.html",
+          "https://minglulighting.com/about.html",
+          "https://minglulighting.com/projects.html",
+          "https://minglulighting.com/blog.html",
+          "https://minglulighting.com/contact.html",
+          "https://minglulighting.com/faq.html",
+          "https://minglulighting.com/privacy.html",
+          "https://minglulighting.com/terms.html",
+          "https://minglulighting.com/refund-policy.html",
+          "tel:+8618098910947",
+          "mailto:minglulighting@gmail.com",
+          "https://minglulighting.com/privacy.html"
+        ],
+        "external_links": [],
+        "schema_types": [
+          "Article",
+          "BreadcrumbList",
+          "ImageObject",
+          "ListItem",
+          "Organization"
+        ],
+        "date_published": "2026-06-22",
+        "date_modified": "2026-06-22",
+        "images": 2,
+        "img_no_alt": 0,
+        "img_no_dim": 0,
+        "img_non_webp": 0,
+        "first_image_lazy": false,
+        "tokens": [
+          "300w",
+          "30w",
+          "affects",
+          "china",
+          "compare",
+          "costs",
+          "direct",
+          "factory",
+          "get",
+          "light",
+          "lighting",
+          "minglu",
+          "models",
+          "price",
+          "prices",
+          "pricing",
+          "solar",
+          "street",
+          "understand",
+          "wholesale"
+        ]
+      },
+      "link_graph": {
+        "inbound_total": 9,
+        "inbound_from_blog_index": true,
+        "inbound_editorial": 6,
+        "outbound_total": 9,
+        "in_sitemap": true,
+        "canonical_self": true
+      },
+      "freshness": {
+        "last_updated": "2026-06-22",
+        "days_stale": 185,
+        "priority": "High",
+        "effort": "Moderate"
+      }
+    }
+  ],
+  "cannibalization": [
+    {
+      "a": "led-flood-light-retrofit-halogen-metal-halide-2026.html",
+      "b": "led-street-light-retrofit-hps-metal-halide-2026.html",
+      "jaccard": 0.48,
+      "coverage": 0.71,
+      "shared": [
+        "energy",
+        "halide",
+        "led",
+        "light",
+        "math",
+        "metal",
+        "minglu",
+        "payback",
+        "performance",
+        "replacing",
+        "retrofit",
+        "savings"
+      ]
+    },
+    {
+      "a": "led-vs-solar-street-light-comparison.html",
+      "b": "solar-vs-grid-street-light-5-year-tco.html",
+      "jaccard": 0.44,
+      "coverage": 0.63,
+      "shared": [
+        "compare",
+        "cost",
+        "energy",
+        "including",
+        "installation",
+        "light",
+        "lights",
+        "maintenance",
+        "minglu",
+        "project",
+        "solar",
+        "street"
+      ]
+    },
+    {
+      "a": "led-flood-light-vs-solar-flood-light.html",
+      "b": "led-vs-solar-street-light-comparison.html",
+      "jaccard": 0.41,
+      "coverage": 0.75,
+      "shared": [
+        "cost",
+        "installation",
+        "led",
+        "light",
+        "maintenance",
+        "minglu",
+        "power",
+        "right",
+        "solar"
+      ]
+    },
+    {
+      "a": "led-flood-light-buying-guide-2026.html",
+      "b": "solar-flood-light-buying-guide-2026.html",
+      "jaccard": 0.38,
+      "coverage": 0.6,
+      "shared": [
+        "buying",
+        "checklist",
+        "commercial",
+        "flood",
+        "light",
+        "lumen",
+        "lumens",
+        "minglu",
+        "sizing",
+        "spec",
+        "specs",
+        "tender"
+      ]
+    },
+    {
+      "a": "led-flood-light-buying-guide-2026.html",
+      "b": "led-street-light-buying-guide-2026.html",
+      "jaccard": 0.36,
+      "coverage": 0.56,
+      "shared": [
+        "buying",
+        "cct",
+        "checklist",
+        "commercial",
+        "led",
+        "light",
+        "lumens",
+        "rating",
+        "spec",
+        "wattage"
+      ]
+    },
+    {
+      "a": "solar-flood-light-battery-autonomy-guide-2026.html",
+      "b": "solar-flood-light-buying-guide-2026.html",
+      "jaccard": 0.35,
+      "coverage": 0.55,
+      "shared": [
+        "autonomy",
+        "b2b",
+        "battery",
+        "checklist",
+        "commercial",
+        "flood",
+        "light",
+        "minglu",
+        "panel",
+        "sizing",
+        "solar",
+        "tables"
+      ]
+    }
+  ]
+}
