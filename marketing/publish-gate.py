@@ -16,6 +16,7 @@
   6. sitemap 格式合法、loc 无重复、lastmod 为 YYYY-MM-DD
   7. 版本号引用统一（products-data.js / main.js / style.css 无混杂版本）
   8. --online 时用 curl + UA 全量验证线上图片可达
+  9. 公开页面无第三方联系邮箱（白名单 minglulighting@gmail.com 与表单占位 you@company.com）
 
 退出码：0 = 全通过，1 = 有 ERROR。
 """
@@ -206,6 +207,28 @@ def c_online():
     return bad[:50]
 
 
+# 9. no stray third-party contact emails on public pages
+def c_third_party_emails():
+    allow = {'minglulighting@gmail.com', 'you@company.com'}
+    bad = set()
+    for f in text_files():
+        if f.startswith('marketing/'):
+            continue
+        s = open(f, encoding='utf-8', errors='ignore').read()
+        emails = set(re.findall(r'[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}', s))
+        for m in re.finditer(r'data-cfemail="([0-9a-f]+)"', s):
+            h = m.group(1)
+            k = int(h[:2], 16)
+            try:
+                emails.add(bytes(int(h[i:i+2], 16) ^ k for i in range(2, len(h), 2)).decode('utf-8'))
+            except Exception:
+                pass
+        for e in emails:
+            if e.lower() not in allow:
+                bad.add('%s: %s' % (f, e))
+    return sorted(bad)[:30]
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--online', action='store_true')
@@ -219,6 +242,7 @@ def main():
     check('JSON-LD 可解析', c_jsonld)
     check('sitemap 合法', c_sitemap)
     check('版本号统一', c_versions)
+    check('无第三方邮箱残留', c_third_party_emails)
     if args.online:
         check('线上图片可达', c_online)
 
