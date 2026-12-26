@@ -25,9 +25,9 @@ REQUIRED = [
     (r'class="btn-quote">Quick Quote</a>', 'Quick Quote'),
     (r'class="whatsapp-float"[^>]*id="whatsappFloat"', 'WhatsApp float'),
     (r'id="cookieBanner"', 'cookie banner'),
-    (r'style\.css\?v=10', 'style.css v10'),
-    (r'products-data\.js\?v=53', 'products-data.js v53'),
-    (r'main\.js\?v=9', 'main.js v9'),
+    (r'style\.css\?v=11', 'style.css v11'),
+    (r'products-data\.js\?v=54', 'products-data.js v54'),
+    (r'main\.js\?v=10', 'main.js v10'),
     (r"gtag\('config',\s*'G-94KWTC5HK4'\)", 'GA4'),
     (r'rel="canonical"', 'canonical'),
 ]

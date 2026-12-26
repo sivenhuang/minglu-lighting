@@ -98,11 +98,17 @@ function buildCategoryCards() {
     const grid = document.getElementById('categoriesGrid');
     if (!grid || typeof CATEGORIES === 'undefined' || typeof PRODUCTS === 'undefined') return;
 
-    // Find a representative product image for each category
+    // Find a representative product image for each category, avoiding featured-product images
+    function normImg(s) {
+        try { return decodeURIComponent(s).replace(/^\.\//, ''); } catch (e) { return s; }
+    }
+    const featuredImages = new Set(
+        PRODUCTS.filter(p => p.featured && p.image).map(p => normImg(p.image))
+    );
     function getCategoryImage(slug) {
-        const product = PRODUCTS.find(p => p.categorySlug === slug && p.image && !p.image.includes('placeholder'));
+        const list = PRODUCTS.filter(p => p.categorySlug === slug && p.image && !p.image.includes('placeholder'));
+        const product = list.find(p => !featuredImages.has(normImg(p.image))) || list[0];
         if (product) return product.image;
-        // Fallback: any product with that category
         const anyProduct = PRODUCTS.find(p => p.categorySlug === slug);
         return anyProduct ? anyProduct.image : '';
     }
@@ -697,22 +703,49 @@ function initBackToTop() {
 function initCookieConsent() {
     var banner = document.getElementById('cookieBanner');
     if (!banner) return;
-    if (localStorage.getItem('cookie_consent') === 'accepted') return;
-    // Show after a small delay
+    var choice = null;
+    try { choice = localStorage.getItem('cookie_consent'); } catch (e) {}
+    if (choice === 'accepted' || choice === 'declined') return;
+    var container = banner.querySelector('.container');
+    var accept = banner.querySelector('.cookie-btn');
+    if (container && accept && !banner.querySelector('.cookie-actions')) {
+        var actions = document.createElement('div');
+        actions.className = 'cookie-actions';
+        var decline = document.createElement('button');
+        decline.type = 'button';
+        decline.className = 'cookie-btn cookie-decline';
+        decline.textContent = 'Decline';
+        decline.addEventListener('click', function() { declineCookies(); });
+        actions.appendChild(decline);
+        actions.appendChild(accept);
+        container.appendChild(actions);
+    }
     setTimeout(function() { banner.classList.add('show'); }, 500);
 }
-function acceptCookies() {
-    localStorage.setItem('cookie_consent', 'accepted');
-    if (typeof gtag === 'function') {
-        gtag('consent', 'update', {
-            'ad_storage': 'granted',
-            'analytics_storage': 'granted',
-            'ad_user_data': 'granted',
-            'ad_personalization': 'granted'
-        });
-    }
+function hideCookieBanner() {
     var banner = document.getElementById('cookieBanner');
     if (banner) { banner.classList.remove('show'); }
 }
+function updateCookieConsent(state) {
+    if (typeof gtag === 'function') {
+        gtag('consent', 'update', {
+            'ad_storage': state,
+            'analytics_storage': state,
+            'ad_user_data': state,
+            'ad_personalization': state
+        });
+    }
+}
+function acceptCookies() {
+    try { localStorage.setItem('cookie_consent', 'accepted'); } catch (e) {}
+    updateCookieConsent('granted');
+    hideCookieBanner();
+}
+function declineCookies() {
+    try { localStorage.setItem('cookie_consent', 'declined'); } catch (e) {}
+    updateCookieConsent('denied');
+    hideCookieBanner();
+}
 // Expose globally
 window.acceptCookies = acceptCookies;
+window.declineCookies = declineCookies;
