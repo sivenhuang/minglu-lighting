@@ -49,51 +49,152 @@
     <link rel="preconnect" href="https://www.googletagmanager.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
     <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet"></noscript>
+        <link rel="stylesheet" href="../assets/css/style.css?v=11">
     <style>
-/* Critical CSS prevents flash of unstyled content */
-:root{--white:#f1f5f9;--green-500:#22c55e;--green-400:#4ade80;--green-50:#f0fdf4;--slate-50:#f8fafc;--slate-100:#f1f5f9;--slate-300:#1e293b;--slate-400:#475569;--slate-700:#334155;--slate-800:#1e293b;--slate-900:#0f172a;--slate-950:#020617;--radius-lg:12px}
+/* === Self-contained base (keeps preview and live rendering consistent) === */
+:root{--teal:#0d9488;--teal-dark:#0f766e;--amber:#f59e0b;--ink:#0f172a;--body:#334155;--muted:#64748b;--line:#e2e8f0;--surface:#f8fafc;--radius-sm:6px}
 *,::after,::before{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{font-family:Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:#0a1628;color:#f1f5f9;line-height:1.6;min-height:100vh;overflow-x:hidden}
+body{font-family:Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:#ffffff;color:var(--body);line-height:1.7;min-height:100vh;overflow-x:hidden}
+a{color:var(--teal);text-decoration:none}
+img{max-width:100%;height:auto;display:block}
 .container{width:100%;max-width:1280px;margin:0 auto;padding:0 24px}
-.header{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(10,22,40,.92);backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.06);height:80px;display:flex;align-items:center}
+.header{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(10,22,40,.94);backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.06);height:80px;display:flex;align-items:center}
 .header .container{display:flex;align-items:center;justify-content:space-between;height:100%}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none}
 .logo-img{height:44px;width:auto;border-radius:6px}
 .logo-text{font-size:1.2rem;font-weight:800;color:#f1f5f9}
 .logo-text span{color:#4ade80}
-.nav{display:flex;align-items:center;gap:32px}
+.nav{display:flex;align-items:center;gap:30px}
 .nav a{color:#94a3b8;text-decoration:none;font-size:.9rem;font-weight:500;transition:color .2s}
 .nav a.active,.nav a:hover{color:#4ade80}
-.btn-quote{background:#22c55e;color:#fff;padding:10px 20px;border-radius:50px;text-decoration:none;font-weight:600;font-size:.85rem}
-.hero{position:relative;display:flex;align-items:center;background:linear-gradient(135deg,#0a1628 0%,#0f172a 30%,#134e2e 70%,#0a1628 100%);overflow:hidden;padding:140px 0 44px;min-height:700px}
-.hero-content{position:relative;z-index:2;width:100%;display:grid;grid-template-columns:1fr 1.35fr;gap:48px;align-items:center;padding:36px 0}
-.hero-text h1{font-size:3.5rem;font-weight:900;line-height:1.1;margin-bottom:20px;color:#f1f5f9}
-.hero-text .highlight{color:#4ade80}
-.solar-showcase{position:relative;width:100%;aspect-ratio:4/3;border-radius:12px;display:flex;align-items:center;justify-content:center;background:radial-gradient(ellipse at 50% 50%,rgba(34,197,94,.06) 0%,transparent 70%)}
-.hero-carousel{position:relative;width:100%;height:100%}
-.hero-product-img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;border-radius:12px;opacity:0;z-index:2}
-.hero-product-img.active{opacity:1;z-index:3}
-.mobile-menu-btn{display:none}
-@media(max-width:900px){
-.hero-content{grid-template-columns:1fr;gap:24px}
-.hero-text h1{font-size:2rem}
-.hero{padding:120px 0 32px;min-height:auto}
-.nav{display:none}
-.mobile-menu-btn{display:flex}
-}
-@media(max-width:600px){
-.container{padding:0 12px}
-.hero{padding:100px 0 24px;min-height:auto}
-.hero-text h1{font-size:1.6rem}
-}
+.nav-dropdown{position:relative}
+.nav-dropdown-menu{display:none}
+.header-actions{display:flex;align-items:center;gap:16px}
+.btn-quote{display:inline-block;background:#22c55e;color:#ffffff;padding:10px 20px;border-radius:50px;text-decoration:none;font-weight:600;font-size:.85rem}
+.btn-quote:hover{background:#16a34a;color:#ffffff}
+.mobile-menu-btn{display:none;flex-direction:column;gap:5px;background:none;border:0;cursor:pointer;padding:8px}
+.mobile-menu-btn span{display:block;width:22px;height:2px;background:#f1f5f9;border-radius:2px}
+@media(max-width:900px){.nav{display:none}.mobile-menu-btn{display:flex}}
+@media(max-width:600px){.container{padding:0 16px}}
 
-/* === Blog hero title sizing === */
-body .page-hero h1 { font-size: clamp(1.35rem, 2.5vw, 2.1rem); font-weight: 800; line-height: 1.28; letter-spacing: -.015em; margin-bottom: 14px; }
-body .page-hero p { font-size: 1.05rem; }
-/* === /Blog hero title sizing === */
-</style>
-    <link rel="stylesheet" href="../assets/css/style.css?v=11"><script async src="https://www.googletagmanager.com/gtag/js?id=G-94KWTC5HK4"></script>
+/* === Article header === */
+body .page-hero.article-hero{background:#f8fafc;border-bottom:1px solid var(--line);padding:120px 0 42px;text-align:left}
+body .page-hero.article-hero::before{display:none}
+body .page-hero.article-hero .container{max-width:860px !important}
+.article-breadcrumb{display:flex;align-items:center;gap:9px;font-size:.78rem;color:var(--muted);margin-bottom:20px}
+.article-breadcrumb a{color:var(--muted)}
+.article-breadcrumb a:hover{color:var(--teal)}
+.article-breadcrumb span[aria-hidden]{opacity:.5}
+.article-kicker{display:block;font-size:.72rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--teal);margin-bottom:12px}
+body .page-hero.article-hero h1{max-width:820px;margin:0 0 14px;font-size:clamp(1.5rem,2.9vw,2.15rem);font-weight:800;line-height:1.26;letter-spacing:-.02em;color:var(--ink)}
+body .page-hero.article-hero .article-deck{max-width:760px;font-size:1.02rem;line-height:1.65;color:#475569}
+.article-byline{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin-top:22px;padding-top:18px;border-top:1px solid var(--line);font-size:.84rem;color:var(--muted)}
+.article-byline strong{color:var(--ink);font-weight:600}
+.byline-sep{width:3px;height:3px;border-radius:50%;background:#94a3b8}
+
+/* === Article body === */
+.blog-article{max-width:860px;margin:0 auto;padding:0 24px}
+.blog-article-body{padding:40px 0 10px;font-size:1.03rem;line-height:1.82;color:var(--body)}
+.blog-article-body p{margin:0 0 1.35em}
+.blog-article-body p:last-child{margin-bottom:0}
+.article-lead{font-size:1.11rem;line-height:1.75;color:var(--ink);margin-bottom:1.7em}
+.blog-article-body a{color:var(--teal);text-decoration:underline;text-decoration-color:rgba(13,148,136,.28);text-underline-offset:3px}
+.blog-article-body a:hover{color:var(--teal-dark);text-decoration-color:var(--teal-dark)}
+.blog-article-body a[target="_blank"]{font-size:.86em;white-space:nowrap}
+.blog-article-body h2{font-size:1.38rem;font-weight:800;letter-spacing:-.015em;line-height:1.35;color:var(--ink);margin:2.3em 0 .6em}
+.blog-article-body h2:first-of-type{margin-top:0}
+.blog-article-body h2 .sec-num{color:var(--teal);font-size:.88em;font-weight:700;margin-right:.45em}
+.blog-article-body h3{font-size:1.08rem;font-weight:700;line-height:1.4;color:var(--ink);margin:1.7em 0 .5em}
+.blog-article-body ul,.blog-article-body ol{margin:0 0 1.45em;padding-left:1.4em}
+.blog-article-body li{margin-bottom:.55em}
+.blog-article-body li::marker{color:var(--teal)}
+.blog-article-body strong{color:var(--ink);font-weight:700}
+
+.takeaways{background:#ffffff;border:1px solid var(--line);border-left:3px solid var(--teal);border-radius:var(--radius-sm);padding:20px 24px 18px;margin:0 0 32px}
+.takeaways-head{font-size:.72rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--teal);margin-bottom:12px}
+.takeaways ul{margin:0;padding-left:1.25em;font-size:.95rem;line-height:1.7}
+.takeaways li{margin-bottom:.5em}
+.takeaways li:last-child{margin-bottom:0}
+
+.article-toc{margin:0 0 34px;padding:18px 0 20px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.toc-title{font-size:.72rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
+.article-toc ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 28px}
+.article-toc li{margin:0;font-size:.88rem;line-height:1.45}
+.article-toc li a{color:var(--body);text-decoration:none;display:block;padding:2px 0}
+.article-toc li a:hover{color:var(--teal)}
+.article-toc li a::before{content:attr(data-num);color:var(--teal);font-weight:700;margin-right:8px;font-size:.82em}
+
+.table-wrap{overflow-x:auto;margin:1.7em 0 1.9em;border:1px solid var(--line);border-radius:var(--radius-sm)}
+.spec-table{width:100%;border-collapse:collapse;font-size:.9rem;line-height:1.55}
+.spec-table thead th{background:var(--surface);color:var(--ink);text-align:left;font-size:.74rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:12px 15px;border-bottom:2px solid var(--teal)}
+.spec-table tbody td{padding:12px 15px;border-top:1px solid var(--line);vertical-align:top}
+.spec-table tbody td:first-child{font-weight:600;color:var(--ink)}
+
+.blog-article-body ul.note{list-style:none;padding-left:0;font-size:.85rem;color:var(--muted);line-height:1.65}
+.blog-article-body ul.note li{padding-left:1em;position:relative;margin-bottom:.5em}
+.blog-article-body ul.note li::before{content:'\2022';position:absolute;left:0;color:var(--teal)}
+.blog-article-cta{margin:42px 0 0;padding:30px 32px;border-radius:var(--radius-sm);background:var(--surface);border:1px solid var(--line);text-align:left}
+.blog-article-cta h3{color:var(--ink);font-size:1.2rem;font-weight:800;margin-bottom:10px}
+.blog-article-cta p{color:#475569;margin-bottom:18px}
+.blog-article-cta .btn-quote{background:var(--teal);color:#ffffff}
+.blog-article-cta .btn-quote:hover{background:var(--teal-dark);color:#ffffff}
+.blog-back{margin:26px 0 40px;font-size:.88rem;color:var(--muted)}
+.blog-back a{color:var(--muted);text-decoration:none}
+.blog-back a:hover{color:var(--teal)}
+
+/* === Minimal footer and floating elements === */
+.footer{background:#0f172a;color:#94a3b8;padding:56px 0 28px}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1.3fr;gap:32px}
+.footer-brand p{font-size:.88rem;margin:16px 0;line-height:1.65}
+.footer-social{display:flex;gap:10px}
+.footer-social a{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border:1px solid rgba(255,255,255,.15);border-radius:50%;color:#cbd5e1;font-size:.75rem}
+.footer-col h3{color:#f1f5f9;font-size:.95rem;margin-bottom:14px}
+.footer-col a{display:block;color:#94a3b8;font-size:.86rem;margin-bottom:9px;line-height:1.5}
+.footer-col a:hover{color:#4ade80}
+.footer-bottom{margin-top:40px;padding-top:20px;border-top:1px solid rgba(255,255,255,.08);display:flex;justify-content:space-between;align-items:center;font-size:.8rem}
+.footer-certifications{display:flex;gap:10px}
+.footer-certifications span{border:1px solid rgba(255,255,255,.14);border-radius:4px;padding:3px 8px;font-size:.72rem}
+.whatsapp-float{position:fixed;bottom:32px;right:30px;z-index:999;display:flex;align-items:center;gap:10px;background:#25d366;color:#ffffff;padding:0 24px;height:52px;border-radius:50px;box-shadow:0 8px 30px rgba(37,211,102,.4);transition:all .3s;font-weight:600;font-size:14px;box-sizing:border-box}
+.whatsapp-float.shift-left{right:150px}
+.whatsapp-float:hover{transform:translateY(-4px) scale(1.02);box-shadow:0 12px 40px rgba(37,211,102,.6);color:#ffffff}
+.whatsapp-float svg{width:24px;height:24px}
+.back-to-top{position:fixed;right:30px;bottom:32px;z-index:999;display:flex;align-items:center;gap:6px;background:#25d366;color:#ffffff;padding:0 24px;height:52px;border:none;border-radius:50px;box-shadow:0 8px 30px rgba(37,211,102,.4);cursor:pointer;font-weight:600;font-size:14px;font-family:inherit;box-sizing:border-box;opacity:0;visibility:hidden;transform:translateY(10px);pointer-events:none;transition:opacity .35s,visibility .35s,transform .35s,box-shadow .3s}
+.back-to-top.visible{opacity:1;visibility:visible;transform:translateY(0);pointer-events:auto}
+.back-to-top:hover{transform:translateY(-4px) scale(1.02);box-shadow:0 12px 40px rgba(37,211,102,.6);color:#ffffff}
+.back-to-top .arrow{font-size:20px;line-height:1;display:inline-flex;align-items:center}
+@media(max-width:600px){.whatsapp-float,.back-to-top{bottom:20px;right:20px;padding:0 18px;height:44px;font-size:13px}.whatsapp-float.shift-left{right:100px}.whatsapp-float span,.back-to-top span{display:none}}
+.cookie-banner{position:fixed;left:0;right:0;bottom:0;z-index:95;background:#0f172a;color:#e2e8f0;padding:12px 0;font-size:.82rem}
+.cookie-banner .container{display:flex;align-items:center;justify-content:space-between;gap:16px;max-width:1280px}
+.cookie-banner a{color:#4ade80;text-decoration:underline}
+.cookie-btn{background:#22c55e;color:#ffffff;border:0;border-radius:50px;padding:7px 18px;font-weight:600;cursor:pointer}
+
+@media(max-width:700px){
+    .blog-article,.blog-article > .container{padding:0 18px}
+    .blog-article-body{padding-top:30px;font-size:1rem}
+    .article-toc ol{grid-template-columns:1fr}
+    .footer-grid{grid-template-columns:1fr 1fr}
+    .footer-bottom{flex-direction:column;gap:12px}
+}
+/* === Extensions for all article structures === */
+.blog-article-meta{display:flex;justify-content:flex-start;gap:10px;font-size:.82rem;color:var(--muted);margin-bottom:20px}
+.blog-article-body .table-note{font-size:.82rem;color:var(--muted);margin:-1em 0 1.6em}
+.blog-article-body blockquote{border-left:3px solid var(--teal);padding:14px 20px;margin:1.6em 0;background:var(--surface);border-radius:0 var(--radius-sm) var(--radius-sm) 0;color:#475569;font-style:italic}
+.blog-article-body img{border-radius:var(--radius-sm);margin:1.6em 0}
+.blog-article-body .takeaways{border:1px solid var(--line);border-left:3px solid var(--teal);border-radius:var(--radius-sm);padding:20px 24px;margin:0 0 32px;background:#ffffff}
+.blog-article-body .takeaways strong{display:block;font-size:.72rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--teal);margin-bottom:12px}
+.blog-article-body .takeaways ul{margin:0;padding-left:1.25em;font-size:.95rem;line-height:1.7}
+.blog-article-body .quick-answer{background:#f0fdfa;border:1px solid #ccfbf1;border-left:3px solid var(--teal);border-radius:var(--radius-sm);padding:20px 24px;margin:0 0 32px}
+.blog-article-body .quick-answer h2{font-size:1.12rem;margin:0 0 10px}
+.blog-article-body .quick-answer h2 .sec-num{display:none}
+.blog-article-body .quick-answer p:last-child{margin-bottom:0}
+.blog-article-cta{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-sm);padding:30px 32px;margin:42px 0 0;text-align:left;color:var(--body)}
+.blog-article-cta h3{color:var(--ink);font-size:1.2rem;font-weight:800;margin-bottom:10px}
+.blog-article-cta p{color:#475569;margin-bottom:18px}
+.blog-article-cta .btn-quote,.blog-article-cta .btn-whatsapp-lg{display:inline-flex;align-items:center;gap:10px;background:var(--teal);color:#ffffff;padding:12px 26px;border-radius:50px;text-decoration:none;font-weight:600;font-size:.9rem}
+.blog-article-cta .btn-quote:hover,.blog-article-cta .btn-whatsapp-lg:hover{background:var(--teal-dark);color:#ffffff}
+@media(max-width:700px){.blog-article-cta{padding:24px 20px}}
+    </style><script async src="https://www.googletagmanager.com/gtag/js?id=G-94KWTC5HK4"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}gtag('consent', 'default', {'ad_storage': 'denied','analytics_storage': 'denied','ad_user_data': 'denied','ad_personalization': 'denied','wait_for_update': 500});try{if(localStorage.getItem('cookie_consent')==='accepted'){gtag('consent','update',{'ad_storage':'granted','analytics_storage':'granted','ad_user_data':'granted','ad_personalization':'granted'});}}catch(e){}
@@ -129,24 +230,46 @@ body .page-hero p { font-size: 1.05rem; }
     </div>
 </header>
 
-<section class="page-hero">
+<section class="page-hero article-hero">
     <div class="container">
+        <nav class="article-breadcrumb" aria-label="Breadcrumb">
+            <a href="../index.html">Home</a><span aria-hidden="true">/</span><a href="../blog.html">Blog</a>
+        </nav>
+        <span class="article-kicker">Technical Guide · Minglu Lighting</span>
         <h1>Solar Flood Light Battery and Autonomy Guide: Sizing Runtime for Commercial Projects in 2026</h1>
-        <p>Expert insights from Minglu Lighting, your solar and LED lighting partner</p>
+        <p class="article-deck">Size solar flood light battery capacity, panel watts and autonomy days with worked formulas, planning tables and a B2B procurement checklist for 2026.</p>
+        <div class="article-byline">
+            <span>By <strong>Minglu Lighting</strong></span><span class="byline-sep"></span><time datetime="2026-12-15">December 15, 2026</time><span class="byline-sep"></span><span>10 min read</span>
+        </div>
     </div>
 </section>
 
 <article class="blog-article">
     <div class="container">
-        <div class="blog-article-meta">
-            <span>2026-12-15</span><span>·</span><span>10 min</span><span>·</span><span>Technical Guide</span>
-        </div>
-
-        <p>Specifications printed on a solar flood light box rarely describe what the fixture will do at midnight. A label may read 300W while the LED driver actually draws 25W, the panel is rated 40 Wp, and the battery stores 200 Wh. Ask two buyers what that light will do on the third cloudy night and you will get two answers. For municipalities, security contractors and property developers, the gap between a marketed number and delivered runtime turns into callback visits, failed acceptance tests and dissatisfied site managers.</p>
+        <div class="blog-article-body">
+<p class="article-lead">Specifications printed on a solar flood light box rarely describe what the fixture will do at midnight. A label may read 300W while the LED driver actually draws 25W, the panel is rated 40 Wp, and the battery stores 200 Wh. Ask two buyers what that light will do on the third cloudy night and you will get two answers. For municipalities, security contractors and property developers, the gap between a marketed number and delivered runtime turns into callback visits, failed acceptance tests and dissatisfied site managers.</p>
 
         <p>Runtime is an energy budget question. Size the budget from the night backwards and the marketing noise disappears. This guide sets out the formulas, planning ranges and verification steps Minglu Lighting uses when specifying <a href="../category/solar-flood-light.html">solar flood lights</a> for commercial projects. The same logic applies whether you are lighting a warehouse perimeter, a billboard, a car park or a remote compound.</p>
 
-        <h2>1. The Three Inputs That Set Runtime</h2>
+                <nav class="article-toc" aria-label="Table of contents">
+            <div class="toc-title">Contents</div>
+            <ol>
+                <li><a href="#the-three-inputs-that-set-runtime" data-num="01">The Three Inputs That Set Runtime</a></li>
+                <li><a href="#convert-watts-and-hours-into-nightly-watt-hours" data-num="02">Convert Watts and Hours into Nightly Watt-Hours</a></li>
+                <li><a href="#size-the-battery-from-the-night-not-the-panel" data-num="03">Size the Battery from the Night, Not the Panel</a></li>
+                <li><a href="#size-the-panel-against-the-worst-month" data-num="04">Size the Panel Against the Worst Month</a></li>
+                <li><a href="#battery-chemistry-and-temperature-behaviour" data-num="05">Battery Chemistry and Temperature Behaviour</a></li>
+                <li><a href="#what-cloudy-day-autonomy-really-costs" data-num="06">What Cloudy-Day Autonomy Really Costs</a></li>
+                <li><a href="#how-to-read-a-supplier-specification-sheet" data-num="07">How to Read a Supplier Specification Sheet</a></li>
+                <li><a href="#five-sizing-mistakes-that-cause-midnight-switch-off" data-num="08">Five Sizing Mistakes That Cause Midnight Switch-Off</a></li>
+                <li><a href="#worked-example-warehouse-perimeter-upgrade" data-num="09">Worked Example: Warehouse Perimeter Upgrade</a></li>
+                <li><a href="#procurement-checklist-before-you-sign" data-num="10">Procurement Checklist Before You Sign</a></li>
+                <li><a href="#data-sources" data-num="11">Data Sources</a></li>
+                <li><a href="#conclusion" data-num="12">Conclusion</a></li>
+            </ol>
+        </nav>
+
+<h2 id="the-three-inputs-that-set-runtime"><span class="sec-num">1</span>The Three Inputs That Set Runtime</h2>
         <p>Every credible sizing exercise starts with three numbers. Anything a supplier tells you without these three numbers is a guess.</p>
         <ul>
             <li><strong>LED draw in watts.</strong> The electrical power the driver sends to the LEDs, measured at the battery, not the number printed on the carton.</li>
@@ -154,7 +277,7 @@ body .page-hero p { font-size: 1.05rem; }
             <li><strong>Autonomy days.</strong> The number of consecutive nights with little or no solar input that the light must survive at acceptable output.</li>
         </ul>
         <p>Industry guidance for engineering grade solar lighting places autonomy at two to three rainy days for flood applications, with some all-in-one design standards using three to five days as a planning range. Security and signage sites usually require full night operation, while a garden path may only need five or six hours.</p>
-        <table class="spec-table">
+        <div class="table-wrap"><table class="spec-table">
             <thead><tr><th>Application</th><th>Typical hours</th><th>Autonomy to specify</th><th>Design note</th></tr></thead>
             <tbody>
                 <tr><td>Garden or decorative path</td><td>5 to 6 h</td><td>1 to 2 nights</td><td>Low lux target, short runtime eases sizing</td></tr>
@@ -162,20 +285,20 @@ body .page-hero p { font-size: 1.05rem; }
                 <tr><td>Warehouse perimeter</td><td>10 to 14 h</td><td>2 to 3 nights</td><td>Pair with motion boost for security zones</td></tr>
                 <tr><td>Remote industrial yard</td><td>12 h</td><td>3 to 5 nights</td><td>Access cost justifies a larger battery</td></tr>
             </tbody>
-        </table>
+        </table></div>
 
-        <h2>2. Convert Watts and Hours into Nightly Watt-Hours</h2>
+        <h2 id="convert-watts-and-hours-into-nightly-watt-hours"><span class="sec-num">2</span>Convert Watts and Hours into Nightly Watt-Hours</h2>
         <p>Batteries store energy in watt-hours, so the first calculation converts a load into an energy demand.</p>
         <p><strong>E night = LED draw (W) x hours per night (h)</strong></p>
         <p>A 50W flood light running for 12 hours consumes 600 Wh per night. A 30W unit running for 10 hours consumes 300 Wh. This figure drives both the battery and the panel, so get it agreed in writing before comparing quotations.</p>
         <p>Programmed dimming changes the equation in your favour. A common commercial profile runs the light at full output for the first four hours, then drops to 50 percent until dawn. For a 50W fixture that means 50W x 4h plus 25W x 8h, or 400 Wh instead of 600 Wh. Design standards for all-in-one solar systems report average energy reductions of 20 to 50 percent from time-based and sensor-based dimming, with effective autonomy extended by one to two days in low-traffic applications.</p>
         <p>Confirm the dimming schedule still meets the minimum maintained lux at acceptance testing.</p>
 
-        <h2>3. Size the Battery from the Night, Not the Panel</h2>
+        <h2 id="size-the-battery-from-the-night-not-the-panel"><span class="sec-num">3</span>Size the Battery from the Night, Not the Panel</h2>
         <p>Once nightly energy is known, the nominal battery capacity follows from autonomy, usable depth of discharge and a design margin.</p>
         <p><strong>C nominal = (E night x autonomy days) / usable DoD x margin</strong></p>
         <p>LiFePO4 cells typically allow 80 to 90 percent depth of discharge, whereas AGM or gel lead-acid batteries are usually planned at 40 to 60 percent. Published engineering guidance applies an 80 percent DoD figure for LiFePO4 and recommends a 15 to 25 percent capacity margin to cover aging, temperature effects and soiling. A 20 percent margin is a sensible default for commercial tenders.</p>
-        <table class="spec-table">
+        <div class="table-wrap"><table class="spec-table">
             <thead><tr><th>LED draw and runtime</th><th>Nightly energy</th><th>Autonomy</th><th>Nominal battery at 80% DoD + 20% margin</th><th>Equivalent at 12.8 V</th></tr></thead>
             <tbody>
                 <tr><td>30 W x 10 h</td><td>300 Wh</td><td>2 nights</td><td>900 Wh</td><td>about 70 Ah</td></tr>
@@ -183,14 +306,14 @@ body .page-hero p { font-size: 1.05rem; }
                 <tr><td>50 W x 12 h</td><td>600 Wh</td><td>3 nights</td><td>2,700 Wh</td><td>about 211 Ah</td></tr>
                 <tr><td>100 W x 12 h</td><td>1,200 Wh</td><td>3 nights</td><td>5,400 Wh</td><td>about 422 Ah</td></tr>
             </tbody>
-        </table>
+        </table></div>
         <p>Convert amp-hours to watt-hours before comparing quotations. A 20 Ah pack at 3.2 V stores about 64 Wh, while the same rating at 12.8 V stores about 256 Wh. Published ranges put LiFePO4 at 2,000 to 5,000 cycles against 300 to 1,200 for lead-acid, which narrows the upfront price gap once replacement visits are counted.</p>
 
-        <h2>4. Size the Panel Against the Worst Month</h2>
+        <h2 id="size-the-panel-against-the-worst-month"><span class="sec-num">4</span>Size the Panel Against the Worst Month</h2>
         <p>The panel must replace a full night of energy in a single good day, with enough surplus to rebuild the reserve after cloudy weather.</p>
         <p><strong>P panel = E night / (peak sun hours in worst month x system efficiency)</strong></p>
         <p>Typical peak sun hours fall in the 3 to 6 h per day band, and system efficiency of 0.7 to 0.85 accounts for heat, dust, cable loss and controller loss. Use the worst month for the site rather than the annual average. Winter brings the shortest days and the longest nights at the same time, which is the hardest case for any off-grid luminaire.</p>
-        <table class="spec-table">
+        <div class="table-wrap"><table class="spec-table">
             <thead><tr><th>Peak sun hours, worst month</th><th>Base panel for 600 Wh/night at 0.7 efficiency</th><th>With 20% design margin</th></tr></thead>
             <tbody>
                 <tr><td>3.0 h</td><td>286 Wp</td><td>about 345 Wp</td></tr>
@@ -198,11 +321,11 @@ body .page-hero p { font-size: 1.05rem; }
                 <tr><td>5.0 h</td><td>171 Wp</td><td>about 205 Wp</td></tr>
                 <tr><td>6.0 h</td><td>143 Wp</td><td>about 170 Wp</td></tr>
             </tbody>
-        </table>
+        </table></div>
         <p>Very large panels increase wind load on wall brackets. If the calculated panel becomes impractical, reduce the load through dimming or use a remote panel on a separate mast. Our <a href="../blog/solar-flood-light-buying-guide-2026.html">solar flood light buying guide</a> covers form-factor options.</p>
 
-        <h2>5. Battery Chemistry and Temperature Behaviour</h2>
-        <table class="spec-table">
+        <h2 id="battery-chemistry-and-temperature-behaviour"><span class="sec-num">5</span>Battery Chemistry and Temperature Behaviour</h2>
+        <div class="table-wrap"><table class="spec-table">
             <thead><tr><th>Factor</th><th>LiFePO4</th><th>AGM or gel lead-acid</th></tr></thead>
             <tbody>
                 <tr><td>Usable depth of discharge</td><td>80% to 90%</td><td>40% to 60%</td></tr>
@@ -211,16 +334,16 @@ body .page-hero p { font-size: 1.05rem; }
                 <tr><td>Replacement interval in daily use</td><td>8 to 12 years</td><td>1 to 4 years</td></tr>
                 <tr><td>Cold weather behaviour</td><td>BMS inhibits charging below freezing</td><td>Charging slows, capacity falls</td></tr>
             </tbody>
-        </table>
+        </table></div>
         <p>Plan for 20 to 30 percent capacity fade over eight to ten years, derate at low temperatures, and specify a BMS with cell balancing and cold-weather charge inhibition. Ask for the temperature range at which full rated capacity applies.</p>
 
-        <h2>6. What Cloudy-Day Autonomy Really Costs</h2>
+        <h2 id="what-cloudy-day-autonomy-really-costs"><span class="sec-num">6</span>What Cloudy-Day Autonomy Really Costs</h2>
         <p>Autonomy is a purchased insurance policy. Moving from two nights to three raises nominal battery capacity by 50 percent for the same load, which affects price, weight, enclosure size and pole loading. For a remote site where a service visit costs more than the battery, the extra capacity is easy to justify. For an accessible urban car park, two nights with a solid dimming profile may deliver the same practical reliability.</p>
         <p>State-of-charge dimming and motion sensing, which hold a 30 to 40 percent standby before boosting to full output, stretch two nights of nominal storage closer to three. Check that the schedule still satisfies the required lux.</p>
 
-        <h2>7. How to Read a Supplier Specification Sheet</h2>
+        <h2 id="how-to-read-a-supplier-specification-sheet"><span class="sec-num">7</span>How to Read a Supplier Specification Sheet</h2>
         <p>Marketing wattage is the most common source of disputes in this category. A single "500W" claim can refer to the chip rating, the panel peak power or a comparison with an old halogen lamp. Ask for measured electrical input, stored energy and panel output instead.</p>
-        <table class="spec-table">
+        <div class="table-wrap"><table class="spec-table">
             <thead><tr><th>Claim on the box</th><th>Request in writing</th><th>Why it matters</th></tr></thead>
             <tbody>
                 <tr><td>LED power in watts</td><td>Driver input watts and delivered lumens</td><td>Determines nightly energy and light level</td></tr>
@@ -230,10 +353,10 @@ body .page-hero p { font-size: 1.05rem; }
                 <tr><td>Rainy-day backup</td><td>Autonomy nights at stated DoD</td><td>Defines how many days the claim covers</td></tr>
                 <tr><td>IP rating</td><td>Tested rating for luminaire and battery enclosure</td><td>Battery chambers often have a lower rating</td></tr>
             </tbody>
-        </table>
+        </table></div>
         <p>Request the energy-balance calculation. A credible supplier can show one good day of harvest covering one night of use, plus a battery sized for the agreed nights.</p>
 
-        <h2>8. Five Sizing Mistakes That Cause Midnight Switch-Off</h2>
+        <h2 id="five-sizing-mistakes-that-cause-midnight-switch-off"><span class="sec-num">8</span>Five Sizing Mistakes That Cause Midnight Switch-Off</h2>
         <ul>
             <li><strong>Starting with the panel.</strong> Panel size follows nightly energy. Working in the opposite direction produces a fixture that looks impressive in daylight and fades by midnight.</li>
             <li><strong>Comparing amp-hours across voltages.</strong> Convert to watt-hours before evaluating two quotations side by side.</li>
@@ -242,7 +365,7 @@ body .page-hero p { font-size: 1.05rem; }
             <li><strong>Ignoring aging margin.</strong> A system that exactly meets demand on day one will fall short by year three.</li>
         </ul>
 
-        <h2>9. Worked Example: Warehouse Perimeter Upgrade</h2>
+        <h2 id="worked-example-warehouse-perimeter-upgrade"><span class="sec-num">9</span>Worked Example: Warehouse Perimeter Upgrade</h2>
         <p>A logistics operator needs 20 solar flood lights around a loading yard. Each fixture runs 12 hours per night at 50W. The site records 4.0 peak sun hours in its worst month, and the design uses 0.75 system efficiency with two nights of autonomy.</p>
         <ul>
             <li>Nightly energy per fixture: 50W x 12h = 600 Wh.</li>
@@ -254,8 +377,8 @@ body .page-hero p { font-size: 1.05rem; }
         <p>A profile that drops to 50 percent after four hours cuts nightly energy to 400 Wh. The same battery then carries more than three nights, or the spec falls to about 1,200 Wh with a 160 Wp panel.</p>
         <p>Apply the same method to any site using our <a href="../products.html">product range</a>, and use the <a href="../blog/how-to-calculate-solar-street-light-battery-panel-size.html">battery and panel calculation guide</a> when the application shifts from flood lighting to road lighting. Our <a href="../blog/led-flood-light-vs-solar-flood-light.html">LED versus solar flood light comparison</a> explains when grid power remains the better choice.</p>
 
-        <h2>10. Procurement Checklist Before You Sign</h2>
-        <table class="spec-table">
+        <h2 id="procurement-checklist-before-you-sign"><span class="sec-num">10</span>Procurement Checklist Before You Sign</h2>
+        <div class="table-wrap"><table class="spec-table">
             <thead><tr><th>Check</th><th>Acceptable evidence</th></tr></thead>
             <tbody>
                 <tr><td>Measured LED input and lumen output</td><td>Datasheet plus factory test report</td></tr>
@@ -265,10 +388,10 @@ body .page-hero p { font-size: 1.05rem; }
                 <tr><td>Ingress protection</td><td>Certificate covering luminaire and battery box</td></tr>
                 <tr><td>Warranty and replacement path</td><td>Written terms for battery and driver</td></tr>
             </tbody>
-        </table>
+        </table></div>
         <p>Browse the <a href="../category/solar-flood-light.html">solar flood light category</a> or <a href="../contact.html">contact our engineering team</a> for a calculated proposal.</p>
 
-        <h2>Data Sources</h2>
+        <h2 id="data-sources"><span class="sec-num">11</span>Data Sources</h2>
         <ul>
             <li>SOLARTODO, Design Standards for All-in-One Solar Streetlights, battery and PV sizing formulas, autonomy and dimming guidance.</li>
             <li>GreenSun Lighting, Lithium Battery vs Lead-Acid Battery for Solar LED Lights, DoD, cycle life and efficiency ranges.</li>
@@ -277,18 +400,20 @@ body .page-hero p { font-size: 1.05rem; }
             <li>Operose Power, solar flood light specifications, typical runtime profiles and mounting practice.</li>
         </ul>
 
-        <h2>Conclusion</h2>
+        <h2 id="conclusion"><span class="sec-num">12</span>Conclusion</h2>
         <p>Reliable solar flood lighting starts with a defined night, not a wattage on a carton. Fix the operating hours, choose the number of cloudy nights to survive, convert the load into watt-hours, then size the battery and panel with a margin for heat, dust and aging. LiFePO4 storage with a 15 to 25 percent design margin and worst-month panel sizing gives commercial buyers a specification that survives both acceptance testing and year three of service.</p>
         <p>Minglu Lighting prepares the full energy-balance calculation for each project, using your local solar resource, operating schedule and maintenance access. Send the site details and receive a configured proposal with battery capacity, panel rating and expected runtime.</p>
+        </div>
 
         <div class="blog-article-cta">
             <h3>Get a Solar Flood Light Runtime Calculation</h3>
             <p>Share your site location, operating hours and autonomy requirement. Our team will return a battery and panel recommendation with a written energy balance within 24 hours.</p>
-            <a href="https://wa.me/8618098910947" rel="nofollow noopener" target="_blank" style="display:inline-flex;background:#25D366;color:#fff;padding:14px 32px;border-radius:50px;text-decoration:none;font-weight:700;align-items:center;gap:10px;">
+            <a href="https://wa.me/8618098910947" rel="nofollow noopener" target="_blank">
                 <svg viewBox="0 0 24 24" fill="currentColor" width="24" height="24"><path d="M17.47 14.64c-.27-.13-1.62-.8-1.87-.89-.25-.09-.43-.13-.62.13-.19.27-.75.89-.92 1.07-.17.18-.34.2-.62.07-.27-.13-1.15-.42-2.19-1.35-.81-.73-1.36-1.63-1.52-1.9-.17-.27 0-.42.13-.55.13-.13.27-.34.41-.52.13-.17.17-.27.27-.47.09-.2.04-.37 0-.5-.04-.13-.62-1.5-.85-2.06-.22-.54-.45-.47-.62-.48h-.52c-.17 0-.47.07-.7.37-.24.3-.92.9-.92 2.2s.94 2.56 1.07 2.73c.13.17 1.88 2.87 4.57 3.88.64.27 1.13.43 1.52.55.64.2 1.22.17 1.68.1.52-.08 1.62-.66 1.85-1.3.23-.63.23-1.17.16-1.3-.07-.13-.25-.2-.52-.33zM12.02 21.47c-1.14 0-2.27-.17-3.34-.5l-.24-.09-2.49.65.67-2.43-.16-.25A9.18 9.18 0 012.7 12.02C2.7 6.98 6.83 3 12.02 3c2.42 0 4.7.94 6.4 2.64a8.98 8.98 0 012.6 6.38c0 5.2-4.13 9.45-9 9.45z"/></svg>
                 Chat on WhatsApp
             </a>
         </div>
+        <div class="blog-back"><a href="../blog.html">&larr; Back to all guides</a></div>
     </div>
 </article>
 

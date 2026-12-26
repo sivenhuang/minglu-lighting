@@ -77,51 +77,152 @@
     <link rel="preconnect" href="https://www.googletagmanager.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
     <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet"></noscript>
+        <link rel="stylesheet" href="../assets/css/style.css?v=11">
     <style>
-/* Critical CSS prevents flash of unstyled content */
-:root{--white:#f1f5f9;--green-500:#22c55e;--green-400:#4ade80;--green-50:#f0fdf4;--slate-50:#f8fafc;--slate-100:#f1f5f9;--slate-300:#1e293b;--slate-400:#475569;--slate-700:#334155;--slate-800:#1e293b;--slate-900:#0f172a;--slate-950:#020617;--radius-lg:12px}
+/* === Self-contained base (keeps preview and live rendering consistent) === */
+:root{--teal:#0d9488;--teal-dark:#0f766e;--amber:#f59e0b;--ink:#0f172a;--body:#334155;--muted:#64748b;--line:#e2e8f0;--surface:#f8fafc;--radius-sm:6px}
 *,::after,::before{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{font-family:Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:#0a1628;color:#f1f5f9;line-height:1.6;min-height:100vh;overflow-x:hidden}
+body{font-family:Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:#ffffff;color:var(--body);line-height:1.7;min-height:100vh;overflow-x:hidden}
+a{color:var(--teal);text-decoration:none}
+img{max-width:100%;height:auto;display:block}
 .container{width:100%;max-width:1280px;margin:0 auto;padding:0 24px}
-.header{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(10,22,40,.92);backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.06);height:80px;display:flex;align-items:center}
+.header{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(10,22,40,.94);backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.06);height:80px;display:flex;align-items:center}
 .header .container{display:flex;align-items:center;justify-content:space-between;height:100%}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none}
 .logo-img{height:44px;width:auto;border-radius:6px}
 .logo-text{font-size:1.2rem;font-weight:800;color:#f1f5f9}
 .logo-text span{color:#4ade80}
-.nav{display:flex;align-items:center;gap:32px}
+.nav{display:flex;align-items:center;gap:30px}
 .nav a{color:#94a3b8;text-decoration:none;font-size:.9rem;font-weight:500;transition:color .2s}
 .nav a.active,.nav a:hover{color:#4ade80}
-.btn-quote{background:#22c55e;color:#fff;padding:10px 20px;border-radius:50px;text-decoration:none;font-weight:600;font-size:.85rem}
-.hero{position:relative;display:flex;align-items:center;background:linear-gradient(135deg,#0a1628 0%,#0f172a 30%,#134e2e 70%,#0a1628 100%);overflow:hidden;padding:140px 0 44px;min-height:700px}
-.hero-content{position:relative;z-index:2;width:100%;display:grid;grid-template-columns:1fr 1.35fr;gap:48px;align-items:center;padding:36px 0}
-.hero-text h1{font-size:3.5rem;font-weight:900;line-height:1.1;margin-bottom:20px;color:#f1f5f9}
-.hero-text .highlight{color:#4ade80}
-.solar-showcase{position:relative;width:100%;aspect-ratio:4/3;border-radius:12px;display:flex;align-items:center;justify-content:center;background:radial-gradient(ellipse at 50% 50%,rgba(34,197,94,.06) 0%,transparent 70%)}
-.hero-carousel{position:relative;width:100%;height:100%}
-.hero-product-img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;border-radius:12px;opacity:0;z-index:2}
-.hero-product-img.active{opacity:1;z-index:3}
-.mobile-menu-btn{display:none}
-@media(max-width:900px){
-.hero-content{grid-template-columns:1fr;gap:24px}
-.hero-text h1{font-size:2rem}
-.hero{padding:120px 0 32px;min-height:auto}
-.nav{display:none}
-.mobile-menu-btn{display:flex}
-}
-@media(max-width:600px){
-.container{padding:0 12px}
-.hero{padding:100px 0 24px;min-height:auto}
-.hero-text h1{font-size:1.6rem}
-}
+.nav-dropdown{position:relative}
+.nav-dropdown-menu{display:none}
+.header-actions{display:flex;align-items:center;gap:16px}
+.btn-quote{display:inline-block;background:#22c55e;color:#ffffff;padding:10px 20px;border-radius:50px;text-decoration:none;font-weight:600;font-size:.85rem}
+.btn-quote:hover{background:#16a34a;color:#ffffff}
+.mobile-menu-btn{display:none;flex-direction:column;gap:5px;background:none;border:0;cursor:pointer;padding:8px}
+.mobile-menu-btn span{display:block;width:22px;height:2px;background:#f1f5f9;border-radius:2px}
+@media(max-width:900px){.nav{display:none}.mobile-menu-btn{display:flex}}
+@media(max-width:600px){.container{padding:0 16px}}
 
-/* === Blog hero title sizing === */
-body .page-hero h1 { font-size: clamp(1.35rem, 2.5vw, 2.1rem); font-weight: 800; line-height: 1.28; letter-spacing: -.015em; margin-bottom: 14px; }
-body .page-hero p { font-size: 1.05rem; }
-/* === /Blog hero title sizing === */
-</style>
-    <link rel="stylesheet" href="../assets/css/style.css?v=11"><script async src="https://www.googletagmanager.com/gtag/js?id=G-94KWTC5HK4"></script>
+/* === Article header === */
+body .page-hero.article-hero{background:#f8fafc;border-bottom:1px solid var(--line);padding:120px 0 42px;text-align:left}
+body .page-hero.article-hero::before{display:none}
+body .page-hero.article-hero .container{max-width:860px !important}
+.article-breadcrumb{display:flex;align-items:center;gap:9px;font-size:.78rem;color:var(--muted);margin-bottom:20px}
+.article-breadcrumb a{color:var(--muted)}
+.article-breadcrumb a:hover{color:var(--teal)}
+.article-breadcrumb span[aria-hidden]{opacity:.5}
+.article-kicker{display:block;font-size:.72rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--teal);margin-bottom:12px}
+body .page-hero.article-hero h1{max-width:820px;margin:0 0 14px;font-size:clamp(1.5rem,2.9vw,2.15rem);font-weight:800;line-height:1.26;letter-spacing:-.02em;color:var(--ink)}
+body .page-hero.article-hero .article-deck{max-width:760px;font-size:1.02rem;line-height:1.65;color:#475569}
+.article-byline{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin-top:22px;padding-top:18px;border-top:1px solid var(--line);font-size:.84rem;color:var(--muted)}
+.article-byline strong{color:var(--ink);font-weight:600}
+.byline-sep{width:3px;height:3px;border-radius:50%;background:#94a3b8}
+
+/* === Article body === */
+.blog-article{max-width:860px;margin:0 auto;padding:0 24px}
+.blog-article-body{padding:40px 0 10px;font-size:1.03rem;line-height:1.82;color:var(--body)}
+.blog-article-body p{margin:0 0 1.35em}
+.blog-article-body p:last-child{margin-bottom:0}
+.article-lead{font-size:1.11rem;line-height:1.75;color:var(--ink);margin-bottom:1.7em}
+.blog-article-body a{color:var(--teal);text-decoration:underline;text-decoration-color:rgba(13,148,136,.28);text-underline-offset:3px}
+.blog-article-body a:hover{color:var(--teal-dark);text-decoration-color:var(--teal-dark)}
+.blog-article-body a[target="_blank"]{font-size:.86em;white-space:nowrap}
+.blog-article-body h2{font-size:1.38rem;font-weight:800;letter-spacing:-.015em;line-height:1.35;color:var(--ink);margin:2.3em 0 .6em}
+.blog-article-body h2:first-of-type{margin-top:0}
+.blog-article-body h2 .sec-num{color:var(--teal);font-size:.88em;font-weight:700;margin-right:.45em}
+.blog-article-body h3{font-size:1.08rem;font-weight:700;line-height:1.4;color:var(--ink);margin:1.7em 0 .5em}
+.blog-article-body ul,.blog-article-body ol{margin:0 0 1.45em;padding-left:1.4em}
+.blog-article-body li{margin-bottom:.55em}
+.blog-article-body li::marker{color:var(--teal)}
+.blog-article-body strong{color:var(--ink);font-weight:700}
+
+.takeaways{background:#ffffff;border:1px solid var(--line);border-left:3px solid var(--teal);border-radius:var(--radius-sm);padding:20px 24px 18px;margin:0 0 32px}
+.takeaways-head{font-size:.72rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--teal);margin-bottom:12px}
+.takeaways ul{margin:0;padding-left:1.25em;font-size:.95rem;line-height:1.7}
+.takeaways li{margin-bottom:.5em}
+.takeaways li:last-child{margin-bottom:0}
+
+.article-toc{margin:0 0 34px;padding:18px 0 20px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.toc-title{font-size:.72rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
+.article-toc ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 28px}
+.article-toc li{margin:0;font-size:.88rem;line-height:1.45}
+.article-toc li a{color:var(--body);text-decoration:none;display:block;padding:2px 0}
+.article-toc li a:hover{color:var(--teal)}
+.article-toc li a::before{content:attr(data-num);color:var(--teal);font-weight:700;margin-right:8px;font-size:.82em}
+
+.table-wrap{overflow-x:auto;margin:1.7em 0 1.9em;border:1px solid var(--line);border-radius:var(--radius-sm)}
+.spec-table{width:100%;border-collapse:collapse;font-size:.9rem;line-height:1.55}
+.spec-table thead th{background:var(--surface);color:var(--ink);text-align:left;font-size:.74rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:12px 15px;border-bottom:2px solid var(--teal)}
+.spec-table tbody td{padding:12px 15px;border-top:1px solid var(--line);vertical-align:top}
+.spec-table tbody td:first-child{font-weight:600;color:var(--ink)}
+
+.blog-article-body ul.note{list-style:none;padding-left:0;font-size:.85rem;color:var(--muted);line-height:1.65}
+.blog-article-body ul.note li{padding-left:1em;position:relative;margin-bottom:.5em}
+.blog-article-body ul.note li::before{content:'\2022';position:absolute;left:0;color:var(--teal)}
+.blog-article-cta{margin:42px 0 0;padding:30px 32px;border-radius:var(--radius-sm);background:var(--surface);border:1px solid var(--line);text-align:left}
+.blog-article-cta h3{color:var(--ink);font-size:1.2rem;font-weight:800;margin-bottom:10px}
+.blog-article-cta p{color:#475569;margin-bottom:18px}
+.blog-article-cta .btn-quote{background:var(--teal);color:#ffffff}
+.blog-article-cta .btn-quote:hover{background:var(--teal-dark);color:#ffffff}
+.blog-back{margin:26px 0 40px;font-size:.88rem;color:var(--muted)}
+.blog-back a{color:var(--muted);text-decoration:none}
+.blog-back a:hover{color:var(--teal)}
+
+/* === Minimal footer and floating elements === */
+.footer{background:#0f172a;color:#94a3b8;padding:56px 0 28px}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1.3fr;gap:32px}
+.footer-brand p{font-size:.88rem;margin:16px 0;line-height:1.65}
+.footer-social{display:flex;gap:10px}
+.footer-social a{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border:1px solid rgba(255,255,255,.15);border-radius:50%;color:#cbd5e1;font-size:.75rem}
+.footer-col h3{color:#f1f5f9;font-size:.95rem;margin-bottom:14px}
+.footer-col a{display:block;color:#94a3b8;font-size:.86rem;margin-bottom:9px;line-height:1.5}
+.footer-col a:hover{color:#4ade80}
+.footer-bottom{margin-top:40px;padding-top:20px;border-top:1px solid rgba(255,255,255,.08);display:flex;justify-content:space-between;align-items:center;font-size:.8rem}
+.footer-certifications{display:flex;gap:10px}
+.footer-certifications span{border:1px solid rgba(255,255,255,.14);border-radius:4px;padding:3px 8px;font-size:.72rem}
+.whatsapp-float{position:fixed;bottom:32px;right:30px;z-index:999;display:flex;align-items:center;gap:10px;background:#25d366;color:#ffffff;padding:0 24px;height:52px;border-radius:50px;box-shadow:0 8px 30px rgba(37,211,102,.4);transition:all .3s;font-weight:600;font-size:14px;box-sizing:border-box}
+.whatsapp-float.shift-left{right:150px}
+.whatsapp-float:hover{transform:translateY(-4px) scale(1.02);box-shadow:0 12px 40px rgba(37,211,102,.6);color:#ffffff}
+.whatsapp-float svg{width:24px;height:24px}
+.back-to-top{position:fixed;right:30px;bottom:32px;z-index:999;display:flex;align-items:center;gap:6px;background:#25d366;color:#ffffff;padding:0 24px;height:52px;border:none;border-radius:50px;box-shadow:0 8px 30px rgba(37,211,102,.4);cursor:pointer;font-weight:600;font-size:14px;font-family:inherit;box-sizing:border-box;opacity:0;visibility:hidden;transform:translateY(10px);pointer-events:none;transition:opacity .35s,visibility .35s,transform .35s,box-shadow .3s}
+.back-to-top.visible{opacity:1;visibility:visible;transform:translateY(0);pointer-events:auto}
+.back-to-top:hover{transform:translateY(-4px) scale(1.02);box-shadow:0 12px 40px rgba(37,211,102,.6);color:#ffffff}
+.back-to-top .arrow{font-size:20px;line-height:1;display:inline-flex;align-items:center}
+@media(max-width:600px){.whatsapp-float,.back-to-top{bottom:20px;right:20px;padding:0 18px;height:44px;font-size:13px}.whatsapp-float.shift-left{right:100px}.whatsapp-float span,.back-to-top span{display:none}}
+.cookie-banner{position:fixed;left:0;right:0;bottom:0;z-index:95;background:#0f172a;color:#e2e8f0;padding:12px 0;font-size:.82rem}
+.cookie-banner .container{display:flex;align-items:center;justify-content:space-between;gap:16px;max-width:1280px}
+.cookie-banner a{color:#4ade80;text-decoration:underline}
+.cookie-btn{background:#22c55e;color:#ffffff;border:0;border-radius:50px;padding:7px 18px;font-weight:600;cursor:pointer}
+
+@media(max-width:700px){
+    .blog-article,.blog-article > .container{padding:0 18px}
+    .blog-article-body{padding-top:30px;font-size:1rem}
+    .article-toc ol{grid-template-columns:1fr}
+    .footer-grid{grid-template-columns:1fr 1fr}
+    .footer-bottom{flex-direction:column;gap:12px}
+}
+/* === Extensions for all article structures === */
+.blog-article-meta{display:flex;justify-content:flex-start;gap:10px;font-size:.82rem;color:var(--muted);margin-bottom:20px}
+.blog-article-body .table-note{font-size:.82rem;color:var(--muted);margin:-1em 0 1.6em}
+.blog-article-body blockquote{border-left:3px solid var(--teal);padding:14px 20px;margin:1.6em 0;background:var(--surface);border-radius:0 var(--radius-sm) var(--radius-sm) 0;color:#475569;font-style:italic}
+.blog-article-body img{border-radius:var(--radius-sm);margin:1.6em 0}
+.blog-article-body .takeaways{border:1px solid var(--line);border-left:3px solid var(--teal);border-radius:var(--radius-sm);padding:20px 24px;margin:0 0 32px;background:#ffffff}
+.blog-article-body .takeaways strong{display:block;font-size:.72rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--teal);margin-bottom:12px}
+.blog-article-body .takeaways ul{margin:0;padding-left:1.25em;font-size:.95rem;line-height:1.7}
+.blog-article-body .quick-answer{background:#f0fdfa;border:1px solid #ccfbf1;border-left:3px solid var(--teal);border-radius:var(--radius-sm);padding:20px 24px;margin:0 0 32px}
+.blog-article-body .quick-answer h2{font-size:1.12rem;margin:0 0 10px}
+.blog-article-body .quick-answer h2 .sec-num{display:none}
+.blog-article-body .quick-answer p:last-child{margin-bottom:0}
+.blog-article-cta{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-sm);padding:30px 32px;margin:42px 0 0;text-align:left;color:var(--body)}
+.blog-article-cta h3{color:var(--ink);font-size:1.2rem;font-weight:800;margin-bottom:10px}
+.blog-article-cta p{color:#475569;margin-bottom:18px}
+.blog-article-cta .btn-quote,.blog-article-cta .btn-whatsapp-lg{display:inline-flex;align-items:center;gap:10px;background:var(--teal);color:#ffffff;padding:12px 26px;border-radius:50px;text-decoration:none;font-weight:600;font-size:.9rem}
+.blog-article-cta .btn-quote:hover,.blog-article-cta .btn-whatsapp-lg:hover{background:var(--teal-dark);color:#ffffff}
+@media(max-width:700px){.blog-article-cta{padding:24px 20px}}
+    </style><script async src="https://www.googletagmanager.com/gtag/js?id=G-94KWTC5HK4"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}gtag('consent', 'default', {'ad_storage': 'denied','analytics_storage': 'denied','ad_user_data': 'denied','ad_personalization': 'denied','wait_for_update': 500});try{if(localStorage.getItem('cookie_consent')==='accepted'){gtag('consent','update',{'ad_storage':'granted','analytics_storage':'granted','ad_user_data':'granted','ad_personalization':'granted'});}}catch(e){}
@@ -158,20 +259,24 @@ body .page-hero p { font-size: 1.05rem; }
 </header>
 
 
-<section class="page-hero">
+<section class="page-hero article-hero">
     <div class="container">
+        <nav class="article-breadcrumb" aria-label="Breadcrumb">
+            <a href="../index.html">Home</a><span aria-hidden="true">/</span><a href="../blog.html">Blog</a>
+        </nav>
+        <span class="article-kicker">Technical Guide · Minglu Lighting</span>
         <h1>Solar Street Light Battery Life and Replacement Guide: LiFePO4 vs Lead-Acid, Warning Signs and 10-Year Cost</h1>
-        <p>Expert insights from Minglu Lighting, your solar and LED lighting partner</p>
+        <p class="article-deck">Solar street light battery life explained: LiFePO4 vs lead-acid, seven replacement warning signs, a 10-year cost model and UN 38.3 shipping documents.</p>
+        <div class="article-byline">
+            <span>By <strong>Minglu Lighting</strong></span><span class="byline-sep"></span><time datetime="2026-12-23">December 23, 2026</time><span class="byline-sep"></span><span>8 min read</span>
+        </div>
     </div>
 </section>
 
 <article class="blog-article">
     <div class="container">
-        <div class="blog-article-meta">
-            <span>2026-12-23</span><span>·</span><span>8 min</span><span>·</span><span>Technical Guide</span>
-        </div>
-
-        <p>The battery is the first component to fail in most solar street light fleets. The LED engine can run for 50,000 hours and a monocrystalline panel can keep producing for 25 years, yet the storage pack endures a full charge and discharge cycle every single night, in a sealed housing exposed to summer heat and winter cold. Planning its lifespan and replacement is the difference between a predictable maintenance budget and a surprise site-wide outage.</p>
+        <div class="blog-article-body">
+<p class="article-lead">The battery is the first component to fail in most solar street light fleets. The LED engine can run for 50,000 hours and a monocrystalline panel can keep producing for 25 years, yet the storage pack endures a full charge and discharge cycle every single night, in a sealed housing exposed to summer heat and winter cold. Planning its lifespan and replacement is the difference between a predictable maintenance budget and a surprise site-wide outage.</p>
 
         <p>This guide gives B2B buyers and municipal engineers a defensible way to specify, monitor and replace solar street light batteries. It draws on peer-reviewed and national-laboratory degradation research, sets out field diagnostic checks, and explains the shipping paperwork that often delays replacement orders. For the upstream calculation of capacity and panel size, start with our <a href="how-to-calculate-solar-street-light-battery-panel-size.html">battery and panel sizing guide</a>.</p>
 
@@ -185,21 +290,36 @@ body .page-hero p { font-size: 1.05rem; }
             </ul>
         </div>
 
-        <h2>1. How Long Does a Solar Street Light Battery Actually Last?</h2>
+                <nav class="article-toc" aria-label="Table of contents">
+            <div class="toc-title">Contents</div>
+            <ol>
+                <li><a href="#how-long-does-a-solar-street-light-battery-actually-last" data-num="01">How Long Does a Solar Street Light Battery Actually Last?</a></li>
+                <li><a href="#what-actually-shortens-battery-life-in-the-field" data-num="02">What Actually Shortens Battery Life in the Field</a></li>
+                <li><a href="#lifepo4-vs-lead-acid-the-10-year-cost-logic" data-num="03">LiFePO4 vs Lead-Acid: The 10-Year Cost Logic</a></li>
+                <li><a href="#seven-warning-signs-that-a-battery-needs-replacement" data-num="04">Seven Warning Signs That a Battery Needs Replacement</a></li>
+                <li><a href="#replacement-workflow-for-b2b-fleets" data-num="05">Replacement Workflow for B2B Fleets</a></li>
+                <li><a href="#how-to-specify-the-battery-before-you-buy" data-num="06">How to Specify the Battery Before You Buy</a></li>
+                <li><a href="#frequently-asked-questions" data-num="07">Frequently Asked Questions</a></li>
+                <li><a href="#data-sources" data-num="08">Data Sources</a></li>
+                <li><a href="#conclusion" data-num="09">Conclusion</a></li>
+            </ol>
+        </nav>
+
+<h2 id="how-long-does-a-solar-street-light-battery-actually-last"><span class="sec-num">1</span>How Long Does a Solar Street Light Battery Actually Last?</h2>
         <p>Answer first: specify 5 to 8 years for LiFePO4 and 2 to 3 years for sealed lead-acid in nightly commercial duty, then verify the claim against cycles at a stated depth of discharge. These are service-planning ranges drawn from commercial solar lighting pack datasheets, not laboratory guarantees. The useful life of a pack ends when its remaining capacity can no longer deliver the required autonomy through consecutive cloudy nights, which usually happens around 70% to 80% of initial capacity.</p>
         <p>Two separate aging mechanisms set that endpoint. <strong>Cycle aging</strong> accumulates with each charge and discharge. <strong>Calendar aging</strong> proceeds even while the light sits idle, driven mainly by state of charge and temperature. The <a href="https://sandia.gov/ess-ssl/wp-content/uploads/2021/03/ESHB-Ch3_Lithium-Batteries_Preger.pdf" target="_blank" rel="noopener">Energy Storage Handbook, Chapter 3 (Sandia National Laboratories, 2021)</a> states that these two mechanisms are largely independent and additive, and that for most cycling conditions capacity decline is close to linear down to 80%.</p>
-        <table class="spec-table">
+        <div class="table-wrap"><table class="spec-table">
             <thead><tr><th>Chemistry</th><th>Typical rated cycles</th><th>Usable depth of discharge</th><th>Planning life in nightly duty</th><th>Main implication</th></tr></thead>
             <tbody>
                 <tr><td>LiFePO4 (LFP)</td><td>2,000 to 5,000+ at 80% DoD</td><td>80% to 90%</td><td>5 to 8 years</td><td>Standard for new commercial projects; lowest cost per delivered cycle</td></tr>
                 <tr><td>Sealed lead-acid (AGM / GEL)</td><td>300 to 500 at 50% DoD</td><td>about 50%</td><td>2 to 3 years</td><td>Lower initial cost, two to three replacement events over an LFP lifetime</td></tr>
                 <tr><td>NMC / standard Li-ion</td><td>1,500 to 2,500 at 80% DoD</td><td>80% to 90%</td><td>4 to 6 years</td><td>Higher energy density, greater heat sensitivity than LFP</td></tr>
             </tbody>
-        </table>
+        </table></div>
         <p class="note">Cycle and lifespan ranges above are illustrative supplier specifications for solar lighting packs, for example <a href="https://www.lifepo4-lithiumbatteries.com/sale-54876035-ecolite-25-6v-42ah-solar-street-light-lifepo4-battery-ip65-high-durability-fast-charging-for-outdoor.html" target="_blank" rel="noopener">a 25.6 V 42 Ah LFP street light pack rated above 2,000 cycles at 80% DoD and 25 C</a> and <a href="https://dgsmartec.com/why-choose-a-12-8v-30ah-lithium-iron-phosphate-battery-as-the-core-power-source-for-solar-street-lights" target="_blank" rel="noopener">a 12.8 V 30 Ah LFP pack quoted at 5 to 8 years</a>. Always request the datasheet for the exact cell and pack supplied.</p>
         <p>Be careful when reading utility-scale figures. A <a href="https://www.nlr.gov/docs/fy26osti/99880.pdf" target="_blank" rel="noopener">2026 National Laboratory of the Rockies report</a> (formerly NREL) notes that grid-scale LFP battery energy storage systems moved from roughly 10-year expected lifetime in 2020 to about 16 years by 2022, with manufacturing warranties commonly 10 to 15 years or 5,000 to 10,000 full cycles. Those systems use active thermal management and controlled cycling, conditions a pole-mounted luminaire does not enjoy. Treat the direction of travel as encouraging, and the street light datasheet as the binding specification.</p>
 
-        <h2>2. What Actually Shortens Battery Life in the Field</h2>
+        <h2 id="what-actually-shortens-battery-life-in-the-field"><span class="sec-num">2</span>What Actually Shortens Battery Life in the Field</h2>
         <p>Heat, deep discharge and poor charge control explain most premature failures. A multi-year cycling study by <a href="https://sandia.gov/research/publications/details/degradation-of-commercial-lithium-ion-cells-as-a-function-of-chemistry-and-2020-01-09" target="_blank" rel="noopener">Preger and colleagues at Sandia National Laboratories (2020)</a> compared commercial LFP, NCA and NMC cells across different discharge rates, depths of discharge and temperatures. Even within manufacturer operating limits, the time to reach 80% capacity varied by thousands of hours and thousands of cycles between test conditions. LFP consistently delivered the highest cycle life across the tested conditions and was less sensitive to full-range cycling than the nickel-based chemistries.</p>
         <p>Four field factors dominate for solar street lights.</p>
         <ul>
@@ -210,10 +330,10 @@ body .page-hero p { font-size: 1.05rem; }
         </ul>
         <p>Research by <a href="https://www.osti.gov/pages/biblio/1421782" target="_blank" rel="noopener">Schimpe and colleagues (NREL / Journal of the Electrochemical Society, 2018)</a> modelled calendar and cycle aging separately for a commercial LFP/graphite cell and confirmed that high state of charge combined with elevated temperature accelerates capacity loss. In practice, a correctly sized system with a good MPPT controller spends fewer hours at 100% state of charge and runs cooler, which is why design choices made before installation determine most of the replacement bill years later.</p>
 
-        <h2>3. LiFePO4 vs Lead-Acid: The 10-Year Cost Logic</h2>
+        <h2 id="lifepo4-vs-lead-acid-the-10-year-cost-logic"><span class="sec-num">3</span>LiFePO4 vs Lead-Acid: The 10-Year Cost Logic</h2>
         <p>Answer first: a single LiFePO4 pack usually costs less over a 10-year project than a lead-acid pack replaced two or three times, once pole-access labor is counted. The hardware sticker price is only one term in the equation. Every replacement involves a crew, a lift truck or bucket, traffic management on a roadway, and disposal of the old pack. For a municipal corridor, labor often exceeds the cost of the battery itself.</p>
         <p>The <a href="https://www.energy.gov/cmei/2022-grid-energy-storage-technology-cost-and-performance-assessment" target="_blank" rel="noopener">US Department of Energy 2022 Grid Energy Storage Technology Cost and Performance Assessment</a> explicitly incorporated battery replacement and decommissioning costs alongside cycle and calendar life, reflecting how lifecycle economics drive procurement. The same logic applies to off-grid lighting, where access cost is higher than for ground-level stationary storage.</p>
-        <table class="spec-table">
+        <div class="table-wrap"><table class="spec-table">
             <thead><tr><th>10-year lifecycle factor</th><th>LiFePO4 pack</th><th>Sealed lead-acid pack</th></tr></thead>
             <tbody>
                 <tr><td>Initial battery purchases</td><td>1</td><td>3 to 4</td></tr>
@@ -223,11 +343,11 @@ body .page-hero p { font-size: 1.05rem; }
                 <tr><td>Voltage stability through discharge</td><td>Flat curve, consistent brightness</td><td>Sags steadily, dims before cutoff</td></tr>
                 <tr><td>Maintenance</td><td>Sealed and maintenance-free</td><td>Sealed, but ventilation and corrosion checks matter</td></tr>
             </tbody>
-        </table>
+        </table></div>
         <p>Weight has a structural knock-on effect. A lighter LFP pack can live inside the luminaire head, avoiding a separate pole box or buried pit, which reduces wind area and theft exposure. Our <a href="all-in-one-vs-split-solar-street-light-2026.html">all-in-one versus split solar street light comparison</a> explains how battery placement changes installation and maintenance access, and <a href="solar-vs-grid-street-light-5-year-tco.html">five-year solar versus grid TCO</a> puts storage life into the wider project budget.</p>
         <p>To make the comparison concrete without inventing prices, model your own site using a three-input formula: nightly energy in watt-hours multiplied by required cloudy-day autonomy, divided by allowable depth of discharge. For example, a fixture averaging 60 W over a 10-hour night consumes 600 Wh. With two nights of autonomy and 80% allowable DoD for LFP, the rated pack must be at least 600 x 2 / 0.8 = 1,500 Wh. At 50% DoD for lead-acid, the same requirement calls for 2,400 Wh of rated capacity, plus 2 to 3 replacement events over a decade. See the worked sizing examples in our <a href="how-to-calculate-solar-street-light-battery-panel-size.html">battery and panel sizing guide</a>.</p>
 
-        <h2>4. Seven Warning Signs That a Battery Needs Replacement</h2>
+        <h2 id="seven-warning-signs-that-a-battery-needs-replacement"><span class="sec-num">4</span>Seven Warning Signs That a Battery Needs Replacement</h2>
         <p>A failing pack rarely dies without warning. Run this checklist during routine night patrols or quarterly inspections, and log the pole ID, date and observed runtime so you can separate isolated defects from a bad production batch.</p>
         <ol>
             <li><strong>Runtime shrinks gradually.</strong> The light switches off at 2 a.m. instead of dawn after only one or two cloudy days. This is the clearest symptom of capacity fade.</li>
@@ -240,9 +360,9 @@ body .page-hero p { font-size: 1.05rem; }
         </ol>
         <p><strong>Field check sequence.</strong> First clean the panel and verify there is no new shading from tree growth or construction; dirty or shaded panels mimic battery failure. Next measure open-circuit voltage and voltage under load, then check the controller's charge status and fault log. Where available, run a controlled capacity test with a calibrated load. Always follow local electrical safety procedures and never open a swollen lithium pack on site. For enclosure durability and sealing checks after a swap, see our <a href="solar-street-light-ip-ik-rating-guide-2026.html">IP and IK rating guide</a>.</p>
 
-        <h2>5. Replacement Workflow for B2B Fleets</h2>
+        <h2 id="replacement-workflow-for-b2b-fleets"><span class="sec-num">5</span>Replacement Workflow for B2B Fleets</h2>
         <p>Answer first: treat replacement as a controlled engineering change, not a like-for-like part swap. A pack that fits the box can still destroy the controller or void the enclosure rating if voltage, chemistry or charge thresholds differ.</p>
-        <table class="spec-table">
+        <div class="table-wrap"><table class="spec-table">
             <thead><tr><th>Step</th><th>Action</th><th>What to verify</th></tr></thead>
             <tbody>
                 <tr><td>1. Audit</td><td>Log pole ID, luminaire model, battery age, runtime and fault codes</td><td>Isolate batch defects from normal end of life</td></tr>
@@ -253,10 +373,10 @@ body .page-hero p { font-size: 1.05rem; }
                 <tr><td>6. Commission</td><td>Set controller voltage thresholds, run a full charge and a night runtime test</td><td>Full-night operation and correct low-voltage cutoff</td></tr>
                 <tr><td>7. Dispose</td><td>Send spent packs to a licensed recycler under local rules</td><td>Disposal record for the asset register</td></tr>
             </tbody>
-        </table>
+        </table></div>
         <p><strong>Transport paperwork matters.</strong> Since 1 January 2020, the UN Model Regulations, IMDG Code and ICAO Technical Instructions have required manufacturers and distributors to make a lithium battery test summary available under sub-section 38.3 of the UN Manual of Tests and Criteria. <a href="https://unece.org/DAM/trans/doc/2018/dgac10c3/UN-SCETDG-53-INF38e.pdf" target="_blank" rel="noopener">UNECE SCETDG 53-INF38 (2018)</a> lists the mandatory fields: manufacturer and test lab contact details, unique report number and date, cell or battery description including Wh rating and model numbers, test results and signatory. Freight forwarders may also ask for an MSDS and dangerous-goods declaration depending on Wh rating and mode of transport. Confirm these before booking shipment so a replacement order does not stall at customs. Our <a href="solar-street-light-wholesale-import-guide-2026.html">wholesale import guide</a> covers the wider documentation set.</p>
 
-        <h2>6. How to Specify the Battery Before You Buy</h2>
+        <h2 id="how-to-specify-the-battery-before-you-buy"><span class="sec-num">6</span>How to Specify the Battery Before You Buy</h2>
         <p>Answer first: demand five numbers on the datasheet and refuse any quote that omits them. A label showing amp-hours alone tells you nothing without system voltage and usable energy.</p>
         <ul>
             <li><strong>Chemistry and cell grade.</strong> Specify LiFePO4 for commercial outdoor duty and ask for the cell manufacturer and consistency grading.</li>
@@ -268,7 +388,7 @@ body .page-hero p { font-size: 1.05rem; }
         </ul>
         <p>A supplier who can produce a complete battery datasheet, a controller charge profile matched to the chemistry, and UN 38.3 documentation is giving you a maintainable asset. One who quotes only wattage and a headline cycle count is leaving the replacement budget to you.</p>
 
-        <h2>Frequently Asked Questions</h2>
+        <h2 id="frequently-asked-questions"><span class="sec-num">7</span>Frequently Asked Questions</h2>
         <h3>How many years does a solar street light battery last?</h3>
         <p>A LiFePO4 pack in nightly commercial service is commonly specified for 5 to 8 years, compared with 2 to 3 years for sealed lead-acid. Actual service life depends on depth of discharge, temperature, charge control and whether the pack was sized with adequate autonomy. See <a href="how-to-calculate-solar-street-light-battery-panel-size.html">battery sizing</a> for the capacity calculation.</p>
         <h3>Can I replace only the battery without changing the whole light?</h3>
@@ -278,7 +398,7 @@ body .page-hero p { font-size: 1.05rem; }
         <h3>What documents are needed to ship replacement lithium batteries?</h3>
         <p>A UN 38.3 test summary must be available for lithium cells and packs, alongside an MSDS and carrier-specific dangerous-goods declarations where required. Check the Wh rating and whether the batteries ship alone, with equipment or installed in equipment.</p>
 
-        <h2>Data Sources</h2>
+        <h2 id="data-sources"><span class="sec-num">8</span>Data Sources</h2>
         <ul>
             <li>Sandia National Laboratories, Preger, Torres-Castro and McDowall, <em>Energy Storage Handbook, Chapter 3: Lithium-Ion Batteries</em> (2021). Calendar and cycle aging mechanisms, Arrhenius temperature dependence, BMS operating window. <a href="https://sandia.gov/ess-ssl/wp-content/uploads/2021/03/ESHB-Ch3_Lithium-Batteries_Preger.pdf" target="_blank" rel="noopener">sandia.gov</a></li>
             <li>Sandia National Laboratories, Preger et al., <em>Degradation of Commercial Lithium-Ion Cells as a Function of Chemistry and Cycling Conditions</em> (2020). Multi-year LFP/NCA/NMC cycling study varying DoD, rate and temperature. <a href="https://sandia.gov/research/publications/details/degradation-of-commercial-lithium-ion-cells-as-a-function-of-chemistry-and-2020-01-09" target="_blank" rel="noopener">sandia.gov</a></li>
@@ -289,18 +409,20 @@ body .page-hero p { font-size: 1.05rem; }
             <li>Supplier datasheet examples (tier 3, illustrative ranges only): <a href="https://www.lifepo4-lithiumbatteries.com/sale-54876035-ecolite-25-6v-42ah-solar-street-light-lifepo4-battery-ip65-high-durability-fast-charging-for-outdoor.html" target="_blank" rel="noopener">Ecolite 25.6 V 42 Ah LFP street light pack</a>; <a href="https://dgsmartec.com/why-choose-a-12-8v-30ah-lithium-iron-phosphate-battery-as-the-core-power-source-for-solar-street-lights" target="_blank" rel="noopener">12.8 V 30 Ah LFP pack overview</a>.</li>
         </ul>
 
-        <h2>Conclusion</h2>
+        <h2 id="conclusion"><span class="sec-num">9</span>Conclusion</h2>
         <p>Battery life is a design decision made before purchase and a maintenance decision made every season afterwards. Specify LiFePO4 with enough usable watt-hours to avoid nightly deep discharge, protect the pack from heat and sub-zero charging, and confirm UN 38.3 documentation before any replacement shipment. When runtime starts to fall, diagnose panel output and controller logs before blaming the cells, then replace on a planned schedule rather than after a blackout.</p>
         <p>Minglu Lighting configures <a href="../category/solar-street-light.html">commercial solar street lights</a> with matched LiFePO4 packs, MPPT charge control and battery datasheets, and supplies replacement packs with transport documentation for fleet maintenance. Browse the <a href="../products.html">full product range</a> or <a href="../contact.html">send your project specification</a> for a storage configuration review.</p>
+        </div>
 
         <div class="blog-article-cta">
             <h3>Plan Battery Replacement for Your Solar Lighting Fleet</h3>
             <p>Share your luminaire model, system voltage, required autonomy and site climate. Our team will check pack compatibility, charge settings and transport documents for your maintenance schedule.</p>
-            <a href="https://wa.me/8618098910947" rel="nofollow noopener" target="_blank" style="display:inline-flex;background:#25D366;color:#fff;padding:14px 32px;border-radius:50px;text-decoration:none;font-weight:700;align-items:center;gap:10px;">
+            <a href="https://wa.me/8618098910947" rel="nofollow noopener" target="_blank">
                 <svg viewBox="0 0 24 24" fill="currentColor" width="24" height="24"><path d="M17.47 14.64c-.27-.13-1.62-.8-1.87-.89-.25-.09-.43-.13-.62.13-.19.27-.75.89-.92 1.07-.17.18-.34.2-.62.07-.27-.13-1.15-.42-2.19-1.35-.81-.73-1.36-1.63-1.52-1.9-.17-.27 0-.42.13-.55.13-.13.27-.34.41-.52.13-.17.17-.27.27-.47.09-.2.04-.37 0-.5-.04-.13-.62-1.5-.85-2.06-.22-.54-.45-.47-.62-.48h-.52c-.17 0-.47.07-.7.37-.24.3-.92.9-.92 2.2s.94 2.56 1.07 2.73c.13.17 1.88 2.87 4.57 3.88.64.27 1.13.43 1.52.55.64.2 1.22.17 1.68.1.52-.08 1.62-.66 1.85-1.3.23-.63.23-1.17.16-1.3-.07-.13-.25-.2-.52-.33zM12.02 21.47c-1.14 0-2.27-.17-3.34-.5l-.24-.09-2.49.65.67-2.43-.16-.25A9.18 9.18 0 012.7 12.02C2.7 6.98 6.83 3 12.02 3c2.42 0 4.7.94 6.4 2.64a8.98 8.98 0 012.6 6.38c0 5.2-4.13 9.45-9 9.45z"/></svg>
                 Chat on WhatsApp
             </a>
         </div>
+        <div class="blog-back"><a href="../blog.html">&larr; Back to all guides</a></div>
     </div>
 </article>
 

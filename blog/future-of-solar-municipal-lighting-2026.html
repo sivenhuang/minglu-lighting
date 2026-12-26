@@ -49,51 +49,152 @@
     <link rel="preconnect" href="https://www.googletagmanager.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
     <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet"></noscript>
+        <link rel="stylesheet" href="../assets/css/style.css?v=11">
     <style>
-/* Critical CSS prevents flash of unstyled content */
-:root{--white:#f1f5f9;--green-500:#22c55e;--green-400:#4ade80;--green-50:#f0fdf4;--slate-50:#f8fafc;--slate-100:#f1f5f9;--slate-300:#1e293b;--slate-400:#475569;--slate-700:#334155;--slate-800:#1e293b;--slate-900:#0f172a;--slate-950:#020617;--radius-lg:12px}
+/* === Self-contained base (keeps preview and live rendering consistent) === */
+:root{--teal:#0d9488;--teal-dark:#0f766e;--amber:#f59e0b;--ink:#0f172a;--body:#334155;--muted:#64748b;--line:#e2e8f0;--surface:#f8fafc;--radius-sm:6px}
 *,::after,::before{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{font-family:Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:#0a1628;color:#f1f5f9;line-height:1.6;min-height:100vh;overflow-x:hidden}
+body{font-family:Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:#ffffff;color:var(--body);line-height:1.7;min-height:100vh;overflow-x:hidden}
+a{color:var(--teal);text-decoration:none}
+img{max-width:100%;height:auto;display:block}
 .container{width:100%;max-width:1280px;margin:0 auto;padding:0 24px}
-.header{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(10,22,40,.92);backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.06);height:80px;display:flex;align-items:center}
+.header{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(10,22,40,.94);backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.06);height:80px;display:flex;align-items:center}
 .header .container{display:flex;align-items:center;justify-content:space-between;height:100%}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none}
 .logo-img{height:44px;width:auto;border-radius:6px}
 .logo-text{font-size:1.2rem;font-weight:800;color:#f1f5f9}
 .logo-text span{color:#4ade80}
-.nav{display:flex;align-items:center;gap:32px}
+.nav{display:flex;align-items:center;gap:30px}
 .nav a{color:#94a3b8;text-decoration:none;font-size:.9rem;font-weight:500;transition:color .2s}
 .nav a.active,.nav a:hover{color:#4ade80}
-.btn-quote{background:#22c55e;color:#fff;padding:10px 20px;border-radius:50px;text-decoration:none;font-weight:600;font-size:.85rem}
-.hero{position:relative;display:flex;align-items:center;background:linear-gradient(135deg,#0a1628 0%,#0f172a 30%,#134e2e 70%,#0a1628 100%);overflow:hidden;padding:140px 0 44px;min-height:700px}
-.hero-content{position:relative;z-index:2;width:100%;display:grid;grid-template-columns:1fr 1.35fr;gap:48px;align-items:center;padding:36px 0}
-.hero-text h1{font-size:3.5rem;font-weight:900;line-height:1.1;margin-bottom:20px;color:#f1f5f9}
-.hero-text .highlight{color:#4ade80}
-.solar-showcase{position:relative;width:100%;aspect-ratio:4/3;border-radius:12px;display:flex;align-items:center;justify-content:center;background:radial-gradient(ellipse at 50% 50%,rgba(34,197,94,.06) 0%,transparent 70%)}
-.hero-carousel{position:relative;width:100%;height:100%}
-.hero-product-img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;border-radius:12px;opacity:0;z-index:2}
-.hero-product-img.active{opacity:1;z-index:3}
-.mobile-menu-btn{display:none}
-@media(max-width:900px){
-.hero-content{grid-template-columns:1fr;gap:24px}
-.hero-text h1{font-size:2rem}
-.hero{padding:120px 0 32px;min-height:auto}
-.nav{display:none}
-.mobile-menu-btn{display:flex}
-}
-@media(max-width:600px){
-.container{padding:0 12px}
-.hero{padding:100px 0 24px;min-height:auto}
-.hero-text h1{font-size:1.6rem}
-}
+.nav-dropdown{position:relative}
+.nav-dropdown-menu{display:none}
+.header-actions{display:flex;align-items:center;gap:16px}
+.btn-quote{display:inline-block;background:#22c55e;color:#ffffff;padding:10px 20px;border-radius:50px;text-decoration:none;font-weight:600;font-size:.85rem}
+.btn-quote:hover{background:#16a34a;color:#ffffff}
+.mobile-menu-btn{display:none;flex-direction:column;gap:5px;background:none;border:0;cursor:pointer;padding:8px}
+.mobile-menu-btn span{display:block;width:22px;height:2px;background:#f1f5f9;border-radius:2px}
+@media(max-width:900px){.nav{display:none}.mobile-menu-btn{display:flex}}
+@media(max-width:600px){.container{padding:0 16px}}
 
-/* === Blog hero title sizing === */
-body .page-hero h1 { font-size: clamp(1.35rem, 2.5vw, 2.1rem); font-weight: 800; line-height: 1.28; letter-spacing: -.015em; margin-bottom: 14px; }
-body .page-hero p { font-size: 1.05rem; }
-/* === /Blog hero title sizing === */
-</style>
-    <link rel="stylesheet" href="../assets/css/style.css?v=11">
+/* === Article header === */
+body .page-hero.article-hero{background:#f8fafc;border-bottom:1px solid var(--line);padding:120px 0 42px;text-align:left}
+body .page-hero.article-hero::before{display:none}
+body .page-hero.article-hero .container{max-width:860px !important}
+.article-breadcrumb{display:flex;align-items:center;gap:9px;font-size:.78rem;color:var(--muted);margin-bottom:20px}
+.article-breadcrumb a{color:var(--muted)}
+.article-breadcrumb a:hover{color:var(--teal)}
+.article-breadcrumb span[aria-hidden]{opacity:.5}
+.article-kicker{display:block;font-size:.72rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--teal);margin-bottom:12px}
+body .page-hero.article-hero h1{max-width:820px;margin:0 0 14px;font-size:clamp(1.5rem,2.9vw,2.15rem);font-weight:800;line-height:1.26;letter-spacing:-.02em;color:var(--ink)}
+body .page-hero.article-hero .article-deck{max-width:760px;font-size:1.02rem;line-height:1.65;color:#475569}
+.article-byline{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin-top:22px;padding-top:18px;border-top:1px solid var(--line);font-size:.84rem;color:var(--muted)}
+.article-byline strong{color:var(--ink);font-weight:600}
+.byline-sep{width:3px;height:3px;border-radius:50%;background:#94a3b8}
+
+/* === Article body === */
+.blog-article{max-width:860px;margin:0 auto;padding:0 24px}
+.blog-article-body{padding:40px 0 10px;font-size:1.03rem;line-height:1.82;color:var(--body)}
+.blog-article-body p{margin:0 0 1.35em}
+.blog-article-body p:last-child{margin-bottom:0}
+.article-lead{font-size:1.11rem;line-height:1.75;color:var(--ink);margin-bottom:1.7em}
+.blog-article-body a{color:var(--teal);text-decoration:underline;text-decoration-color:rgba(13,148,136,.28);text-underline-offset:3px}
+.blog-article-body a:hover{color:var(--teal-dark);text-decoration-color:var(--teal-dark)}
+.blog-article-body a[target="_blank"]{font-size:.86em;white-space:nowrap}
+.blog-article-body h2{font-size:1.38rem;font-weight:800;letter-spacing:-.015em;line-height:1.35;color:var(--ink);margin:2.3em 0 .6em}
+.blog-article-body h2:first-of-type{margin-top:0}
+.blog-article-body h2 .sec-num{color:var(--teal);font-size:.88em;font-weight:700;margin-right:.45em}
+.blog-article-body h3{font-size:1.08rem;font-weight:700;line-height:1.4;color:var(--ink);margin:1.7em 0 .5em}
+.blog-article-body ul,.blog-article-body ol{margin:0 0 1.45em;padding-left:1.4em}
+.blog-article-body li{margin-bottom:.55em}
+.blog-article-body li::marker{color:var(--teal)}
+.blog-article-body strong{color:var(--ink);font-weight:700}
+
+.takeaways{background:#ffffff;border:1px solid var(--line);border-left:3px solid var(--teal);border-radius:var(--radius-sm);padding:20px 24px 18px;margin:0 0 32px}
+.takeaways-head{font-size:.72rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--teal);margin-bottom:12px}
+.takeaways ul{margin:0;padding-left:1.25em;font-size:.95rem;line-height:1.7}
+.takeaways li{margin-bottom:.5em}
+.takeaways li:last-child{margin-bottom:0}
+
+.article-toc{margin:0 0 34px;padding:18px 0 20px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.toc-title{font-size:.72rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
+.article-toc ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 28px}
+.article-toc li{margin:0;font-size:.88rem;line-height:1.45}
+.article-toc li a{color:var(--body);text-decoration:none;display:block;padding:2px 0}
+.article-toc li a:hover{color:var(--teal)}
+.article-toc li a::before{content:attr(data-num);color:var(--teal);font-weight:700;margin-right:8px;font-size:.82em}
+
+.table-wrap{overflow-x:auto;margin:1.7em 0 1.9em;border:1px solid var(--line);border-radius:var(--radius-sm)}
+.spec-table{width:100%;border-collapse:collapse;font-size:.9rem;line-height:1.55}
+.spec-table thead th{background:var(--surface);color:var(--ink);text-align:left;font-size:.74rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:12px 15px;border-bottom:2px solid var(--teal)}
+.spec-table tbody td{padding:12px 15px;border-top:1px solid var(--line);vertical-align:top}
+.spec-table tbody td:first-child{font-weight:600;color:var(--ink)}
+
+.blog-article-body ul.note{list-style:none;padding-left:0;font-size:.85rem;color:var(--muted);line-height:1.65}
+.blog-article-body ul.note li{padding-left:1em;position:relative;margin-bottom:.5em}
+.blog-article-body ul.note li::before{content:'\2022';position:absolute;left:0;color:var(--teal)}
+.blog-article-cta{margin:42px 0 0;padding:30px 32px;border-radius:var(--radius-sm);background:var(--surface);border:1px solid var(--line);text-align:left}
+.blog-article-cta h3{color:var(--ink);font-size:1.2rem;font-weight:800;margin-bottom:10px}
+.blog-article-cta p{color:#475569;margin-bottom:18px}
+.blog-article-cta .btn-quote{background:var(--teal);color:#ffffff}
+.blog-article-cta .btn-quote:hover{background:var(--teal-dark);color:#ffffff}
+.blog-back{margin:26px 0 40px;font-size:.88rem;color:var(--muted)}
+.blog-back a{color:var(--muted);text-decoration:none}
+.blog-back a:hover{color:var(--teal)}
+
+/* === Minimal footer and floating elements === */
+.footer{background:#0f172a;color:#94a3b8;padding:56px 0 28px}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1.3fr;gap:32px}
+.footer-brand p{font-size:.88rem;margin:16px 0;line-height:1.65}
+.footer-social{display:flex;gap:10px}
+.footer-social a{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border:1px solid rgba(255,255,255,.15);border-radius:50%;color:#cbd5e1;font-size:.75rem}
+.footer-col h3{color:#f1f5f9;font-size:.95rem;margin-bottom:14px}
+.footer-col a{display:block;color:#94a3b8;font-size:.86rem;margin-bottom:9px;line-height:1.5}
+.footer-col a:hover{color:#4ade80}
+.footer-bottom{margin-top:40px;padding-top:20px;border-top:1px solid rgba(255,255,255,.08);display:flex;justify-content:space-between;align-items:center;font-size:.8rem}
+.footer-certifications{display:flex;gap:10px}
+.footer-certifications span{border:1px solid rgba(255,255,255,.14);border-radius:4px;padding:3px 8px;font-size:.72rem}
+.whatsapp-float{position:fixed;bottom:32px;right:30px;z-index:999;display:flex;align-items:center;gap:10px;background:#25d366;color:#ffffff;padding:0 24px;height:52px;border-radius:50px;box-shadow:0 8px 30px rgba(37,211,102,.4);transition:all .3s;font-weight:600;font-size:14px;box-sizing:border-box}
+.whatsapp-float.shift-left{right:150px}
+.whatsapp-float:hover{transform:translateY(-4px) scale(1.02);box-shadow:0 12px 40px rgba(37,211,102,.6);color:#ffffff}
+.whatsapp-float svg{width:24px;height:24px}
+.back-to-top{position:fixed;right:30px;bottom:32px;z-index:999;display:flex;align-items:center;gap:6px;background:#25d366;color:#ffffff;padding:0 24px;height:52px;border:none;border-radius:50px;box-shadow:0 8px 30px rgba(37,211,102,.4);cursor:pointer;font-weight:600;font-size:14px;font-family:inherit;box-sizing:border-box;opacity:0;visibility:hidden;transform:translateY(10px);pointer-events:none;transition:opacity .35s,visibility .35s,transform .35s,box-shadow .3s}
+.back-to-top.visible{opacity:1;visibility:visible;transform:translateY(0);pointer-events:auto}
+.back-to-top:hover{transform:translateY(-4px) scale(1.02);box-shadow:0 12px 40px rgba(37,211,102,.6);color:#ffffff}
+.back-to-top .arrow{font-size:20px;line-height:1;display:inline-flex;align-items:center}
+@media(max-width:600px){.whatsapp-float,.back-to-top{bottom:20px;right:20px;padding:0 18px;height:44px;font-size:13px}.whatsapp-float.shift-left{right:100px}.whatsapp-float span,.back-to-top span{display:none}}
+.cookie-banner{position:fixed;left:0;right:0;bottom:0;z-index:95;background:#0f172a;color:#e2e8f0;padding:12px 0;font-size:.82rem}
+.cookie-banner .container{display:flex;align-items:center;justify-content:space-between;gap:16px;max-width:1280px}
+.cookie-banner a{color:#4ade80;text-decoration:underline}
+.cookie-btn{background:#22c55e;color:#ffffff;border:0;border-radius:50px;padding:7px 18px;font-weight:600;cursor:pointer}
+
+@media(max-width:700px){
+    .blog-article,.blog-article > .container{padding:0 18px}
+    .blog-article-body{padding-top:30px;font-size:1rem}
+    .article-toc ol{grid-template-columns:1fr}
+    .footer-grid{grid-template-columns:1fr 1fr}
+    .footer-bottom{flex-direction:column;gap:12px}
+}
+/* === Extensions for all article structures === */
+.blog-article-meta{display:flex;justify-content:flex-start;gap:10px;font-size:.82rem;color:var(--muted);margin-bottom:20px}
+.blog-article-body .table-note{font-size:.82rem;color:var(--muted);margin:-1em 0 1.6em}
+.blog-article-body blockquote{border-left:3px solid var(--teal);padding:14px 20px;margin:1.6em 0;background:var(--surface);border-radius:0 var(--radius-sm) var(--radius-sm) 0;color:#475569;font-style:italic}
+.blog-article-body img{border-radius:var(--radius-sm);margin:1.6em 0}
+.blog-article-body .takeaways{border:1px solid var(--line);border-left:3px solid var(--teal);border-radius:var(--radius-sm);padding:20px 24px;margin:0 0 32px;background:#ffffff}
+.blog-article-body .takeaways strong{display:block;font-size:.72rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--teal);margin-bottom:12px}
+.blog-article-body .takeaways ul{margin:0;padding-left:1.25em;font-size:.95rem;line-height:1.7}
+.blog-article-body .quick-answer{background:#f0fdfa;border:1px solid #ccfbf1;border-left:3px solid var(--teal);border-radius:var(--radius-sm);padding:20px 24px;margin:0 0 32px}
+.blog-article-body .quick-answer h2{font-size:1.12rem;margin:0 0 10px}
+.blog-article-body .quick-answer h2 .sec-num{display:none}
+.blog-article-body .quick-answer p:last-child{margin-bottom:0}
+.blog-article-cta{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-sm);padding:30px 32px;margin:42px 0 0;text-align:left;color:var(--body)}
+.blog-article-cta h3{color:var(--ink);font-size:1.2rem;font-weight:800;margin-bottom:10px}
+.blog-article-cta p{color:#475569;margin-bottom:18px}
+.blog-article-cta .btn-quote,.blog-article-cta .btn-whatsapp-lg{display:inline-flex;align-items:center;gap:10px;background:var(--teal);color:#ffffff;padding:12px 26px;border-radius:50px;text-decoration:none;font-weight:600;font-size:.9rem}
+.blog-article-cta .btn-quote:hover,.blog-article-cta .btn-whatsapp-lg:hover{background:var(--teal-dark);color:#ffffff}
+@media(max-width:700px){.blog-article-cta{padding:24px 20px}}
+    </style>
 
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-94KWTC5HK4"></script>
     <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('consent', 'default', {'ad_storage': 'denied','analytics_storage': 'denied','ad_user_data': 'denied','ad_personalization': 'denied','wait_for_update': 500});try{if(localStorage.getItem('cookie_consent')==='accepted')gtag('consent','update',{'ad_storage':'granted','analytics_storage':'granted','ad_user_data':'granted','ad_personalization':'granted'});}catch(e){}gtag('js',new Date());gtag('config','G-94KWTC5HK4');
@@ -125,22 +226,40 @@ gtag('config', 'AW-18267116692');</script>
     </div>
 </header>
 
-<section class="page-hero">
+<section class="page-hero article-hero">
     <div class="container">
+        <nav class="article-breadcrumb" aria-label="Breadcrumb">
+            <a href="../index.html">Home</a><span aria-hidden="true">/</span><a href="../blog.html">Blog</a>
+        </nav>
+        <span class="article-kicker">Industry Trends · Minglu Lighting</span>
         <h1>The Future of Municipal Solar Lighting: Trends Shaping 2026 and Beyond</h1>
-        <p>Expert insights from Minglu Lighting — your solar and LED lighting partner</p>
+        <p class="article-deck">IoT, AI energy management, hybrid systems and smart-city trends transforming municipal solar lighting. What cities need for 2026 planning.</p>
+        <div class="article-byline">
+            <span>By <strong>Minglu Lighting</strong></span><span class="byline-sep"></span><time datetime="2026-06-24">June 24, 2026</time><span class="byline-sep"></span><span>7 min read</span>
+        </div>
     </div>
 </section>
 
 <article class="blog-article">
     <div class="container">
-        <div class="blog-article-meta">
-            <span>2026-06-24</span><span>·</span><span>7 min</span><span>·</span><span>Industry Trends</span>
-        </div>
-        
-        <p>Municipal solar lighting is entering its most transformative decade. What started as simple "lamp + panel + battery" systems is evolving into networked, intelligent infrastructure. Here are the trends shaping the industry in 2026.</p>
+        <div class="blog-article-body">
+<p class="article-lead">Municipal solar lighting is entering its most transformative decade. What started as simple "lamp + panel + battery" systems is evolving into networked, intelligent infrastructure. Here are the trends shaping the industry in 2026.</p>
 
-        <h2>1. IoT-Connected Smart Lighting Networks</h2>
+                <nav class="article-toc" aria-label="Table of contents">
+            <div class="toc-title">Contents</div>
+            <ol>
+                <li><a href="#iot-connected-smart-lighting-networks" data-num="01">IoT-Connected Smart Lighting Networks</a></li>
+                <li><a href="#ai-powered-energy-management" data-num="02">AI-Powered Energy Management</a></li>
+                <li><a href="#hybrid-solar-grid-systems" data-num="03">Hybrid Solar-Grid Systems</a></li>
+                <li><a href="#advanced-battery-technology" data-num="04">Advanced Battery Technology</a></li>
+                <li><a href="#modular-upgradeable-design" data-num="05">Modular &amp; Upgradeable Design</a></li>
+                <li><a href="#recycling-circular-economy" data-num="06">Recycling &amp; Circular Economy</a></li>
+                <li><a href="#municipal-adoption-trends" data-num="07">Municipal Adoption Trends</a></li>
+                <li><a href="#what-this-means-for-your-next-project" data-num="08">What This Means for Your Next Project</a></li>
+            </ol>
+        </nav>
+
+<h2 id="iot-connected-smart-lighting-networks"><span class="sec-num">1</span>IoT-Connected Smart Lighting Networks</h2>
         <p>Modern municipal solar lights are no longer standalone units — they're nodes in a city-wide network. Key capabilities:</p>
         <ul>
           <li><strong>Remote monitoring</strong> — Real-time battery health, solar input, and LED status for every light in the network</li>
@@ -150,7 +269,7 @@ gtag('config', 'AW-18267116692');</script>
         </ul>
         <p>Communication protocols: LoRaWAN and NB-IoT are the leading standards for municipal deployments, offering 5-15km range with minimal power consumption.</p>
 
-        <h2>2. AI-Powered Energy Management</h2>
+        <h2 id="ai-powered-energy-management"><span class="sec-num">2</span>AI-Powered Energy Management</h2>
         <p>Artificial intelligence is optimizing solar street light operation in ways manual configuration never could:</p>
         <ul>
           <li><strong>Weather-adaptive dimming</strong> — AI predicts upcoming cloudy days and automatically conserves battery by reducing brightness</li>
@@ -159,9 +278,9 @@ gtag('config', 'AW-18267116692');</script>
           <li><strong>Battery life optimization</strong> — Machine learning models adjust charge/discharge patterns to maximize battery cycle life</li>
         </ul>
 
-        <h2>3. Hybrid Solar-Grid Systems</h2>
+        <h2 id="hybrid-solar-grid-systems"><span class="sec-num">3</span>Hybrid Solar-Grid Systems</h2>
         <p>The false choice between "solar or grid" is being replaced by hybrid systems that use both:</p>
-        <table class="spec-table">
+        <div class="table-wrap"><table class="spec-table">
           <thead><tr><th>Mode</th><th>Operation</th><th>Best For</th></tr></thead>
           <tbody>
             <tr><td>Solar Priority</td><td>Solar primary, grid as backup</td><td>Areas with unreliable grid, sustainability goals</td></tr>
@@ -169,10 +288,10 @@ gtag('config', 'AW-18267116692');</script>
             <tr><td>Time-of-Use</td><td>Solar at night, grid charges battery during cheap-rate hours</td><td>Areas with time-of-use electricity pricing</td></tr>
             <tr><td>Emergency Only</td><td>100% solar, grid only during extended outages</td><td>Disaster-prone regions, critical infrastructure</td></tr>
           </tbody>
-        </table>
+        </table></div>
         <p>This hybrid approach addresses the biggest criticism of pure solar — reliability during extended bad weather — while still delivering significant energy savings.</p>
 
-        <h2>4. Advanced Battery Technology</h2>
+        <h2 id="advanced-battery-technology"><span class="sec-num">4</span>Advanced Battery Technology</h2>
         <p>Battery innovation is the fastest-moving component in solar lighting:</p>
         <ul>
           <li><strong>Sodium-ion batteries</strong> — Emerging alternative to lithium; cheaper raw materials, better cold-weather performance, and inherently safer (no thermal runaway)</li>
@@ -181,7 +300,7 @@ gtag('config', 'AW-18267116692');</script>
           <li><strong>Graphene-enhanced LiFePO4</strong> — Faster charging (2C vs 0.5C standard), better low-temperature performance, now commercially available</li>
         </ul>
 
-        <h2>5. Modular & Upgradeable Design</h2>
+        <h2 id="modular-upgradeable-design"><span class="sec-num">5</span>Modular & Upgradeable Design</h2>
         <p>Cities are demanding lights that can evolve without complete replacement:</p>
         <ul>
           <li>Hot-swappable battery packs — replace in 5 minutes without removing the fixture</li>
@@ -190,7 +309,7 @@ gtag('config', 'AW-18267116692');</script>
           <li>Universal mounting — same pole and bracket accepts future light generations</li>
         </ul>
 
-        <h2>6. Recycling & Circular Economy</h2>
+        <h2 id="recycling-circular-economy"><span class="sec-num">6</span>Recycling & Circular Economy</h2>
         <p>With the first generation of solar street lights reaching end-of-life (10-15 years), recycling infrastructure is becoming critical:</p>
         <ul>
           <li>Lithium battery recycling rates now exceed 70% in regulated markets</li>
@@ -199,8 +318,8 @@ gtag('config', 'AW-18267116692');</script>
           <li>EPD (Environmental Product Declarations) becoming standard in municipal RFQs</li>
         </ul>
 
-        <h2>7. Municipal Adoption Trends</h2>
-        <table class="spec-table">
+        <h2 id="municipal-adoption-trends"><span class="sec-num">7</span>Municipal Adoption Trends</h2>
+        <div class="table-wrap"><table class="spec-table">
           <thead><tr><th>Region</th><th>Adoption Rate</th><th>Key Driver</th></tr></thead>
           <tbody>
             <tr><td>Middle East</td><td>High (40%+ of new installs)</td><td>Abundant sun, sustainability mandates (Saudi Vision 2030, UAE Net Zero)</td></tr>
@@ -209,9 +328,9 @@ gtag('config', 'AW-18267116692');</script>
             <tr><td>Europe</td><td>Growing (15% new installs)</td><td>Energy independence, ESG reporting requirements</td></tr>
             <tr><td>North America</td><td>Emerging (8% new installs)</td><td>IRA tax incentives, municipal climate action plans</td></tr>
           </tbody>
-        </table>
+        </table></div>
 
-        <h2>What This Means for Your Next Project</h2>
+        <h2 id="what-this-means-for-your-next-project"><span class="sec-num">8</span>What This Means for Your Next Project</h2>
         <p>If you're planning a municipal lighting project in 2026, prioritize these features:</p>
         <ol>
           <li><strong>IoT-ready</strong> — Even if you don't activate it immediately, ensure the hardware supports future connectivity</li>
@@ -222,15 +341,17 @@ gtag('config', 'AW-18267116692');</script>
         </ol>
 
         <p>Minglu Lighting's 2026 product line includes IoT-ready controllers and LiFePO4 batteries standard across all models. <a href="../products.html">Browse our municipal lighting solutions</a> or <a href="https://wa.me/8618098910947" rel="nofollow noopener" target="_blank">contact us for a project consultation</a>.</p>
-    
+        </div>
+
         <div class="blog-article-cta">
             <h3>Need Expert Help With Your Lighting Project?</h3>
             <p>Contact Minglu Lighting today. We'll provide a custom quote, spec sheet, and lead time within 24 hours.</p>
-            <a href="https://wa.me/8618098910947" rel="nofollow noopener" target="_blank" style="display:inline-flex;background:#25D366;color:#fff;padding:14px 32px;border-radius:50px;text-decoration:none;font-weight:700;align-items:center;gap:10px;">
+            <a href="https://wa.me/8618098910947" rel="nofollow noopener" target="_blank">
                 <svg viewBox="0 0 24 24" fill="currentColor" width="24" height="24"><path d="M17.47 14.64c-.27-.13-1.62-.8-1.87-.89-.25-.09-.43-.13-.62.13-.19.27-.75.89-.92 1.07-.17.18-.34.2-.62.07-.27-.13-1.15-.42-2.19-1.35-.81-.73-1.36-1.63-1.52-1.9-.17-.27 0-.42.13-.55.13-.13.27-.34.41-.52.13-.17.17-.27.27-.47.09-.2.04-.37 0-.5-.04-.13-.62-1.5-.85-2.06-.22-.54-.45-.47-.62-.48h-.52c-.17 0-.47.07-.7.37-.24.3-.92.9-.92 2.2s.94 2.56 1.07 2.73c.13.17 1.88 2.87 4.57 3.88.64.27 1.13.43 1.52.55.64.2 1.22.17 1.68.1.52-.08 1.62-.66 1.85-1.3.23-.63.23-1.17.16-1.3-.07-.13-.25-.2-.52-.33zM12.02 21.47c-1.14 0-2.27-.17-3.34-.5l-.24-.09-2.49.65.67-2.43-.16-.25A9.18 9.18 0 012.7 12.02C2.7 6.98 6.83 3 12.02 3c2.42 0 4.7.94 6.4 2.64a8.98 8.98 0 012.6 6.38c0 5.2-4.13 9.45-9 9.45z"/></svg>
                 Chat on WhatsApp
             </a>
         </div>
+        <div class="blog-back"><a href="../blog.html">&larr; Back to all guides</a></div>
     </div>
 </article>
 
