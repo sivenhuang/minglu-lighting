@@ -26,7 +26,7 @@ def grab(s, pattern, name):
 
 
 CRITICAL_STYLE = grab(base, r'<style>.*?</style>', 'Critical CSS')
-STYLE_LINK = '    <link rel="stylesheet" href="../assets/css/style.css?v=11">'
+STYLE_LINK = '    <link rel="stylesheet" href="../assets/css/style.css?v=12">'
 HEADER = grab(base, r'<header class="header".*?</header>', 'header')
 FOOTER = grab(base, r'<footer class="footer">.*?</footer>', 'footer')
 

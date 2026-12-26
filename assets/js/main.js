@@ -720,11 +720,12 @@ function initCookieConsent() {
         actions.appendChild(accept);
         container.appendChild(actions);
     }
-    setTimeout(function() { banner.classList.add('show'); }, 500);
+    setTimeout(function() { banner.classList.add('show'); document.body.classList.add('cookie-active'); }, 500);
 }
 function hideCookieBanner() {
     var banner = document.getElementById('cookieBanner');
     if (banner) { banner.classList.remove('show'); }
+    document.body.classList.remove('cookie-active');
 }
 function updateCookieConsent(state) {
     if (typeof gtag === 'function') {
