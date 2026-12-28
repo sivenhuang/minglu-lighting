@@ -36,7 +36,7 @@ Base URL: https://minglulighting.com/
 - [LED High Bay Light](https://minglulighting.com/category/led-high-bay-light.html)
 - [XML Sitemap](https://minglulighting.com/sitemap.xml)
 
-## Technical guides (32)
+## Technical guides (33)
 - [All-in-One vs Split Solar Street Light](https://minglulighting.com/blog/all-in-one-vs-split-solar-street-light-2026.html)
 - [Solar Garden Lights Buyer's Guide](https://minglulighting.com/blog/commercial-solar-garden-light-buyers-guide.html)
 - [Municipal Solar Lighting Trends](https://minglulighting.com/blog/future-of-solar-municipal-lighting-2026.html)
@@ -59,6 +59,7 @@ Base URL: https://minglulighting.com/
 - [Solar Pathway and Garden Light Spacing Guide](https://minglulighting.com/blog/solar-garden-light-spacing-guide-2026.html)
 - [Solar vs Low Voltage Landscape Lights](https://minglulighting.com/blog/solar-garden-lights-vs-low-voltage-landscape-lighting-2026.html)
 - [Solar Street Light Battery Life & Replacement](https://minglulighting.com/blog/solar-street-light-battery-life-replacement-guide-2026.html)
+- [Solar Street Light Color Temperature: 3000K vs 4000K vs 6000K](https://minglulighting.com/blog/solar-street-light-color-temperature-guide-2026.html)
 - [How to Install Solar Street Lights: Steps](https://minglulighting.com/blog/solar-street-light-installation-guide.html)
 - [Solar Light IP & IK Ratings Guide](https://minglulighting.com/blog/solar-street-light-ip-ik-rating-guide-2026.html)
 - [Solar Lights for Parking Lots](https://minglulighting.com/blog/solar-street-light-parking-lot-guide-2026.html)
