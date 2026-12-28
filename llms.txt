@@ -1,6 +1,17 @@
 # Minglu Lighting
 
-> Minglu Lighting is a B2B manufacturer of commercial solar and LED outdoor lighting, registered in Shenzhen and operating a factory in Zhongshan, Guangdong, China. The catalog covers 96 product models across 12 categories, with CE, RoHS and ISO 9001 certifications and OEM/ODM support.
+> Minglu Lighting is a B2B manufacturer of commercial solar and LED outdoor lighting, founded in 2014, registered in Shenzhen and operating a factory in Zhongshan, Guangdong, China. The catalog covers 96 product models across 12 categories, with CE, RoHS and ISO 9001 certifications and OEM/ODM support.
+
+Base URL: https://minglulighting.com/
+
+## Company facts
+- Founded: 2014 (10+ years of experience)
+- Served markets: 30+ countries
+- Delivered projects: 500+
+- Product range: 96 models across 12 solar and LED outdoor lighting categories
+- Certifications: CE, RoHS, ISO 9001; IP65/IP66 rated outdoor luminaires
+- Registration: Shenzhen, Guangdong, China; Factory: No.12, Xichong East Road, Henglan Town, Zhongshan City, Guangdong, China
+- Business model: B2B manufacturing, OEM/ODM, project quoting
 
 ## Main pages
 - [Home](https://minglulighting.com/)
@@ -10,7 +21,7 @@
 - [FAQ](https://minglulighting.com/faq.html)
 - [Contact and Quote](https://minglulighting.com/contact.html)
 
-## Product categories
+## Product catalog
 - [Solar Street Light](https://minglulighting.com/category/solar-street-light.html)
 - [Solar Yard Light](https://minglulighting.com/category/solar-yard-light.html)
 - [Solar Garden/Lawn Lights](https://minglulighting.com/category/solar-garden-light.html)
@@ -23,15 +34,43 @@
 - [LED Street Light](https://minglulighting.com/category/led-street-light.html)
 - [LED Flood Light](https://minglulighting.com/category/led-flood-light.html)
 - [LED High Bay Light](https://minglulighting.com/category/led-high-bay-light.html)
+- [XML Sitemap](https://minglulighting.com/sitemap.xml)
 
-## Technical guides
-- [Solar Street Light Installation Guide](https://minglulighting.com/blog/solar-street-light-installation-guide.html)
-- [Solar Pathway and Garden Light Spacing Guide](https://minglulighting.com/blog/solar-garden-light-spacing-guide-2026.html)
+## Technical guides (32)
+- [All-in-One vs Split Solar Street Light](https://minglulighting.com/blog/all-in-one-vs-split-solar-street-light-2026.html)
+- [Solar Garden Lights Buyer's Guide](https://minglulighting.com/blog/commercial-solar-garden-light-buyers-guide.html)
+- [Municipal Solar Lighting Trends](https://minglulighting.com/blog/future-of-solar-municipal-lighting-2026.html)
+- [How Many Solar Street Lights Do I Need? Layout Guide](https://minglulighting.com/blog/how-many-solar-street-lights-do-i-need.html)
+- [Solar Light Battery & Panel Sizing](https://minglulighting.com/blog/how-to-calculate-solar-street-light-battery-panel-size.html)
+- [How to Choose Solar Street Lights](https://minglulighting.com/blog/how-to-choose-solar-street-lights.html)
+- [LED Flood Light Beam Angle Guide](https://minglulighting.com/blog/led-flood-light-beam-angle-guide.html)
+- [LED Flood Light Buying Guide](https://minglulighting.com/blog/led-flood-light-buying-guide-2026.html)
+- [LED Flood Light Retrofit Guide](https://minglulighting.com/blog/led-flood-light-retrofit-halogen-metal-halide-2026.html)
+- [LED vs Solar Flood Light](https://minglulighting.com/blog/led-flood-light-vs-solar-flood-light.html)
+- [LED High Bay Light Buying Guide](https://minglulighting.com/blog/led-high-bay-light-buying-guide-2026.html)
 - [How Many High Bay Lights Do I Need?](https://minglulighting.com/blog/led-high-bay-light-spacing-guide-2026.html)
-- [LED Street Light Wattage Guide](https://minglulighting.com/blog/led-street-light-wattage-guide.html)
-- [Solar vs Grid Street Light 5-Year TCO](https://minglulighting.com/blog/solar-vs-grid-street-light-5-year-tco.html)
+- [Commercial LED Street Light Buying Guide 2026](https://minglulighting.com/blog/led-street-light-buying-guide-2026.html)
+- [LED Street Light Retrofit Guide](https://minglulighting.com/blog/led-street-light-retrofit-hps-metal-halide-2026.html)
+- [How Many Watts Does a Street Light Need?](https://minglulighting.com/blog/led-street-light-wattage-guide.html)
+- [LED vs Solar Street Lights: Cost and Power](https://minglulighting.com/blog/led-vs-solar-street-light-comparison.html)
+- [Smart Solar Street Lights](https://minglulighting.com/blog/smart-solar-street-light-2026.html)
+- [Solar Flood Light Battery and Autonomy Guide](https://minglulighting.com/blog/solar-flood-light-battery-autonomy-guide-2026.html)
+- [Solar Flood Light Buying Guide](https://minglulighting.com/blog/solar-flood-light-buying-guide-2026.html)
+- [Solar Pathway and Garden Light Spacing Guide](https://minglulighting.com/blog/solar-garden-light-spacing-guide-2026.html)
+- [Solar vs Low Voltage Landscape Lights](https://minglulighting.com/blog/solar-garden-lights-vs-low-voltage-landscape-lighting-2026.html)
+- [Solar Street Light Battery Life & Replacement](https://minglulighting.com/blog/solar-street-light-battery-life-replacement-guide-2026.html)
+- [How to Install Solar Street Lights: Steps](https://minglulighting.com/blog/solar-street-light-installation-guide.html)
+- [Solar Light IP & IK Ratings Guide](https://minglulighting.com/blog/solar-street-light-ip-ik-rating-guide-2026.html)
+- [Solar Lights for Parking Lots](https://minglulighting.com/blog/solar-street-light-parking-lot-guide-2026.html)
+- [Solar Street Light Pole & Foundation Guide](https://minglulighting.com/blog/solar-street-light-pole-foundation-guide-2026.html)
+- [Solar Street Light Price Guide 2026 - Minglu Lighting](https://minglulighting.com/blog/solar-street-light-price-guide-2026.html)
+- [Wholesale Solar Street Lights: China Import Guide](https://minglulighting.com/blog/solar-street-light-wholesale-import-guide-2026.html)
+- [Winter Solar Street Lights: Battery & Panel Guide](https://minglulighting.com/blog/solar-street-light-winter-cold-weather-guide-2026.html)
+- [Solar vs Grid Street Lights: 5-Year Cost](https://minglulighting.com/blog/solar-vs-grid-street-light-5-year-tco.html)
+- [Top Solar Street Light Manufacturers China 2026](https://minglulighting.com/blog/top-solar-street-light-manufacturers-china-2026.html)
+- [UFO vs Linear LED High Bay Lights](https://minglulighting.com/blog/ufo-vs-linear-led-high-bay-light-2026.html)
 
 ## Contact
 - WhatsApp: +86 180 9891 0947
 - Email: minglulighting@gmail.com
-- Factory: No.12, Xichong East Road, Henglan Town, Zhongshan City, Guangdong, China
+- Quote request: https://minglulighting.com/contact.html

@@ -17,6 +17,7 @@
   7. 版本号引用统一（products-data.js / main.js / style.css 无混杂版本）
   8. --online 时用 curl + UA 全量验证线上图片可达
   9. 公开页面无第三方联系邮箱（白名单 minglulighting@gmail.com 与表单占位 you@company.com）
+  10. 公开页面 title ≤65、meta description ≤165、相对内链真实存在
 
 退出码：0 = 全通过，1 = 有 ERROR。
 """
@@ -27,6 +28,7 @@ import os
 import re
 import subprocess
 import sys
+from pathlib import Path
 from urllib.parse import unquote, quote
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -229,6 +231,43 @@ def c_third_party_emails():
     return sorted(bad)[:30]
 
 
+# 10. title / meta description length + local relative links
+def c_tdk_and_links():
+    pages = sorted(glob.glob('*.html') + glob.glob('blog/*.html') +
+                   glob.glob('category/*.html') + glob.glob('product/*.html') +
+                   glob.glob('lp/*.html'))
+    probs = []
+    for f in pages:
+        s = open(f, encoding='utf-8', errors='ignore').read()
+        # noindex 与 meta refresh 辅助页不参与 TDK 长度门禁
+        indexable = not (re.search(r'<meta[^>]+name=["\']robots["\'][^>]+noindex', s, re.I)
+                         or re.search(r'<meta[^>]+http-equiv=["\']refresh["\']', s, re.I))
+        if indexable:
+            m = re.search(r'<title>(.*?)</title>', s, re.S)
+            t = (m.group(1).strip() if m else '')
+            if not t:
+                probs.append('%s 缺 title' % f)
+            elif len(t) > 65:
+                probs.append('%s title %d 字符 >65: %s' % (f, len(t), t[:60]))
+            m = re.search(r'<meta[^>]+name=["\']description["\'][^>]+content=["\'](.*?)["\']', s, re.S | re.I)
+            if not m:
+                m = re.search(r'<meta[^>]+content=["\'](.*?)["\'][^>]+name=["\']description["\']', s, re.S | re.I)
+            d = (m.group(1).strip() if m else '')
+            if not d:
+                probs.append('%s 缺 meta description' % f)
+            elif len(d) > 165:
+                probs.append('%s description %d 字符 >165' % (f, len(d)))
+        for a in re.finditer(r'<a[^>]+href=["\']([^"\']+)["\']', s, re.I):
+            href = a.group(1).split('#')[0].split('?')[0]
+            if not href or re.match(r'^(https?:|mailto:|tel:|javascript:)', href, re.I):
+                continue
+            target = (Path(href[1:]) if href.startswith('/')
+                      else Path(f).parent / unquote(href)).resolve()
+            if not target.exists():
+                probs.append('%s 断链: %s' % (f, href))
+    return probs[:40]
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--online', action='store_true')
@@ -243,6 +282,7 @@ def main():
     check('sitemap 合法', c_sitemap)
     check('版本号统一', c_versions)
     check('无第三方邮箱残留', c_third_party_emails)
+    check('TDK 长度与相对内链', c_tdk_and_links)
     if args.online:
         check('线上图片可达', c_online)
 
