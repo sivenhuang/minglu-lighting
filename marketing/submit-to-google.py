@@ -151,8 +151,9 @@ def _get_access_token():
     # 让 google-auth 的 token 刷新也走 GSC_PROXY（否则会读系统 HTTPS_PROXY，国内常不通）
     gsc_proxy = os.environ.get("GSC_PROXY")
     if gsc_proxy:
-        os.environ["HTTPS_PROXY"] = gsc_proxy
-        os.environ["HTTP_PROXY"] = gsc_proxy
+        # requests/urllib 优先读取小写变量，大小写需同步覆盖
+        for var in ("HTTPS_PROXY", "HTTP_PROXY", "https_proxy", "http_proxy"):
+            os.environ[var] = gsc_proxy
     try:
         from google.auth.transport.requests import Request
         from google.oauth2 import service_account
