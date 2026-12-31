@@ -163,41 +163,29 @@ function initProductsPage() {
     const filterBar = document.getElementById('filterBar');
     if (!grid) return;
 
-    // Build filter buttons
+    // Build filter buttons as real links to the static category pages.
+    // Category URLs live at /category/<slug>.html only; products.html is the "All Products" hub.
     if (filterBar && typeof CATEGORIES !== 'undefined') {
-        let buttons = '<button class="filter-btn active" data-category="all">All Products</button>';
+        let buttons = '<button class="filter-btn active" data-category="all" type="button">All Products</button>';
         buttons += CATEGORIES.map(c =>
-            `<button class="filter-btn" data-category="${c.slug}">${c.name}</button>`
+            `<a class="filter-btn" href="category/${c.slug}.html">${c.name}</a>`
         ).join('');
         filterBar.innerHTML = buttons;
 
         filterBar.addEventListener('click', (e) => {
-            if (!e.target.classList.contains('filter-btn')) return;
-            filterBar.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
-            e.target.classList.add('active');
-            const cat = e.target.dataset.category;
-            const url = new URL(window.location);
-            url.searchParams.set('category', cat);
-            history.replaceState(null, '', url);
-            renderProductsGrid(cat);
+            if (e.target.dataset.category !== 'all') return;
+            history.replaceState(null, '', 'products.html');
+            renderProductsGrid('all');
         });
     }
 
-    // Check URL param
+    // Search query only; category URLs are unified on /category/<slug>.html.
     const params = new URLSearchParams(window.location.search);
     const qParam = (params.get('q') || '').trim().toLowerCase();
-    const catParam = params.get('category');
     if (qParam) {
         renderProductList(PRODUCTS.filter(p =>
             [p.name, p.shortName, p.category, p.description].some(v => (v || '').toLowerCase().includes(qParam))
         ), 'No products match your search.');
-    } else if (catParam && filterBar) {
-        const btn = filterBar.querySelector(`[data-category="${catParam}"]`);
-        if (btn) {
-            filterBar.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
-            btn.classList.add('active');
-        }
-        renderProductsGrid(catParam);
     } else {
         renderProductsGrid('all');
     }
