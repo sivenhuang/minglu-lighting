@@ -53,10 +53,10 @@ JSON : GET https://minglulighting.com/api/wa-stats?key=<WA_STATS_KEY>&format=jso
 2. **绑定 KV 到 Worker**
    `Workers & Pages` → `minglu-geo-gate` → `Settings` → `Bindings` → `Add` → `KV namespace`：
    Variable name 填 **`WA_KV`**，选择刚建的 namespace。
-3. **开启 Email Sending 并绑定 `EMAIL`**
-   左侧 `Email` → `Email Sending`（不同阶段也可能显示为 Email Service）→ 添加/验证发送域名 `minglulighting.com`（按提示确认自动写入的 DNS 记录）。
-   然后回到 Worker `Settings` → `Bindings` → `Add` → `Send Email`（Email），Variable name 填 **`EMAIL`**。
-   - 验证发送域名后，默认发件地址 `wa-alerts@minglulighting.com` 即可直接发信（无需建邮箱）。
+3. **开启 Email Sending 并绑定 `EMAIL`**（2027-01-02 实际后台路径）
+   左侧 `Email Service` → `Email Sending` → onboarding：Zone 选 `minglulighting.com`，Subdomain **留空**（用顶级域名，否则 `wa-alerts@minglulighting.com` 发不出去）→ 核对自动写入的 `cf-bounce.minglulighting.com` MX/SPF/DKIM 记录 → `Activate`。
+   免费账户只能发给已验证收件地址：`Email Service → Email Routing → Destination addresses` 添加 `hwei_344370758@163.com`，到 163 邮箱点验证链接至状态 `Verified`。
+   回到 Worker `Settings` → `Bindings` → `Add binding` → **`Email Service`**（不是 Service binding），Variable name 填 **`EMAIL`**，勾 Production，右侧示例为 `env.EMAIL.send({ from, to, subject, text })`。Worker 直接调用该 API，代码无 `import`。
 4. **新增 Secret `WA_STATS_KEY`**
    Worker `Settings` → `Variables and Secrets` → `Add` → Type 选 `Secret`，Name 填 `WA_STATS_KEY`，Value 填统计页访问 key（已单独发给 Siven，勿写入仓库）。
    （`MLPASS_TOKEN` 保持不动。）
