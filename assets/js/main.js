@@ -515,7 +515,12 @@ function initContactForm() {
         const message = form.querySelector('[name="message"]')?.value || '';
 
         const text = `Hello Minglu Lighting,%0A%0A*New Inquiry*%0AName: ${name}%0AEmail: ${email}%0APhone: ${phone}%0AProduct Category: ${category}%0A%0A*Message:*%0A${message}`;
-        window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${text}`, '_blank');
+        const waHref = `https://wa.me/${WHATSAPP_NUMBER}?text=${text}`;
+        // 联系表单提交也计入 WhatsApp 点击统计（来源记为 contact_form）
+        var formPayload = buildWaClickPayload(null, 'contact_form', category ? 'Contact form · ' + category : 'Contact form');
+        formPayload.btnText = 'Contact form';
+        sendWaClick(formPayload);
+        window.open(waHref, '_blank');
     });
 }
 
@@ -615,6 +620,144 @@ function trackConversionOnce() {
     return true;
 }
 
+/* ===== WhatsApp click analytics -> /api/wa-click (Worker) =====
+ * 每次点击 wa.me 链接都上报：来源页面、按钮位置、意向产品（链接 text 参数里的
+ * "need a quote for: X"）、referrer、UTM、设备与语言。后端负责去重（同一访客
+ * 15 分钟内重复点击同一按钮/产品只发一封邮件）与实时邮件通知。
+ */
+var WA_TRACK_SESSION_KEY = 'ml_sid';
+
+function waRandHex(bytes) {
+    var s = '';
+    try {
+        var arr = new Uint8Array(bytes);
+        (window.crypto || window.msCrypto).getRandomValues(arr);
+        for (var i = 0; i < arr.length; i++) s += ('0' + arr[i].toString(16)).slice(-2);
+        return s;
+    } catch (e) {
+        while (s.length < bytes * 2) s += Math.floor(Math.random() * 16).toString(16);
+        return s;
+    }
+}
+
+function waSessionId() {
+    try {
+        var v = sessionStorage.getItem(WA_TRACK_SESSION_KEY);
+        if (!v) { v = waRandHex(8); sessionStorage.setItem(WA_TRACK_SESSION_KEY, v); }
+        return v;
+    } catch (e) { return 'na'; }
+}
+
+function waPageType() {
+    var p = window.location.pathname;
+    if (p === '/' || p === '/index.html') return 'home';
+    if (p.indexOf('/product/') === 0) return 'product';
+    if (p.indexOf('/category/') === 0) return 'category';
+    if (p.indexOf('/blog/') === 0) return 'blog';
+    if (p === '/products.html') return 'products';
+    return 'other';
+}
+
+function waPlacement(a) {
+    var has = function (c) { return !!(a.classList && a.classList.contains(c)); };
+    if (has('whatsapp-float')) return 'float';
+    if (has('btn-whatsapp-lg')) return 'product_cta';
+    if (has('btn-whatsapp')) return 'card';
+    if (a.closest) {
+        if (a.closest('footer, .footer')) return 'footer';
+        if (a.closest('header, .header')) return 'header';
+    }
+    if (has('btn-primary') || has('btn-wa') || has('btn-outline')) return 'cta';
+    return 'link';
+}
+
+function waTopicFromHref(href) {
+    try {
+        var u = new URL(href, window.location.href);
+        var text = u.searchParams.get('text') || '';
+        var m = text.match(/need a quote for:\s*([\s\S]+)$/i);
+        if (m && m[1].trim()) return m[1].replace(/\s+/g, ' ').trim();
+    } catch (e) {}
+    return '';
+}
+
+function waDevice() {
+    var w = window.innerWidth || 1024;
+    if (w < 768) return 'mobile';
+    if (w < 1024) return 'tablet';
+    return 'desktop';
+}
+
+function waUtmString() {
+    try {
+        var q = new URLSearchParams(window.location.search);
+        var out = [];
+        ['source', 'medium', 'campaign', 'term', 'content'].forEach(function (k) {
+            var v = q.get('utm_' + k);
+            if (v) out.push(k + '=' + String(v).slice(0, 40));
+        });
+        return out.join(', ');
+    } catch (e) { return ''; }
+}
+
+function buildWaClickPayload(a, placementOverride, topicOverride) {
+    var href = a ? (a.getAttribute('href') || '') : '';
+    var placement = placementOverride || (a ? waPlacement(a) : 'link');
+    var pageType = waPageType();
+    var h1 = document.querySelector('h1');
+    var topic = topicOverride || waTopicFromHref(href);
+    if (!topic && pageType === 'product' && h1 && h1.textContent.trim()) {
+        // 悬浮按钮 / 无预填文案的链接：用产品页 H1 作为意向产品
+        topic = h1.textContent.trim();
+    }
+    if (!topic) topic = 'General inquiry';
+    var ref = document.referrer || '';
+    if (ref && ref.indexOf(window.location.origin) === 0) {
+        ref = ref.slice(window.location.origin.length);
+    }
+    return {
+        v: 1,
+        page: window.location.pathname,
+        pageType: pageType,
+        pageTitle: (document.title || '').slice(0, 120),
+        topic: String(topic).replace(/\s+/g, ' ').trim().slice(0, 140),
+        btn: placement,
+        btnText: a ? (a.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 40) : '',
+        ref: ref.slice(0, 200),
+        utm: waUtmString(),
+        lang: navigator.language || '',
+        dev: waDevice(),
+        sid: waSessionId()
+    };
+}
+
+function sendWaClick(payload) {
+    var body = JSON.stringify(payload);
+    try {
+        if (navigator.sendBeacon) {
+            var blob = new Blob([body], { type: 'application/json' });
+            if (navigator.sendBeacon('/api/wa-click', blob)) return;
+        }
+    } catch (e) {}
+    try {
+        fetch('/api/wa-click', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: body,
+            keepalive: true
+        }).catch(function () {});
+    } catch (e) {}
+}
+
+function initWhatsAppTracking() {
+    // 捕获阶段监听，避免被其它点击处理器阻断；卡片按钮为动态生成，统一用事件委托
+    document.addEventListener('click', function (e) {
+        var a = e.target && e.target.closest ? e.target.closest('a[href*="wa.me"]') : null;
+        if (!a) return;
+        sendWaClick(buildWaClickPayload(a));
+    }, true);
+}
+
 function initConversionTracking() {
     // 监听所有 WhatsApp (wa.me) 链接点击 —— 事件委托捕获动态生成的卡片按钮
     document.addEventListener('click', function(e) {
@@ -646,6 +789,7 @@ document.addEventListener('DOMContentLoaded', () => {
     initHeroCarousel();
     initBackToTop();
     initConversionTracking();
+    initWhatsAppTracking();
     initCookieConsent();
 });
 
