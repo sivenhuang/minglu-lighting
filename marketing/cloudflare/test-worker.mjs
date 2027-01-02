@@ -329,6 +329,169 @@ function clickReq(body, opts = {}) {
   check('stats closed when WA_STATS_KEY unset', closed.status === 403);
 }
 
+/* ---------- 5. Weekly report (cron + API) ---------- */
+
+// Seed an event straight into KV in the same shape handleWaClick writes.
+async function seedEvent(kv, ev) {
+  const ts = ev.ts;
+  const key = 'ev:' + String(ts).padStart(13, '0') + ':' + Math.random().toString(16).slice(2, 8).padEnd(6, '0');
+  await kv.put(key, JSON.stringify({ ts }), {
+    metadata: {
+      ts,
+      ty: ev.pageType || 'category',
+      tp: ev.topic || 'UFO LED high bay light',
+      bt: ev.btn || 'card',
+      cy: ev.country || 'US',
+      pg: ev.page || '/category/led-high-bay-light.html',
+      em: ev.emailed === undefined ? 1 : ev.emailed,
+    },
+  });
+}
+
+// Fixed "Monday 09:00 Beijing" = 2027-01-04 01:00 UTC
+const CRON_TIME = Date.UTC(2027, 0, 4, 1, 0, 0);
+
+{
+  const env = makeEnv();
+  // prev week: Sun 2026-12-27 23:50 Beijing
+  await seedEvent(env.WA_KV, { ts: Date.UTC(2026, 11, 27, 15, 50), topic: 'Prev week item' });
+  // last week: Mon 2026-12-28 10:00 Beijing
+  await seedEvent(env.WA_KV, { ts: Date.UTC(2026, 11, 28, 2, 0), topic: 'UFO LED high bay light' });
+  // last week: Wed 2026-12-30 12:00 Beijing, product page CTA, DE
+  await seedEvent(env.WA_KV, {
+    ts: Date.UTC(2026, 11, 30, 4, 0),
+    topic: 'UFO LED high bay light',
+    btn: 'product_cta',
+    page: '/product/p145.html',
+    pageType: 'product',
+    country: 'DE',
+  });
+  // last week: Sun 2027-01-03 23:30 Beijing (upper boundary, still last week)
+  await seedEvent(env.WA_KV, {
+    ts: Date.UTC(2027, 0, 3, 15, 30),
+    topic: 'LED Flood Light',
+    btn: 'float',
+    page: '/blog/x.html',
+    pageType: 'blog',
+    country: 'GB',
+  });
+  // this week: Mon 2027-01-04 00:10 Beijing (must be excluded from last week)
+  await seedEvent(env.WA_KV, { ts: Date.UTC(2027, 0, 3, 16, 10), topic: 'This week item' });
+
+  let waited = null;
+  const r = await worker.scheduled({ scheduledTime: CRON_TIME }, env, { waitUntil(p) { waited = p; } });
+  const mail = env.EMAIL.sent[0];
+  check('weekly cron sends exactly 1 email', env.EMAIL.sent.length === 1 && r.sent === true && r.total === 3);
+  check('weekly cron registers waitUntil', waited && typeof waited.then === 'function');
+  check('weekly to/from use defaults', mail && mail.to === 'hwei_344370758@163.com' && mail.from === 'wa-alerts@minglulighting.com');
+  check(
+    'weekly subject carries range, count and top product',
+    mail && mail.subject === 'WhatsApp 周报 · 12-28~01-03 · 3 次点击 · UFO LED high bay light',
+    mail && mail.subject
+  );
+  check(
+    'weekly html carries range, wow delta, products, pages, countries',
+    mail &&
+      mail.html.includes('2026-12-28 ~ 2027-01-03') &&
+      mail.html.includes('较前一周 +200%') &&
+      mail.html.includes('UFO LED high bay light') &&
+      mail.html.includes('/product/p145.html') &&
+      mail.html.includes('DE') &&
+      mail.html.includes('已发提醒邮件') &&
+      mail.html.includes('打开实时统计页')
+  );
+  check(
+    'weekly text lists each Beijing day with weekday',
+    mail &&
+      mail.text.includes('2026-12-28 周一：1') &&
+      mail.text.includes('2026-12-29 周二：0') &&
+      mail.text.includes('2026-12-30 周三：1') &&
+      mail.text.includes('2027-01-03 周日：1') &&
+      mail.text.includes('较前一周 +200%')
+  );
+  check(
+    'weekly excludes out-of-range events (prev week & this week)',
+    mail && !mail.html.includes('Prev week item') && !mail.html.includes('This week item') && !mail.text.includes('This week item')
+  );
+}
+
+{
+  // zero-click week: still sends a heartbeat email by default
+  const env = makeEnv();
+  await seedEvent(env.WA_KV, { ts: CRON_TIME - 30 * 86400000 });
+  const r = await worker.scheduled({ scheduledTime: CRON_TIME }, env, { waitUntil() {} });
+  const mail = env.EMAIL.sent[0];
+  check(
+    'weekly zero-click week sends 0-state email by default',
+    r.sent === true && mail && mail.subject.includes('0 次点击') && mail.html.includes('没有 WhatsApp 点击记录') && mail.text.includes('统计周期内没有 WhatsApp 点击记录')
+  );
+
+  const envSkip = makeEnv({ WA_WEEKLY_SKIP_EMPTY: '1' });
+  const r2 = await worker.scheduled({ scheduledTime: CRON_TIME }, envSkip, { waitUntil() {} });
+  check('weekly zero-click week skipped with WA_WEEKLY_SKIP_EMPTY=1', r2.skipped === true && envSkip.EMAIL.sent.length === 0);
+}
+
+{
+  // user-controlled topic must be escaped in weekly html
+  const env = makeEnv();
+  await seedEvent(env.WA_KV, { ts: Date.UTC(2026, 11, 29, 4, 0), topic: '<script>alert(1)</script> & "quote"' });
+  await worker.scheduled({ scheduledTime: CRON_TIME }, env, { waitUntil() {} });
+  const mail = env.EMAIL.sent[0];
+  check('weekly html escapes user-controlled fields', mail && !mail.html.includes('<script>alert(1)</script>') && mail.html.includes('&lt;script&gt;'));
+}
+
+{
+  // missing EMAIL binding must not throw
+  const env = makeEnv({ EMAIL: undefined });
+  await seedEvent(env.WA_KV, { ts: Date.UTC(2026, 11, 29, 4, 0) });
+  const r = await worker.scheduled({ scheduledTime: CRON_TIME }, env, { waitUntil() {} });
+  check('weekly cron tolerates missing EMAIL binding', r && r.sent === false && r.error === 'EMAIL binding missing');
+}
+
+{
+  // /api/wa-weekly: auth, JSON preview, HTML preview, manual send, method guard
+  const env = makeEnv();
+  await seedEvent(env.WA_KV, { ts: Date.now(), topic: 'API Preview Topic' });
+
+  const denied = await worker.fetch(req('https://minglulighting.com/api/wa-weekly?key=wrong'), env);
+  check('weekly api wrong key -> 403', denied.status === 403);
+  const missing = await worker.fetch(req('https://minglulighting.com/api/wa-weekly'), env);
+  check('weekly api missing key -> 403', missing.status === 403);
+
+  const noSend = await worker.fetch(req('https://minglulighting.com/api/wa-weekly?key=' + STATS_KEY), env);
+  const j = await noSend.json();
+  check(
+    'weekly api json preview does not send email',
+    noSend.status === 200 && typeof j.subject === 'string' && j.report && j.report.total === 0 && env.EMAIL.sent.length === 0
+  );
+
+  const htmlRes = await worker.fetch(
+    req('https://minglulighting.com/api/wa-weekly?key=' + STATS_KEY + '&range=this&format=html'),
+    env
+  );
+  const h = await htmlRes.text();
+  check(
+    'weekly api html preview (this week) renders current events',
+    htmlRes.status === 200 && h.includes('WhatsApp 点击周报') && h.includes('API Preview Topic') && (htmlRes.headers.get('X-Robots-Tag') || '').includes('noindex')
+  );
+
+  const sent = await worker.fetch(
+    req('https://minglulighting.com/api/wa-weekly?key=' + STATS_KEY + '&range=this&send=1'),
+    env
+  );
+  const sj = await sent.json();
+  check(
+    'weekly api send=1 sends email now',
+    sent.status === 200 && sj.sent === true && env.EMAIL.sent.length === 1 && env.EMAIL.sent[0].subject.startsWith('WhatsApp 周报') && env.EMAIL.sent[0].subject.includes('1 次点击')
+  );
+
+  const post = await worker.fetch(
+    req('https://minglulighting.com/api/wa-weekly?key=' + STATS_KEY, { method: 'POST' }),
+    env
+  );
+  check('weekly api POST -> 405', post.status === 405);
+}
+
 const failed = results.filter((r) => !r.ok);
 console.log('\n' + (results.length - failed.length) + '/' + results.length + ' passed');
 if (failed.length) process.exit(1);

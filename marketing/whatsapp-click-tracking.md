@@ -82,7 +82,7 @@ JSON : GET https://minglulighting.com/api/wa-stats?key=<WA_STATS_KEY>&format=jso
 ```bash
 node --check assets/js/main.js
 node --check marketing/cloudflare/geo-gate-worker.js
-node marketing/cloudflare/test-worker.mjs        # 38/38
+node marketing/cloudflare/test-worker.mjs        # 55/55
 python3 marketing/publish-gate.py                # 10/10（提交后工作区干净时）
 ```
 
@@ -95,3 +95,33 @@ python3 marketing/publish-gate.py                # 10/10（提交后工作区干
 - **KV 免费额度**：每天 1000 次写入。每次有效点击 = 2 次写（去重 key + 事件），约 500 次/天；超出后邮件仍会发，只是统计写入失败。
 - **邮件里出现「General inquiry」**：访客点的是不带预填文案的按钮（悬浮按钮在非产品页、页脚、博客内链接等）。
 - **想去掉某类按钮的邮件**：在 Worker `handleWaClick` 里判断 `rec.btn` 即可，例如 `if (rec.btn === 'footer') return jsonResponse({ok:true, skipped:true})`。
+
+## 8. 每周一自动周报（Cron Trigger，2027-01-02 新增）
+
+每周一 09:00（北京时间）Worker 自动汇总**上一整周**（周一 00:00 至周日 24:00，北京时间）的点击，发一封周报到 `WA_TO`。与实时邮件同一个 Worker、同一个发件地址，不需要打开电脑。
+
+### 开通步骤（一次性）
+
+1. `Workers & Pages` → `minglu-geo-gate` → `Settings` → **Trigger events**（或 `Triggers`）→ **Cron Triggers** → Add Cron Trigger。
+2. 表达式填 **`0 1 * * 1`**（UTC 周一 01:00 = 北京时间周一 09:00）→ Add。
+3. 用仓库最新 `marketing/cloudflare/geo-gate-worker.js` 覆盖 `Edit code` 并 Deploy（新增 `scheduled()` 与 `/api/wa-weekly`）。
+
+### 周报内容
+
+- 邮件标题：`WhatsApp 周报 · 12-28~01-03 · 14 次点击 · UFO LED High Bay Light 150W`；上周 0 点击时为 `… · 0 次点击`。
+- 正文：总点击（含较前一周增减 %）、已发提醒邮件数、涉及产品数、来源页面数、覆盖国家/地区数；每日点击柱图（周一至周日）；意向产品 Top 8；来源页面 Top 8；按钮位置 / 页面类型 / 国家地区分布；「打开实时统计页」按钮。
+- 上周 0 点击默认仍发一封心跳邮件；在 `Variables and Secrets` 增加普通变量 `WA_WEEKLY_SKIP_EMPTY=1` 可改为 0 点击不发送。
+
+### 手动预览 / 补发（需 `WA_STATS_KEY`）
+
+| 用途 | URL |
+|---|---|
+| 预览上周 JSON（不发信） | `https://minglulighting.com/api/wa-weekly?key=<key>` |
+| 预览本周至今邮件 HTML（不发信） | `https://minglulighting.com/api/wa-weekly?key=<key>&range=this&format=html` |
+| 立即发送本周至今周报（会真发信） | `https://minglulighting.com/api/wa-weekly?key=<key>&range=this&send=1` |
+
+### 注意
+
+- 周界固定按北京时间周一 00:00 计算，与访客所在时区无关。
+- 免费账户只能发给已验证的收件地址：若改 `WA_TO`，新地址需先在 `Email Routing → Destination addresses` 验证。
+- 本地自检：`node marketing/cloudflare/test-worker.mjs` 已覆盖周界（周一 00:00 前后）、环比、零点击、转义、缺 EMAIL 绑定、API 鉴权等 17 项。
