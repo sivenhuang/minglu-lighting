@@ -82,7 +82,7 @@ JSON : GET https://minglulighting.com/api/wa-stats?key=<WA_STATS_KEY>&format=jso
 ```bash
 node --check assets/js/main.js
 node --check marketing/cloudflare/geo-gate-worker.js
-node marketing/cloudflare/test-worker.mjs        # 55/55
+node marketing/cloudflare/test-worker.mjs        # 61/61
 python3 marketing/publish-gate.py                # 10/10（提交后工作区干净时）
 ```
 
@@ -102,9 +102,12 @@ python3 marketing/publish-gate.py                # 10/10（提交后工作区干
 
 ### 开通步骤（一次性）
 
-1. `Workers & Pages` → `minglu-geo-gate` → `Settings` → **Trigger events**（或 `Triggers`）→ **Cron Triggers** → Add Cron Trigger。
-2. 表达式填 **`0 1 * * 1`**（UTC 周一 01:00 = 北京时间周一 09:00）→ Add。
+1. `Workers & Pages` → `minglu-geo-gate` → `Settings` → **Trigger events** → **Cron triggers** → Add。
+2. 表达式填 **`0 1 * * *`**（每天 01:00 UTC = 北京时间 09:00）→ Add。
+   - 为什么用「每天」而不是 `0 1 * * 1`：Worker 内只在**北京时间周一**才发周报，其余日子直接跳过（`skipped:'not-monday'`）。这样不依赖后台对 day-of-week 的展示/解释（2027-01-02 实测 Cloudflare 该预览框不随输入刷新，且默认给出周日）；`0 1 * * 1` 也能正常工作，但不是必需。
+   - 若后台预览仍显示旧时间，直接点 Add 保存即可；实际以保存后的 Cron 字符串为准。
 3. 用仓库最新 `marketing/cloudflare/geo-gate-worker.js` 覆盖 `Edit code` 并 Deploy（新增 `scheduled()` 与 `/api/wa-weekly`）。
+4. 同一周只发一封：发送成功后写入 KV 标记 `wk:<周一00:00时间戳>`（TTL 9 天），重复触发/重试会跳过（`skipped:'already-sent'`）；发送失败不写标记。
 
 ### 周报内容
 
@@ -122,6 +125,6 @@ python3 marketing/publish-gate.py                # 10/10（提交后工作区干
 
 ### 注意
 
-- 周界固定按北京时间周一 00:00 计算，与访客所在时区无关。
+- 周界固定按北京时间周一 00:00 计算，与访客所在时区无关；`scheduled()` 只在北京时间周一 09:00 那次触发时发送。
 - 免费账户只能发给已验证的收件地址：若改 `WA_TO`，新地址需先在 `Email Routing → Destination addresses` 验证。
-- 本地自检：`node marketing/cloudflare/test-worker.mjs` 已覆盖周界（周一 00:00 前后）、环比、零点击、转义、缺 EMAIL 绑定、API 鉴权等 17 项。
+- 本地自检：`node marketing/cloudflare/test-worker.mjs` 已覆盖周界（周一 00:00 前后）、非周一跳过、同周去重、次周再发、环比、零点击、转义、缺 EMAIL 绑定、API 鉴权等 23 项。

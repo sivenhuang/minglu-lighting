@@ -428,7 +428,7 @@ const CRON_TIME = Date.UTC(2027, 0, 4, 1, 0, 0);
 
   const envSkip = makeEnv({ WA_WEEKLY_SKIP_EMPTY: '1' });
   const r2 = await worker.scheduled({ scheduledTime: CRON_TIME }, envSkip, { waitUntil() {} });
-  check('weekly zero-click week skipped with WA_WEEKLY_SKIP_EMPTY=1', r2.skipped === true && envSkip.EMAIL.sent.length === 0);
+  check('weekly zero-click week skipped with WA_WEEKLY_SKIP_EMPTY=1', r2.sent === false && r2.skipped === 'empty' && envSkip.EMAIL.sent.length === 0);
 }
 
 {
@@ -438,6 +438,31 @@ const CRON_TIME = Date.UTC(2027, 0, 4, 1, 0, 0);
   await worker.scheduled({ scheduledTime: CRON_TIME }, env, { waitUntil() {} });
   const mail = env.EMAIL.sent[0];
   check('weekly html escapes user-controlled fields', mail && !mail.html.includes('<script>alert(1)</script>') && mail.html.includes('&lt;script&gt;'));
+}
+
+{
+  // daily cron safety: only Beijing-Monday runs send; same week never sends twice
+  const env = makeEnv();
+  await seedEvent(env.WA_KV, { ts: Date.UTC(2026, 11, 29, 4, 0), topic: 'UFO LED high bay light' });
+
+  // Sunday 2027-01-03 01:00 UTC = Sunday 09:00 Beijing -> skip
+  const sun = await worker.scheduled({ scheduledTime: CRON_TIME - 86400000 }, env, { waitUntil() {} });
+  check('weekly cron skips non-Monday (Sunday UTC)', sun.sent === false && sun.skipped === 'not-monday' && env.EMAIL.sent.length === 0);
+
+  // Tuesday 2027-01-05 01:00 UTC -> skip
+  const tue = await worker.scheduled({ scheduledTime: CRON_TIME + 86400000 }, env, { waitUntil() {} });
+  check('weekly cron skips non-Monday (Tuesday UTC)', tue.sent === false && tue.skipped === 'not-monday' && env.EMAIL.sent.length === 0);
+
+  const mon1 = await worker.scheduled({ scheduledTime: CRON_TIME }, env, { waitUntil() {} });
+  const mon2 = await worker.scheduled({ scheduledTime: CRON_TIME + 60000 }, env, { waitUntil() {} });
+  check('weekly cron sends once on Monday', mon1.sent === true && env.EMAIL.sent.length === 1);
+  check('weekly cron suppresses duplicate run for same week', mon2.sent === false && mon2.skipped === 'already-sent' && env.EMAIL.sent.length === 1);
+  const markerKeys = [...env.WA_KV.map.keys()].filter((k) => k.startsWith('wk:'));
+  check('weekly cron writes week marker to KV', markerKeys.length === 1);
+
+  // next Monday (2027-01-11 01:00 UTC) is a new week and must send again
+  const nextMon = await worker.scheduled({ scheduledTime: CRON_TIME + 7 * 86400000 }, env, { waitUntil() {} });
+  check('weekly cron sends again the following Monday', nextMon.sent === true && env.EMAIL.sent.length === 2);
 }
 
 {

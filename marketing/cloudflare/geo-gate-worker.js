@@ -18,7 +18,7 @@
  *                        -> 统计页（总点击 / 近 24h / 近 7 天 / Top 产品 / Top 来源页 / 明细）
  *   GET  /api/wa-weekly?key=<WA_STATS_KEY>[&range=last|this][&format=html][&send=1]
  *                        -> 周报预览（JSON / 邮件 HTML）；send=1 立即发送
- *   Cron Trigger "0 1 * * 1" (UTC) = 每周一 09:00 北京时间 -> scheduled() 发送上周周报到 WA_TO
+ *   Cron Trigger: 推荐 "0 1 * * *" (UTC，每天 09:00 北京时间)，scheduled() 仅在周一发送上周周报到 WA_TO
  *
  * Worker variables / secrets / bindings:
  *   MLPASS_TOKEN   Secret (required for whitelist), 32+ char hex
@@ -1099,12 +1099,40 @@ async function sendWeeklyEmail(env, report) {
 
 async function handleWeeklyCron(env, scheduledTime) {
   const now = Number(scheduledTime) || Date.now();
+
+  // 只在「北京时间周一」发周报。建议 Cron 配成每天 01:00 UTC（0 1 * * *）：
+  // 每天触发一次，非周一直接跳过，避免不同后台对 day-of-week 的展示/解释差异。
+  const bj = new Date(now + BJ_OFFSET_MS);
+  if (bj.getUTCDay() !== 1) {
+    return { sent: false, skipped: 'not-monday', total: 0 };
+  }
+
   const events = await loadWaEvents(env);
   const report = buildWeeklyReport(events, now, 'last');
+
+  // 同一周的周报只发一次（防重试/重复触发），只在发送成功后落标记
+  const markerKey = 'wk:' + report.rangeStart;
+  if (env && env.WA_KV) {
+    try {
+      if (await env.WA_KV.get(markerKey)) {
+        return { sent: false, skipped: 'already-sent', total: report.total, range: report.rangeLabel };
+      }
+    } catch (e) {
+      // KV 读取失败不阻断发送
+    }
+  }
+
   if (report.total === 0 && String((env && env.WA_WEEKLY_SKIP_EMPTY) || '') === '1') {
-    return { sent: false, skipped: true, total: 0 };
+    return { sent: false, skipped: 'empty', total: 0, range: report.rangeLabel };
   }
   const mail = await sendWeeklyEmail(env, report);
+  if (mail.sent && env && env.WA_KV) {
+    try {
+      await env.WA_KV.put(markerKey, String(now), { expirationTtl: 9 * 86400 });
+    } catch (e) {
+      // 标记写入失败不影响已发出的邮件
+    }
+  }
   return { sent: mail.sent, error: mail.error || null, total: report.total, range: report.rangeLabel };
 }
 
@@ -1229,7 +1257,8 @@ export default {
     return fetch(request);
   },
 
-  // Cron Trigger: 0 1 * * 1 (UTC) = 每周一 09:00 北京时间，发送上周 WhatsApp 点击周报
+  // Cron Trigger: 建议 0 1 * * * (UTC，每天 09:00 北京时间)，函数内只在周一发送上周周报；
+  // 也兼容 0 1 * * 1（每周一 01:00 UTC = 北京周一 09:00）
   async scheduled(event, env, ctx) {
     const job = handleWeeklyCron(env, event && event.scheduledTime).catch(() => ({
       sent: false,
